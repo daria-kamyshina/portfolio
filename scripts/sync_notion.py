@@ -126,6 +126,20 @@ def parse_work_content(page_id: str, slug: str, token: str) -> dict:
                             txt = rich_text_plain(ch["paragraph"].get("rich_text", []))
                             if txt and not txt.startswith("(пока пусто"):
                                 target.append(txt)
+        elif btype == "toggle" and b.get("has_children"):
+            toggle_txt = rich_text_plain(b["toggle"].get("rich_text", []))
+            target = None
+            if "EN" in toggle_txt:
+                target = en_paras
+            elif "DE" in toggle_txt:
+                target = de_paras
+            if target is not None:
+                children = get_blocks(b["id"], token)
+                for ch in children:
+                    if ch.get("type") == "paragraph":
+                        txt = rich_text_plain(ch["paragraph"].get("rich_text", []))
+                        if txt and not txt.startswith("(пока пусто"):
+                            target.append(txt)
         elif btype == "image" and in_photo_zone:
             img = b["image"]
             url = img.get("file", {}).get("url") or img.get("external", {}).get("url")
