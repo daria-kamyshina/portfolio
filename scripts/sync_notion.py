@@ -18,6 +18,7 @@ import json
 import os
 import re
 import subprocess
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -27,10 +28,12 @@ NOTION_MEDIA = ROOT / "media" / "notion"
 
 CYCLES_DB_ID = os.environ.get("NOTION_CYCLES_DB_ID", "42e34517-77d6-8136-aec0-eb5059baa8f4")
 WORKS_DB_ID = os.environ.get("NOTION_WORKS_DB_ID", "42e34517-77d6-8155-bd09-f25a34ef7599")
+CYCLES_DS_ID = os.environ.get("NOTION_CYCLES_DS_ID", "42e34517-77d6-8135-9b7a-000b88ec8875")
+WORKS_DS_ID = os.environ.get("NOTION_WORKS_DS_ID", "42e34517-77d6-819b-ac23-000bf87de7b3")
 NOTION_VERSION = "2022-06-28"
 
 
-def notion_req(path: str, token: str, method: str = "GET", body: dict | None = None) -> dict:
+def notion_req(path: str, token: str, method: str = "GET", body: dict | None = None, version: str = NOTION_VERSION) -> dict:
     url = f"https://api.notion.com/v1/{path}"
     data = json.dumps(body).encode("utf-8") if body is not None else None
     req = urllib.request.Request(
@@ -39,12 +42,26 @@ def notion_req(path: str, token: str, method: str = "GET", body: dict | None = N
         method=method,
         headers={
             "Authorization": f"Bearer {token}",
-            "Notion-Version": NOTION_VERSION,
+            "Notion-Version": version,
             "Content-Type": "application/json",
         },
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="replace")
+        print(f"Notion API error {e.code} on {method} {url}: {err_body}")
+        raise
+
+
+def query_db(db_id: str, ds_id: str, token: str, body: dict) -> dict:
+    try:
+        return notion_req(f"databases/{db_id}/query", token, method="POST", body=body, version="2022-06-28")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return notion_req(f"data_sources/{ds_id}/query", token, method="POST", body=body, version="2025-09-03")
+        raise
 
 
 def rich_text_plain(items: list[dict]) -> str:
@@ -176,10 +193,10 @@ def main() -> None:
     existing_by_slug = {w["slug"]: w for w in existing.get("works", [])}
 
     # 1. Sync Cycles
-    cycles_res = notion_req(
-        f"databases/{CYCLES_DB_ID}/query",
+    cycles_res = query_db(
+        CYCLES_DB_ID,
+        CYCLES_DS_ID,
         token,
-        method="POST",
         body={"sorts": [{"property": "Порядок", "direction": "ascending"}]},
     )
     romans = ["I", "II", "III", "IV", "V", "VI"]
@@ -202,10 +219,10 @@ def main() -> None:
         )
 
     # 2. Sync Published Works
-    works_res = notion_req(
-        f"databases/{WORKS_DB_ID}/query",
+    works_res = query_db(
+        WORKS_DB_ID,
+        WORKS_DS_ID,
         token,
-        method="POST",
         body={
             "filter": {"property": "На сайт", "checkbox": {"equals": True}},
             "sorts": [{"property": "Порядок", "direction": "ascending"}],
