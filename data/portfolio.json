@@ -1,0 +1,629 @@
+{
+  "artist": {
+    "name": "Daria Kamyshina",
+    "moniker": "Torf",
+    "email": "dkamysina@gmail.com",
+    "instagram": "@torf_art",
+    "instagramUrl": "https://www.instagram.com/torf_art",
+    "location": {
+      "en": "Tbilisi · Stuttgart · San Francisco",
+      "de": "Tiflis · Stuttgart · San Francisco"
+    },
+    "tags": {
+      "en": "Installation · Glass · Textile · Painting",
+      "de": "Installation · Glas · Textil · Malerei"
+    }
+  },
+  "statement": {
+    "lead": {
+      "en": "Settling organic matter layers and compresses into peat.",
+      "de": "Absinkende Materie schichtet und verdichtet sich zu Torf."
+    },
+    "en": [
+      "In my artistic practice, I explore liminal states that resist being put into words. Much like settling organic matter layers and compresses into peat—capable of becoming fertilizer, bog, fire, or fuel—lived experience transforms into artistic statements.",
+      "I do not commit to a single medium. For me, material and format are means of approaching the state I am examining as closely as possible and conveying it to the viewer."
+    ],
+    "de": [
+      "In meiner künstlerischen Praxis untersuche ich Grenzzustände, die sich kaum in Worte fassen lassen. Ähnlich wie sich absinkende organische Materie schichtet und zu Torf verdichtet — der zu Dünger, Moor, Feuer oder Brennstoff werden kann — verwandelt sich gelebte Erfahrung in künstlerische Aussagen.",
+      "Ich bin an kein bestimmtes Medium gebunden. Material und Format sind für mich Werkzeuge, um dem Zustand, den ich untersuche, möglichst nahe zu kommen und ihn für die Betrachtenden erfahrbar zu machen."
+    ]
+  },
+  "cv": {
+    "en": [
+      {
+        "title": "Collections",
+        "items": [
+          {
+            "head": "Art Palace Museum, Tbilisi, Georgia",
+            "sub": "Permanent Collection (2025–Present) — Not Your War"
+          }
+        ]
+      },
+      {
+        "title": "Exhibitions & Public Presentations",
+        "items": [
+          {
+            "head": "2026 — Zagranitsa",
+            "sub": "Group residency exhibition, house14, Shindisi / Tbilisi, Georgia (November 2026)"
+          },
+          {
+            "head": "2024 — Not Your War",
+            "sub": "Durational participatory action: Frame Cultural Space (Tbilisi), Kofevar (Tbilisi), Kovcheg (Yerevan, March 17, 2024), independent realizations in Tbilisi"
+          }
+        ]
+      },
+      {
+        "title": "Memberships & Institutional Support",
+        "items": [
+          {
+            "head": "Württembergischer Kunstverein Stuttgart (WKV)",
+            "sub": "Member (2026–Present)"
+          },
+          {
+            "head": "Künstlerhaus Stuttgart",
+            "sub": "Member (2026–Present)"
+          },
+          {
+            "head": "Kunstbüro der Kunststiftung Baden-Württemberg",
+            "sub": "Official Letter of Support (March 2026)"
+          }
+        ]
+      },
+      {
+        "title": "Education",
+        "items": [
+          {
+            "head": "Stroganov Moscow State University of Arts and Industry",
+            "sub": "B.A. in Artistic Glass (2016–2020)"
+          },
+          {
+            "head": "Bauman Moscow State Technical University (BMSTU)",
+            "sub": "Fundamental Sciences (2014–2016)"
+          }
+        ]
+      }
+    ],
+    "de": [
+      {
+        "title": "Sammlungen",
+        "items": [
+          {
+            "head": "Art Palace Museum, Tiflis, Georgien",
+            "sub": "Ständige Sammlung (2025–heute) — Nicht dein Krieg"
+          }
+        ]
+      },
+      {
+        "title": "Ausstellungen & Präsentationen",
+        "items": [
+          {
+            "head": "2026 — Zagranitsa",
+            "sub": "Gruppenausstellung der Residenz, house14, Schindisi / Tiflis, Georgien (November 2026)"
+          },
+          {
+            "head": "2024 — Nicht dein Krieg",
+            "sub": "Partizipative Langzeitaktion: Frame Cultural Space (Tiflis), Kofevar (Tiflis), Kovcheg (Jerewan, 17. März 2024), unabhängige Realisierungen in Tiflis"
+          }
+        ]
+      },
+      {
+        "title": "Mitgliedschaften & Förderung",
+        "items": [
+          {
+            "head": "Württembergischer Kunstverein Stuttgart (WKV)",
+            "sub": "Mitglied (2026–heute)"
+          },
+          {
+            "head": "Künstlerhaus Stuttgart",
+            "sub": "Mitglied (2026–heute)"
+          },
+          {
+            "head": "Kunstbüro der Kunststiftung Baden-Württemberg",
+            "sub": "Offizielles Empfehlungsschreiben (März 2026)"
+          }
+        ]
+      },
+      {
+        "title": "Ausbildung",
+        "items": [
+          {
+            "head": "Stroganow-Akademie für Kunst und Industrie, Moskau",
+            "sub": "B.A. Künstlerisches Glas (2016–2020)"
+          },
+          {
+            "head": "Staatliche Technische Universität Bauman (BMSTU)",
+            "sub": "Grundlagenwissenschaften (2014–2016)"
+          }
+        ]
+      }
+    ]
+  },
+  "cycles": [
+    {
+      "id": "shockwave",
+      "name": "Shockwave",
+      "index": "I",
+      "published": true,
+      "desc": {
+        "en": "Works about the war that began in 2022 and the attempt to come to terms with it—both internally and within society.",
+        "de": "Arbeiten über den Krieg seit 2022 und den Versuch, im Inneren wie in der Gesellschaft damit umzugehen."
+      }
+    },
+    {
+      "id": "around",
+      "name": "Around",
+      "index": "II",
+      "published": true,
+      "desc": {
+        "en": "Works examining the external world, boundaries of perception, cultures, and systems.",
+        "de": "Arbeiten über die äußere Welt, Grenzen der Wahrnehmung, Kulturen und Systeme."
+      }
+    },
+    {
+      "id": "inside",
+      "name": "Inside",
+      "index": "III",
+      "published": true,
+      "desc": {
+        "en": "Works turning inward—toward memory, optics, and personal experience.",
+        "de": "Arbeiten über die innere Welt, Erinnerung, Optik und persönliche Erfahrung."
+      }
+    }
+  ],
+  "works": [
+    {
+      "slug": "zagranitsa",
+      "cycle": "shockwave",
+      "order": 1,
+      "stage": "realized",
+      "year": "2026",
+      "title": { "en": "Zagranitsa", "de": "Zagranitsa" },
+      "dimensions": "~125 × 176 cm (canvas; threads extend below)",
+      "materials": {
+        "en": "Oil on canvas, medical gauze, hand embroidery (blended threads), glass beads",
+        "de": "Öl auf Leinwand, medizinische Gaze, Handstickerei (Mischgarne), Glasperlen"
+      },
+      "displayNote": {
+        "en": "Gallery-wrapped canvas with painted edges, displayed unframed and without glass; beaded threads hang freely below the lower edge of the canvas against the wall.",
+        "de": "Bemalte Seitenkanten, ungerahmt und ohne Glas präsentiert; die Fäden mit Glasperlen hängen frei unterhalb der unteren Leinwandkante an der Wand."
+      },
+      "cover": "media/zagranitsa_full.jpg",
+      "gallery": [
+        { "src": "media/zagranitsa_full.jpg", "cap": { "en": "Full view with artist for scale", "de": "Gesamtansicht im Maßstab" } },
+        { "src": "media/zagranitsa_macro1.jpg", "cap": { "en": "Detail: barbed wire embroidery over medical gauze", "de": "Detail: Stacheldraht-Stickerei über medizinischer Gaze" } },
+        { "src": "media/zagranitsa_macro2.jpg", "cap": { "en": "Detail: frayed gauze over distant church domes", "de": "Detail: ausgefranste Gaze über fernen Kuppeln" } },
+        { "src": "media/zagranitsa_beads.jpg", "cap": { "en": "Detail: hanging threads and translucent glass beads below canvas", "de": "Detail: frei hängende Fäden und Glasperlen unter der Leinwand" } },
+        { "src": "media/zagranitsa_back.jpg", "cap": { "en": "Reverse of canvas: stitched-through punctures", "de": "Rückseite der Leinwand: durchstochene Nähte" } }
+      ],
+      "text": {
+        "en": [
+          "In Russian, the word zagranitsa (literally “beyond the border”) historically meant a distant, half-mythical, unattainable land—in emigration, one's own country becomes that very zagranitsa.",
+          "Somewhere in Russia—either just before a storm or just after, either morning or evening. Somewhere in Russia—either wounded, or wrapped in fog, or tangled in cobwebs. Somewhere in Russia—either overgrown with ivy or barred with barbed wire. Neither photographs nor video capture the shimmer of the beads, which lends the entire scene an almost fairy-tale quality."
+        ],
+        "de": [
+          "Im Russischen bezeichnete das Wort Zagranitsa (wörtlich „jenseits der Grenze“) historisch eine ferne, halbmärchenhafte und unerreichbare Welt — in der Emigration wird das eigene Land genau zu dieser Zagranitsa.",
+          "Irgendwo in Russland — entweder kurz vor einem Gewitter oder kurz danach, entweder am Morgen oder am Abend. Dieses Irgendwo in Russland wirkt entweder verwundet, im Nebel verborgen oder von Spinnweben überzogen; entweder von Efeu überwuchert oder von Stacheldraht durchschnitten. Weder Fotos noch Videos vermögen das Schimmern der Glasperlen wiederzugeben, das dem gesamten Bild etwas leicht Märchenhaftes verleiht."
+        ]
+      }
+    },
+    {
+      "slug": "not-your-war",
+      "cycle": "shockwave",
+      "order": 2,
+      "stage": "realized",
+      "year": "2024",
+      "title": { "en": "Not Your War", "de": "Nicht dein Krieg" },
+      "dimensions": "approx. 40 × 20 cm",
+      "materials": {
+        "en": "Gzhel blue-and-white porcelain vase, porcelain saucer fragments, two-component epoxy resin, metallic gold pigment",
+        "de": "Porzellanvase mit Gschel-Bemalung, Scherben einer Untertasse mit blauem Rand, Zweikomponenten-Epoxidharz, Goldpigment"
+      },
+      "displayNote": {
+        "en": "Permanent Collection, Art Palace Museum, Tbilisi (since 2025). Participatory realizations in Tbilisi and Yerevan, 2024.",
+        "de": "Ständige Sammlung, Art Palace Museum, Tiflis (seit 2025). Partizipative Realisierungen in Tiflis und Jerewan, 2024."
+      },
+      "cover": "media/war.jpg",
+      "gallery": [
+        { "src": "media/war.jpg", "cap": { "en": "Resulting object after 20 breaking and repair cycles", "de": "Objekt nach 20 Bruch- und Reparaturzyklen" } },
+        { "src": "media/war-5.jpg", "cap": { "en": "Final assembled form", "de": "Endgültige zusammengesetzte Form" } },
+        { "src": "media/war-4.jpg", "cap": { "en": "Gold pigment and epoxy seams", "de": "Goldpigment und Epoxidnähte" } },
+        { "src": "media/war-2.jpg", "cap": { "en": "Inventory of shards", "de": "Scherben nach dem Bruch" } },
+        { "src": "media/war-6.jpg", "cap": { "en": "Collective repair session", "de": "Gemeinsame Reparatur" } },
+        { "src": "media/war-3.jpg", "cap": { "en": "Holding fragments together", "de": "Zusammenfügen der Fragmente" } },
+        { "src": "media/war-1.jpg", "cap": { "en": "Searching for scattered shards", "de": "Suche nach verstreuten Scherben" } },
+        { "src": "media/war-9.jpg", "cap": { "en": "Breaking point", "de": "Bruchpunkt" } },
+        { "src": "media/war-8.jpg", "cap": { "en": "Shared rhythm of maintenance", "de": "Gemeinsamer Rhythmus" } }
+      ],
+      "text": {
+        "en": [
+          "Once a week, together with participants—fellow emigrants like myself—we broke and reassembled the same vase. The starting point was a Gzhel blue-and-white porcelain vase, repaired using the kintsugi method. The action traces the internal transformation undergone by people living through a prolonged, overwhelming shock.",
+          "Each new event breaks you from within; you somehow piece yourself back together in order to keep living, until the next event breaks you again. Yet you gather the shards once more and glue them back into something whole. What happens to a person after many such cycles? What happens to a vase after many such cycles? That is what I explored through Not Your War.",
+          "I expected the vase to change primarily because of the accumulating seams, yet the greatest shifts came from the missing shards. Upon breaking, fragments flew across the room with force, lodging themselves under furniture and into unreachable corners. On the twentieth and final cycle, I had to break a small saucer with a blue rim to fill in the missing parts. In Russian folklore, a “saucer with a blue rim” is where dreams and success arrive effortlessly."
+        ],
+        "de": [
+          "Einmal pro Woche zerbrachen und klebten wir dieselbe Vase zusammen — gemeinsam mit Teilnehmenden, die wie ich selbst Emigrantinnen und Emigranten sind. Als Ausgangsobjekt diente eine Porzellanvase mit blau-weißer Gschel-Bemalung, repariert in der Kintsugi-Technik. Die Aktion spiegelt den inneren Transformationsprozess von Menschen wider, die eine anhaltende, tiefgreifende Erschütterung durchleben.",
+          "Jedes neue Ereignis zerbricht einen von innen; irgendwie fügt man sich wieder zusammen, um weiterzuleben, bis das nächste Ereignis einen erneut zerbricht. Und doch sammelt man die Scherben wieder auf und setzt sie zu etwas Ganzem zusammen. Was geschieht mit einem Menschen nach vielen solchen Zyklen? Was geschieht mit einer Vase nach vielen solchen Zyklen? Dem bin ich in der Aktion Nicht dein Krieg nachgegangen.",
+          "Ich hatte erwartet, dass sich die Vase vor allem durch immer neue Nähte verändern würde, doch die stärksten Veränderungen entstanden durch verlorene Scherben. Beim Zerbrechen flogen sie mit großer Wucht durch den Raum, unter Möbel und in unzugängliche Winkel. Beim zwanzigsten und letzten Mal musste ich zusätzlich eine kleine Untertasse mit blauem Rand zerbrechen, um mit ihren Bruchstücken die fehlenden Stellen zu ergänzen. In der russischen Folklore bringt ein solches „Tellerchen mit blauem Rand“ mühelos Träume und Erfolge."
+        ]
+      }
+    },
+    {
+      "slug": "passport",
+      "cycle": "shockwave",
+      "order": 3,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Passport", "de": "Passport" },
+      "dimensions": "Variable scale",
+      "materials": {
+        "en": "Lenticular panel of split prism cubes, archival print, acrylic, adhesive",
+        "de": "Lentikularbild aus halbierten Prismenwürfeln, Archivdruck, Acryl, Klebstoff"
+      },
+      "cover": "media/passport.jpg",
+      "gallery": [
+        { "src": "media/passport.jpg", "cap": { "en": "Concept study", "de": "Konzeptstudie" } },
+        { "src": "media/passport-1.jpg", "cap": { "en": "Optical angle diagram", "de": "Optisches Schema" } }
+      ],
+      "text": {
+        "en": [
+          "I remember how, in the first months of the war, during endless moves in search of a new place to live, it felt shameful to stand in line at passport control holding a Russian passport. This object presents that cover deliberately oversized and head-on, confronting the viewer with that feeling and raising the question of guilt and responsibility for something one never chooses—citizenship by birth.",
+          "The work is a lenticular panel constructed from split cubes: viewed straight on, it forms the cover of a Russian passport. A step to the left reveals English-language news reports on citizens resisting the regime inside the country; a step to the right reveals reporting on the double standards of European and American sanctions against Russia—yachts, villas, private jets, horses, and foreign citizenships alongside closed consulates and visa bans for ordinary Russians."
+        ],
+        "de": [
+          "Ich erinnere mich daran, wie beschämend es in den ersten Kriegsmonaten war, während endloser Ortswechsel auf der Suche nach einem neuen Zuhause mit einem russischen Reisepass in der Schlange der Passkontrolle zu stehen. Dieses Objekt zeigt diesen Einband bewusst überdimensional und frontal, konfrontiert die Betrachtenden mit diesem Gefühl und stellt die Frage nach Schuld und Verantwortung für etwas, das man sich nicht aussucht — die eigene Staatsbürgerschaft.",
+          "Das Werk ist ein Lentikularbild aus halbierten Würfeln: Frontal betrachtet ergibt sich der Einband eines russischen Reisepasses. Ein Schritt nach links macht englischsprachige Nachrichten über den Widerstand von Bürgerinnen und Bürgern gegen das Regime im Inneren des Landes sichtbar; ein Schritt nach rechts zeigt Berichte über die Doppelmoral europäischer und amerikanischer Sanktionen gegenüber Russland — Yachten, Villen, Privatjets, Pferde und ausländische Pässe neben geschlossenen Konsulaten und Visabeschränkungen für gewöhnliche russische Staatsbürgerinnen und Staatsbürger."
+        ]
+      }
+    },
+    {
+      "slug": "mordor",
+      "cycle": "shockwave",
+      "order": 4,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Mordor", "de": "Mordor" },
+      "dimensions": "Walk-through room",
+      "materials": {
+        "en": "Two-layer paper archive (printed chronicle beneath grey sheets), adhesive",
+        "de": "Zweischichtiges Papierarchiv (gedruckte Chronik unter grauen Blättern), Klebstoff"
+      },
+      "cover": "media/mordor.jpg",
+      "gallery": [
+        { "src": "media/mordor.jpg", "cap": { "en": "Spatial concept", "de": "Raumkonzept" } },
+        { "src": "media/mordor-1.jpg", "cap": { "en": "Room interaction study", "de": "Studie zur Rauminteraktion" } }
+      ],
+      "text": {
+        "en": [
+          "A walk-through room covered entirely—from floor to ceiling—in grey sheets of paper concealing documented events from recent Russian history. As visitors pass through the room, their footsteps crumple and wear away the sheets on the floor; on the walls, the paper can be peeled back by hand; the ceiling remains out of reach, leaving part of what is hidden permanently inaccessible.",
+          "At the start of the war, Russia was often called “Mordor” in Ukraine—a dark, enslaved land inhabited by evil and orcs. Knowing little about the country, many people in Europe and the United States form a similar image. Through physical interaction with this installation, I hope to give viewers a chance to feel how knowledge shifts fear and alienation into compassion."
+        ],
+        "de": [
+          "Ein begehbarer Raum, der vollständig — vom Boden bis zur Decke — mit grauen Papierblättern beklebt ist, unter denen Ereignisse der jüngsten russischen Geschichte verborgen liegen. Beim Durchqueren des Raumes zerknittert und reibt das Publikum die Blätter auf dem Boden mit den Füßen ab; von den Wänden lassen sie sich von Hand ablösen; die Decke bleibt unerreichbar, sodass ein Teil des Verborgenen dauerhaft unzugänglich bleibt.",
+          "Zu Beginn des Krieges wurde Russland in der Ukraine häufig als „Mordor“ bezeichnet — als dunkles, unfreies Land voller Bösem und Orks. Da viele Menschen in Europa und den USA wenig über Russland wissen, entsteht auch dort oft ein ähnliches Bild. Im unmittelbaren Umgang mit dieser Installation möchte ich den Betrachtenden die Möglichkeit geben zu erfahren, wie Wissen Angst und Ablehnung in Mitgefühl verwandeln kann."
+        ]
+      }
+    },
+    {
+      "slug": "its-just-death",
+      "cycle": "shockwave",
+      "order": 5,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "It's Just Death", "de": "Es ist nur der Tod" },
+      "dimensions": "2 opposing walls · 7–10 day continuous cycle",
+      "materials": {
+        "en": "Full-wall screens/projections, generative video (~50 portraits per wall), multi-channel spatial audio",
+        "de": "Zwei gegenüberliegende Bildschirmwände, generatives Video (ca. 50 Porträts pro Wand), Mehrkanal-Raumklang"
+      },
+      "cover": "media/death.jpg",
+      "gallery": [
+        { "src": "media/death.jpg", "cap": { "en": "Spatial visualization", "de": "Raumvisualisierung" } }
+      ],
+      "text": {
+        "en": [
+          "Two opposing walls of the exhibition hall are transformed into full-scale screens: one displays the dead and missing from the Ukrainian side, the other from the Russian side (though you would hardly be able to tell which is which); the viewer stands between them. Each wall carries a dense grid of roughly fifty synthetic portraits generated from real obituaries and archival photographs, subtly animated with breathing and micro-expressions without using images of actual individuals.",
+          "Against a quiet analog hum, portraits vanish asynchronously: a death cuts instantaneously to a black void accompanied by the dry click of a mechanical relay; a missing person dissolves over half a second into a murky grey haze with a brief burst of radio static. Three to four seconds later, a new face appears. Because the sound is spatialized, viewers hear a click to the side or behind them, turn around, and almost always arrive too late. The installation runs as a continuous 7-to-10-day cycle so that the total number of faces passing across the walls corresponds to the real scale of losses on both sides."
+        ],
+        "de": [
+          "Zwei gegenüberliegende Wände des Ausstellungsraums werden zu vollflächigen Bildschirmen: Auf der einen erscheinen Gefallene und Vermisste der ukrainischen Seite, auf der anderen der russischen Seite (wobei kaum zu unterscheiden ist, wer zu welcher Seite gehört); das Publikum steht dazwischen. Jede Wand zeigt ein dichtes Raster aus rund fünfzig synthetischen Porträts, die auf Grundlage realer Nachrufe und Archivfotos generiert und behutsam mit Atembewegungen und feiner Mimik animiert wurden — ohne Fotografien konkreter Personen zu verwenden.",
+          "Vor dem Hintergrund eines leisen analogen Rauschens verschwinden die Porträts asynchron: Ein Todesfall schaltet abrupt ins Schwarze um, begleitet vom trockenen Klicken eines mechanischen Relais; eine vermisste Person löst sich innerhalb einer halben Sekunde unter einem kurzen Radiostörgeräusch in trübes Grau auf. Nach drei bis vier Sekunden erscheint ein neues Gesicht. Durch den Raumklang hören die Betrachtenden das Klicken seitlich oder hinter sich, drehen sich um und kommen fast immer zu spät. Der Zyklus ist auf sieben bis zehn Tage Dauerbetrieb angelegt, sodass die Zahl der gezeigten Gesichter dem tatsächlichen Ausmaß der Verluste auf beiden Seiten entspricht."
+        ]
+      }
+    },
+    {
+      "slug": "mily",
+      "cycle": "shockwave",
+      "order": 6,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Mily", "de": "Mily" },
+      "dimensions": "Large-scale woven rug",
+      "materials": {
+        "en": "Hand-torn dark-green LDPE plastic bags, linen backing, hand weaving and braiding",
+        "de": "Handgerissene dunkelgrüne LDPE-Plastiktüten, Leinengrund, Handweberei und Flechttechnik"
+      },
+      "cover": "media/mily.jpg",
+      "gallery": [
+        { "src": "media/mily.jpg", "cap": { "en": "Material and braiding study", "de": "Material- und Flechtstudie" } }
+      ],
+      "text": {
+        "en": [
+          "I wanted to make a large woven rug depicting a flattened field of sedge grass and to braid the “grass” into plaits. For a long time, the piece was simply called Mily (“sweet” / “dear”), because I could not yet sense its underlying meaning. Working through the technique, it became clear that yarn would not give the right effect: I needed flat, flexible strips tapering to a fine tip. What actually worked was dark-green plastic bags, cut and torn by hand into narrow ribbons.",
+          "Once the material, form, and working title came together, the meaning suddenly hit home. In Russian, the same word (polegshiye) describes both grass flattened by rain and soldiers fallen in battle. And mily (“dear one”) is also how people address someone close who has died—with a quiet, bitter reproach: why did you have to die? Ultimately, this is a work about grief for those fallen in war."
+        ],
+        "de": [
+          "Ich wollte einen großen gewobenen Wand- oder Bodenbehang eines niedergedrückten Riedgrasfeldes herstellen und das „Gras“ zu Zöpfen flechten. Lange hieß die Arbeit einfach Mily („lieb“ / „mein Lieber“), weil ich darin noch keine tiefere Bedeutungsebene spürte. Bei der Ausarbeitung der Technik zeigte sich, dass Garn nicht die richtige Wirkung ergab: Es brauchte flache, biegsame, spitz zulaufende Streifen. Was stattdessen funktionierte, waren dunkelgrüne Plastiktüten, von Hand in schmale Bänder geschnitten und gerissen.",
+          "Als Material, Form und Arbeitstitel zusammenkamen, offenbarte sich plötzlich der Kern. Im Russischen bezeichnet dasselbe Wort (polegschije) sowohl niedergedrücktes Gras als auch im Kampf gefallene Soldaten. Und mit mily („mein Lieber“) spricht man oft einen verstorbenen nahestehenden Menschen an — mit einem leisen, bitteren Vorwurf: warum musstest du nur sterben? Im Grunde ist es eine Arbeit über die Trauer um die im Krieg Gefallenen."
+        ]
+      }
+    },
+    {
+      "slug": "look",
+      "cycle": "around",
+      "order": 1,
+      "stage": "in-progress",
+      "year": "",
+      "title": { "en": "Look", "de": "Look" },
+      "dimensions": "Diptych + connecting woven runner",
+      "materials": {
+        "en": "Canvas, texture paste, acrylic, gold leaf, woven textile / carpet",
+        "de": "Leinwand, Strukturpaste, Acryl, Blattgold, gewebtes Textil / Teppich"
+      },
+      "cover": "media/look.jpg",
+      "gallery": [
+        { "src": "media/look.jpg", "cap": { "en": "Spatial configuration study (currently in rework)", "de": "Raumstudie (derzeit in Überarbeitung)" } }
+      ],
+      "text": {
+        "en": [
+          "The first version (2025, two 200 × 100 cm canvases) did not work: the intended face failed to read beneath the layer of acrylic, and the narrow proportions distorted the scale. The work is being remade from scratch. The proportions will be wider, and the contours of the face will first be built up in texture paste so that they emerge subtly through the monochrome surface, like a figure beneath a veil. Gold replaces beige along the horizontal bands, with the two canvases constructed as inversions of one another.",
+          "They will be linked in space by a woven textile strip—the material trace of centuries of exchange between cultures unable to speak to each other directly."
+        ],
+        "de": [
+          "Die erste Fassung (2025, zwei Leinwände à 200 × 100 cm) funktionierte nicht: Unter der Acrylschicht blieb das intendierte Gesicht unlesbar, und die schmalen Proportionen brachen den Maßstab. Die Arbeit entsteht nun neu. Die Proportionen werden breiter, und die Gesichtszüge werden zunächst mit Strukturpaste modelliert, sodass sie sich sanft durch die monochrome Oberfläche abzeichnen — wie eine Figur unter einem Schleier. An die Stelle von Beige tritt Gold auf den horizontalen Streifen; die beiden Leinwände sind als Inversionen voneinander aufgebaut.",
+          "Verbunden werden sie im Raum durch eine gewebte Textilbahn — das materielle Zeugnis einer jahrhundertelangen Wechselwirkung zwischen Kulturen, die nicht unmittelbar miteinander kommunizieren können."
+        ]
+      }
+    },
+    {
+      "slug": "yin-yang",
+      "cycle": "around",
+      "order": 2,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Yin-Yang", "de": "Yin-Yang" },
+      "dimensions": "Mosaic diptych",
+      "materials": {
+        "en": "Matte ceramic tiles, kiln-fired ceramic decal (documentary photography), mosaic assembly",
+        "de": "Matte Keramikfliesen, eingebranntes Keramik-Dekal (Dokumentarfotografie), Mosaiksatz"
+      },
+      "cover": "",
+      "gallery": [],
+      "text": {
+        "en": [
+          "A mosaic diptych based on classic Chinese Dragon and Tiger ink scrolls, where the silhouettes barely emerge through a pale mist. Instead of stone or smalt, the raw tesserae are matte ceramic tiles onto which documentary photographs have been transferred via ceramic decal and kiln-fired: on one side, proxy wars waged by First World powers in the Global South; on the other, terrorist attacks inside First World countries. When assembling the mosaic, individual photographs are not preserved as legible scenes—the tiles are cut and sorted strictly by tonal value, just like ordinary stone or smalt."
+        ],
+        "de": [
+          "Ein Mosaik-Diptychon nach dem Vorbild klassischer chinesischer Drache-und-Tiger-Tuscherollen, auf denen sich die Silhouetten kaum aus einem blassen Nebel abzeichnen. Statt Stein oder Smalte dient matte Keramikfliese als Rohmaterial, auf die Dokumentarfotografien mittels keramischem Abziehbild (Dekal) übertragen und eingebrannt werden: auf der einen Seite Stellvertreterkriege von Ländern der „Ersten Welt“ im Globalen Süden, auf der anderen Terroranschläge in Ländern der „Ersten Welt“. Beim Setzen des Mosaiks bleiben die einzelnen Aufnahmen nicht als Motive lesbar — die Fliesen werden gebrochen und streng nach Tonwert sortiert, wie gewöhnliches Gestein oder Smalte."
+        ]
+      }
+    },
+    {
+      "slug": "glass-ceiling",
+      "cycle": "around",
+      "order": 3,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Glass Ceiling", "de": "Gläserne Decke" },
+      "dimensions": "Walk-through room · suspension height 180–185 cm",
+      "materials": {
+        "en": "Transparent glass, red crystal beads, thread, adhesive, structural suspension",
+        "de": "Transparentes Glas, rote Kristallperlen, Fäden, Klebstoff, Hängekonstruktion"
+      },
+      "cover": "media/ceiling.jpg",
+      "gallery": [
+        { "src": "media/ceiling.jpg", "cap": { "en": "Spatial concept study", "de": "Raumkonzept" } }
+      ],
+      "text": {
+        "en": [
+          "A walk-through room fitted with a transparent glass ceiling suspended at a height of 180–185 cm, punctured in several places. To pass through the space, visitors have to physically duck. The edges of the openings are trimmed with red crystal beads that catch the light while immediately recalling cuts and blood.",
+          "The installation invites viewers to feel how isolated examples of a ceiling being broken through do not mean it no longer exists—nor do they make moving beneath or through it any easier."
+        ],
+        "de": [
+          "Ein begehbarer Raum, in dem auf einer Höhe von 180 bis 185 cm eine transparente Glasdecke mit mehreren Durchbrüchen eingezogen ist. Um den Raum zu durchqueren, müssen sich die Besucherinnen und Besucher körperlich bücken. Die Ränder der Öffnungen sind mit roten Kristallperlen besetzt, die im Licht funkeln und zugleich unmittelbar an Schnitte und Blut erinnern.",
+          "Die Installation macht physisch erfahrbar, dass einzelne Beispiele einer durchbrochenen Decke nicht bedeuten, dass sie verschwunden wäre — und das Vorankommen darunter oder hindurch keineswegs leichter wird."
+        ]
+      }
+    },
+    {
+      "slug": "survival-game",
+      "cycle": "around",
+      "order": 6,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Survival Game", "de": "Überlebensspiel" },
+      "dimensions": "Glass chess table",
+      "materials": {
+        "en": "Clear and frosted cast/blown glass",
+        "de": "Klares und mattiertes Glas"
+      },
+      "cover": "media/game.jpg",
+      "gallery": [
+        { "src": "media/game.jpg", "cap": { "en": "Concept study", "de": "Konzeptstudie" } },
+        { "src": "media/game-1.jpg", "cap": { "en": "Piece silhouette study", "de": "Studie der Figuren" } },
+        { "src": "media/game-2.jpg", "cap": { "en": "Board position study", "de": "Studie der Spielstellung" } }
+      ],
+      "text": {
+        "en": [
+          "A glass chessboard displaying a finished game. Transparent pieces enclosing silhouettes of buildings (civilization) outnumber the others across the board, while frosted pieces shaped with hints of animals (nature) are in the minority. Yet according to the actual chess position, the frosted pieces have won: a viewer who does not play chess sees one picture, while anyone who reads the board sees the exact opposite."
+        ],
+        "de": [
+          "Ein gläsernes Schachbrett mit einer abgeschlossenen Partie. Transparente Figuren mit Gebäudesilhouetten im Inneren (Zivilisation) dominieren zahlenmäßig das Feld, während mattierte Figuren mit Tierumrissen (Natur) in der Minderheit sind. Nach der tatsächlichen Schachstellung jedoch gewinnen die mattierten Figuren: Wer kein Schach spielt, sieht ein Bild — wer die Stellung liest, genau das Gegenteil."
+        ]
+      }
+    },
+    {
+      "slug": "wolf-in-sheeps-clothing",
+      "cycle": "around",
+      "order": 5,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Wolf in Sheep's Clothing", "de": "Wolf im Schafspelz" },
+      "dimensions": "Spatial installation",
+      "materials": {
+        "en": "Fixed binocular viewer with photograph, two life-sized costumed figures in worn business suits",
+        "de": "Fest montiertes Fernglas mit Fotografie, zwei lebensgroße Figuren in abgetragenen Anzügen"
+      },
+      "cover": "",
+      "gallery": [],
+      "text": {
+        "en": [
+          "A spatial installation: in the center of the room stands a fixed binocular viewer, drawing a line of visitors waiting to look inside. Through the lenses (a photograph) appear two strange life-sized costumed figures—slightly resembling Homunculus Loxodontus (Zhdun) in silhouette, dressed in worn business jackets, neither cute nor frightening: a wolf and a sheep. After looking through the viewer, the visitor walks toward the exit—and right before leaving, encounters the exact same two figures standing there in person, departing with a lingering sense of absurd bewilderment."
+        ],
+        "de": [
+          "Eine Rauminstallation: In der Mitte des Raumes steht ein fest montiertes Fernglas, vor dem sich die Besucherinnen und Besucher anstellen. Durch das Okular ist eine Fotografie zweier seltsamer lebensgroßer Figuren zu sehen — in der Silhouette leicht an Homunculus Loxodontus (Schdun) erinnernd, in abgetragener Geschäftskleidung (Sakkos), weder niedlich noch bedrohlich: ein Wolf und ein Schaf. Nach dem Blick durch das Fernglas geht das Publikum weiter zum Ausgang — und begegnet dort plötzlich genau denselben beiden Figuren leibhaftig. Man verlässt den Raum mit einem Gefühl absurder Ratlosigkeit."
+        ]
+      }
+    },
+    {
+      "slug": "untitled-fish",
+      "cycle": "around",
+      "order": 4,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Fish in a Cube", "de": "Fische im Kubus" },
+      "dimensions": "120 × 120 × 120 cm",
+      "materials": {
+        "en": "Black industrial metal cube, 15–20 transparent lampworked borosilicate glass fish, focused overhead light",
+        "de": "Schwarzer industrieller Metallkubus, 15–20 transparente Glasfische (Lampwork, Borosilikatglas), gerichtetes Licht"
+      },
+      "cover": "media/fish.jpg",
+      "gallery": [
+        { "src": "media/fish.jpg", "cap": { "en": "Cube & suspended glass fish study", "de": "Studie Kubus und schwebende Glasfische" } },
+        { "src": "media/fish-1.jpg", "cap": { "en": "Glass form study I", "de": "Glasstudie I" } },
+        { "src": "media/fish-2.jpg", "cap": { "en": "Glass form study II", "de": "Glasstudie II" } },
+        { "src": "media/fish-3.jpg", "cap": { "en": "Glass form study III", "de": "Glasstudie III" } }
+      ],
+      "text": {
+        "en": [
+          "A black industrial metal cube (120 × 120 × 120 cm) inside which a shoal of 15–20 transparent lampworked glass fish is suspended in focused light.",
+          "Honestly, I do not know what this work is about—ecology, techno-optimism or techno-pessimism, or whether it is simply beautiful. Yet it was the very first project to enter my head back when I was still a student, and in part that is why it remains dear to me."
+        ],
+        "de": [
+          "Ein schwarzer industrieller Metallkubus (120 × 120 × 120 cm), in dem ein Schwarm von 15 bis 20 transparenten, in Lampwork-Technik gefertigten Glasfischen im gerichteten Licht schwebt.",
+          "Ehrlich gesagt weiß ich nicht, wovon diese Arbeit handelt — von Ökologie, Techno-Optimismus oder Techno-Pessimismus, oder ob sie einfach nur schön ist. Doch es war das allererste Projekt, das mir noch während des Studiums in den Sinn kam, und auch deshalb liegt es mir am Herzen."
+        ]
+      }
+    },
+    {
+      "slug": "form-of-existence",
+      "cycle": "inside",
+      "order": 3,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Form of Existence", "de": "Existenzformen" },
+      "dimensions": "Core ~30 cm · overall Ø 200–250 cm",
+      "materials": {
+        "en": "Epoxy clay, steel stand & removable needles, 7 interchangeable shells (mirror, chrome, Tyvek, feathers, wool felt, tulle, concrete-like cubes)",
+        "de": "Epoxidmasse, Stahlständer & abnehmbare Nadeln, 7 austauschbare Hüllen (Spiegel, Chrom, Tyvek, Federn, Wollfilz, Tüll, Betonwürfel)"
+      },
+      "displayNote": {
+        "en": "Focused spotlighting in a darkened room; shadows cast by the needles and tips extend the sculpture into space.",
+        "de": "Akzentlicht in einem abgedunkelten Raum; die Schatten der Nadeln und Aufsätze erweitern die Skulptur in den Raum hinein."
+      },
+      "cover": "media/heart.jpg",
+      "gallery": [
+        { "src": "media/heart.jpg", "cap": { "en": "Sculpture concept", "de": "Skulpturenkonzept" } },
+        { "src": "media/heart-1.jpg", "cap": { "en": "Interchangeable shells study", "de": "Studie der austauschbaren Hüllen" } }
+      ],
+      "text": {
+        "en": [
+          "A sculpture 2–2.5 meters in diameter: an anatomical heart (~30 cm) pierced by removable steel needles up to a meter long, forming an outer heart silhouette. Seven interchangeable outer layers can be fitted onto the tips of the needles: mirror squares (concealing the core and fracturing the viewer's reflection), chrome spheres (a festive, impenetrable shell), white Tyvek flowers (sterile, artificial purity), ostrich feathers (a shapeless mass swallowing the form), wool felt balls (a soft buffer shielding others from the sharp needles), down and tulle (a delicate veil through which the steel remains visible), and grey concrete-like cubes (heavy armor).",
+          "The piece operates in two modes: either its exterior is periodically changed by the organizers, or visitors pick elements from trays and slide them onto the needles themselves."
+        ],
+        "de": [
+          "Eine Skulptur mit einem Durchmesser von 2 bis 2,5 Metern: ein anatomisches Herz (ca. 30 cm), durchbohrt von abnehmbaren Stahlnadeln bis zu einem Meter Länge, die eine äußere Herzsilhouette bilden. Auf die Spitzen der Nadeln lassen sich sieben austauschbare Hüllen stecken: Spiegelquadrate (verbergen den Kern und zerlegen das Spiegelbild der Betrachtenden), Chromkugeln (eine festliche, undurchdringliche Schale), weiße Tyvek-Blüten (sterile, künstliche Reinheit), Straußenfedern (eine formlose Masse, die den Umriss verschluckt), Wollfilzkugeln (ein weicher Puffer, der andere vor den scharfen Nadeln schützt), Daunen und Tüll (eine zarte Hülle, durch die der Stahl dennoch sichtbar bleibt) sowie graue Betonwürfel (eine schwere Rüstung).",
+          "Die Arbeit funktioniert in zwei Modi: Entweder verändern die Veranstaltenden regelmäßig das Erscheinungsbild, oder die Besucherinnen und Besucher nehmen selbst Elemente aus Schalen und stecken sie auf die Nadeln."
+        ]
+      }
+    },
+    {
+      "slug": "the-garden",
+      "cycle": "inside",
+      "order": 1,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "The Garden", "de": "Der Garten" },
+      "dimensions": "Spatial installation",
+      "materials": {
+        "en": "Glass vases with mirrored galvanic coating, painted ceramic saucers",
+        "de": "Glasvasen mit galvanischer Spiegelbeschichtung, bemalte Untertassen"
+      },
+      "cover": "media/garden.jpg",
+      "gallery": [
+        { "src": "media/garden.jpg", "cap": { "en": "Optical reflection study", "de": "Optische Reflexionsstudie" } },
+        { "src": "media/garden-1.jpg", "cap": { "en": "Saucer pattern & vase reflection", "de": "Muster und Vasenreflexion" } }
+      ],
+      "text": {
+        "en": [
+          "A space arranged with large saucers painted in colorful abstract patterns, each holding a glass vase with a mirrored coating. Reflected across the curved mirrored walls, the flat patterns gather into shimmering, three-dimensional flowers.",
+          "Something like this is how I experience my inner world."
+        ],
+        "de": [
+          "Ein Raum, in dem große Untertassen mit farbigen abstrakten Mustern stehen, darauf jeweils Glasvasen mit spiegelnder Beschichtung. In den gekrümmten Spiegelwänden fügen sich die flachen Muster zu dreidimensionalen, schimmernden Blüten zusammen.",
+          "Ungefähr so empfinde ich meine innere Welt."
+        ]
+      }
+    },
+    {
+      "slug": "between-the-end-and-infinity",
+      "cycle": "inside",
+      "order": 4,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Between the End and Infinity", "de": "Zwischen Ende und Unendlichkeit" },
+      "dimensions": "100 × 100 cm lightboxes",
+      "materials": {
+        "en": "Triplex mirror glass, wood, acrylic, LED lighting",
+        "de": "Verbund-Spiegelglas, Holz, Acryl, LED-Beleuchtung"
+      },
+      "cover": "media/between.jpg",
+      "gallery": [
+        { "src": "media/between.jpg", "cap": { "en": "Infinity mirror lightbox study", "de": "Studie Spiegeltunnel-Leuchtkasten" } },
+        { "src": "media/between-1.jpg", "cap": { "en": "Detail study", "de": "Detailstudie" } }
+      ],
+      "text": {
+        "en": [
+          "My brother grew up very smart: from an early age, his favorite books were encyclopedias on dinosaurs, biology, and physics. And I was… well, I was interested in climbing trees and cutting paper into little triangles. One day, my brother shared something he had just learned: the universe is infinite. I tried to picture that and couldn't. So I decided to picture the end of the universe instead—and couldn't do that either: there must always be something beyond an end, and if the universe is “everything,” then that “something” is still the universe. After agonizing over it all day, five-year-old me decided before falling asleep to place pink elephants between the end and infinity—defying all logic, yet releasing me from an unsolvable contradiction.",
+          "The objects are 100 × 100 cm lightboxes creating an infinite mirrored tunnel into which pink elephants recede."
+        ],
+        "de": [
+          "Mein Bruder wuchs als sehr kluges Kind auf: Schon früh waren seine Lieblingsbücher Enzyklopädien über Dinosaurier, Biologie und Physik. Und ich … nun ja, mich interessierte es, auf Bäume zu klettern und Papier in kleine Dreiecke zu schneiden. Eines Tages erzählte mir mein Bruder von dem, was er gerade gelernt hatte: Das Universum ist unendlich. Ich versuchte, mir das vorzustellen — und scheiterte. Also beschloss ich, mir stattdessen das Ende des Universums vorzustellen — und scheiterte wieder: Hinter jedem Ende muss es ja noch etwas geben, und wenn das Universum „alles“ ist, dann gehört dieses „Etwas“ noch immer zum Universum. Nachdem ich mich den ganzen Tag damit gequält hatte, beschloss ich als Fünfjährige vor dem Einschlafen, zwischen dem Ende und der Unendlichkeit rosa Elefanten anzusiedeln — jenseits jeder Logik, aber als Befreiung aus einem unlösbaren Widerspruch.",
+          "Die Objekte sind Leuchtkästen (100 × 100 cm) mit dem Effekt eines endlosen Spiegeltunnels, in dem rosa Elefanten verschwinden."
+        ]
+      }
+    },
+    {
+      "slug": "kaleidoscope",
+      "cycle": "inside",
+      "order": 2,
+      "stage": "concept",
+      "year": "",
+      "title": { "en": "Kaleidoscope / Stained Glass", "de": "Kaleidoskop / Glasfenster" },
+      "dimensions": "Suspended room installation",
+      "materials": {
+        "en": "Folded-paper lanterns, miniature bulbs, 3D optical alignment",
+        "de": "Fächerförmige Papierlaternen, Miniaturlampen, 3D-Ausrichtung"
+      },
+      "cover": "",
+      "gallery": [],
+      "text": {
+        "en": [
+          "A suspended spatial installation made of illuminated folded-paper lanterns of varying shapes: entering the room, you see only floating lights; upon leaving and looking back, they align into the silhouette of a rose window from a French cathedral—the sensation of that moment when disconnected episodes of life suddenly fall into a single coherent picture in retrospect."
+        ],
+        "de": [
+          "Eine hängende Rauminstallation aus leuchtenden, fächerförmigen Papierlaternen unterschiedlicher Formen: Beim Betreten des Raumes sieht man bloß schwebende Lichter; beim Hinausgehen und Zurückblicken fügen sie sich plötzlich zur Silhouette einer Fensterrose einer französischen Kathedrale zusammen — das Gefühl jenes Augenblicks, in dem unzusammenhängende Episoden des Lebens im Rückblick ein Ganzes ergeben."
+        ]
+      }
+    }
+  ]
+}

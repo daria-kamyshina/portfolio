@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Look — Torf</title>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body class="page-work">
+  <header class="topbar">
+    <a href="../index.html#top" class="nav-logo">Torf</a>
+    <nav class="nav-links">
+      <a href="../index.html#statement">Statement</a>
+      <a href="../index.html#shockwave">Shockwave</a>
+      <a href="../index.html#around">Around</a>
+      <a href="../index.html#inside">Inside</a>
+      <a href="../index.html#cv">CV</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn active" data-set-lang="en" type="button">EN</button>
+      <button class="lang-btn" data-set-lang="de" type="button">DE</button>
+      <button class="pdf-btn" onclick="window.print()" type="button">PDF</button>
+    </div>
+  </header>
+
+  <main class="work-main">
+    <div class="work-crumb">
+      <a href="../index.html#around">← Around</a>
+      <span>Around</span>
+    </div>
+
+    <header class="work-header">
+      <span class="badge"><span data-lang="en">In Rework</span><span data-lang="de">In Überarbeitung</span></span>
+      <h1 class="work-h1">
+        <span data-lang="en">Look</span>
+        <span data-lang="de">Look</span>
+      </h1>
+    </header>
+
+    <div class="work-layout">
+            <div class="gallery-viewer" id="galleryViewer">
+        <div class="gallery-stage" id="galleryStage" data-src="../media/look.jpg" data-cap-en="Spatial configuration study (currently in rework)" data-cap-de="Raumstudie (derzeit in Überarbeitung)">
+          <img id="galleryMain" src="../media/look.jpg" alt="Look" />
+        </div>
+        <div class="gallery-cap">
+          <span id="galleryCap">
+            <span data-lang="en">Spatial configuration study (currently in rework)</span>
+            <span data-lang="de">Raumstudie (derzeit in Überarbeitung)</span>
+          </span>
+          <span>
+            <span data-lang="en">Click image to enlarge</span>
+            <span data-lang="de">Zum Vergrößern klicken</span>
+          </span>
+        </div>
+        
+        
+      </div>
+
+      <div class="work-sticky">
+        <div class="work-prose">
+          <p data-lang="en">The first version (2025, two 200 × 100 cm canvases) did not work: the intended face failed to read beneath the layer of acrylic, and the narrow proportions distorted the scale. The work is being remade from scratch. The proportions will be wider, and the contours of the face will first be built up in texture paste so that they emerge subtly through the monochrome surface, like a figure beneath a veil. Gold replaces beige along the horizontal bands, with the two canvases constructed as inversions of one another.</p>
+          <p data-lang="en">They will be linked in space by a woven textile strip—the material trace of centuries of exchange between cultures unable to speak to each other directly.</p>
+          <p data-lang="de">Die erste Fassung (2025, zwei Leinwände à 200 × 100 cm) funktionierte nicht: Unter der Acrylschicht blieb das intendierte Gesicht unlesbar, und die schmalen Proportionen brachen den Maßstab. Die Arbeit entsteht nun neu. Die Proportionen werden breiter, und die Gesichtszüge werden zunächst mit Strukturpaste modelliert, sodass sie sich sanft durch die monochrome Oberfläche abzeichnen — wie eine Figur unter einem Schleier. An die Stelle von Beige tritt Gold auf den horizontalen Streifen; die beiden Leinwände sind als Inversionen voneinander aufgebaut.</p>
+          <p data-lang="de">Verbunden werden sie im Raum durch eine gewebte Textilbahn — das materielle Zeugnis einer jahrhundertelangen Wechselwirkung zwischen Kulturen, die nicht unmittelbar miteinander kommunizieren können.</p>
+        </div>
+        <div class="specs-box">
+          <div class="spec-row">
+            <span class="spec-key"><span data-lang="en">Year / Stage</span><span data-lang="de">Jahr / Stand</span></span>
+            <span>
+              <span data-lang="en">In Rework</span>
+              <span data-lang="de">In Überarbeitung</span>
+            </span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key"><span data-lang="en">Dimensions</span><span data-lang="de">Maße</span></span>
+            <span>Diptych + connecting woven runner</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key"><span data-lang="en">Materials</span><span data-lang="de">Materialien</span></span>
+            <span>
+              <span data-lang="en">Canvas, texture paste, acrylic, gold leaf, woven textile / carpet</span>
+              <span data-lang="de">Leinwand, Strukturpaste, Acryl, Blattgold, gewebtes Textil / Teppich</span>
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <nav class="work-pager">
+      <a href="../mily/index.html">
+        ← <span data-lang="en">Mily</span><span data-lang="de">Mily</span>
+      </a>
+      <a href="../index.html#around">
+        <span data-lang="en">All works</span><span data-lang="de">Alle Arbeiten</span>
+      </a>
+      <a href="../yin-yang/index.html">
+        <span data-lang="en">Yin-Yang</span><span data-lang="de">Yin-Yang</span> →
+      </a>
+    </nav>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lb-controls">
+      <button class="lb-btn" id="lbPrev" type="button">←</button>
+      <button class="lb-btn" id="lbNext" type="button">→</button>
+      <button class="lb-btn" id="lbClose" type="button">✕</button>
+    </div>
+    <img id="lbImg" src="" alt="" />
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+
+  <footer>
+    <div>
+      <strong>Daria Kamyshina (Torf)</strong> ·
+      <span data-lang="en">Tbilisi · Stuttgart · San Francisco</span>
+      <span data-lang="de">Tiflis · Stuttgart · San Francisco</span>
+    </div>
+    <div>
+      <a href="mailto:dkamysina@gmail.com">dkamysina@gmail.com</a> ·
+      <a href="https://www.instagram.com/torf_art" target="_blank" rel="noopener">@torf_art</a>
+    </div>
+  </footer>
+  <script src="../src/app.js"></script>
+</body>
+</html>

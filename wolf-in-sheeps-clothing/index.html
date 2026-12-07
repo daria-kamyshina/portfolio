@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolf in Sheep&#x27;s Clothing — Torf</title>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body class="page-work">
+  <header class="topbar">
+    <a href="../index.html#top" class="nav-logo">Torf</a>
+    <nav class="nav-links">
+      <a href="../index.html#statement">Statement</a>
+      <a href="../index.html#shockwave">Shockwave</a>
+      <a href="../index.html#around">Around</a>
+      <a href="../index.html#inside">Inside</a>
+      <a href="../index.html#cv">CV</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn active" data-set-lang="en" type="button">EN</button>
+      <button class="lang-btn" data-set-lang="de" type="button">DE</button>
+      <button class="pdf-btn" onclick="window.print()" type="button">PDF</button>
+    </div>
+  </header>
+
+  <main class="work-main">
+    <div class="work-crumb">
+      <a href="../index.html#around">← Around</a>
+      <span>Around</span>
+    </div>
+
+    <header class="work-header">
+      <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+      <h1 class="work-h1">
+        <span data-lang="en">Wolf in Sheep&#x27;s Clothing</span>
+        <span data-lang="de">Wolf im Schafspelz</span>
+      </h1>
+    </header>
+
+    <div class="work-layout">
+            <div class="plate-frame concept" style="aspect-ratio: 4/3;">
+        <div class="sketch-placeholder">
+          <div class="sp-title">
+            <span data-lang="en">Wolf in Sheep&#x27;s Clothing</span>
+            <span data-lang="de">Wolf im Schafspelz</span>
+          </div>
+          <div class="sp-note">
+            <span data-lang="en">Visual sketch in progress</span>
+            <span data-lang="de">Visuelle Skizze in Arbeit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-sticky">
+        <div class="work-prose">
+          <p data-lang="en">A spatial installation: in the center of the room stands a fixed binocular viewer, drawing a line of visitors waiting to look inside. Through the lenses (a photograph) appear two strange life-sized costumed figures—slightly resembling Homunculus Loxodontus (Zhdun) in silhouette, dressed in worn business jackets, neither cute nor frightening: a wolf and a sheep. After looking through the viewer, the visitor walks toward the exit—and right before leaving, encounters the exact same two figures standing there in person, departing with a lingering sense of absurd bewilderment.</p>
+          <p data-lang="de">Eine Rauminstallation: In der Mitte des Raumes steht ein fest montiertes Fernglas, vor dem sich die Besucherinnen und Besucher anstellen. Durch das Okular ist eine Fotografie zweier seltsamer lebensgroßer Figuren zu sehen — in der Silhouette leicht an Homunculus Loxodontus (Schdun) erinnernd, in abgetragener Geschäftskleidung (Sakkos), weder niedlich noch bedrohlich: ein Wolf und ein Schaf. Nach dem Blick durch das Fernglas geht das Publikum weiter zum Ausgang — und begegnet dort plötzlich genau denselben beiden Figuren leibhaftig. Man verlässt den Raum mit einem Gefühl absurder Ratlosigkeit.</p>
+        </div>
+        <div class="specs-box">
+          <div class="spec-row">
+            <span class="spec-key"><span data-lang="en">Year / Stage</span><span data-lang="de">Jahr / Stand</span></span>
+            <span>
+              <span data-lang="en">Concept / Proposal</span>
+              <span data-lang="de">Konzept / Entwurf</span>
+            </span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key"><span data-lang="en">Dimensions</span><span data-lang="de">Maße</span></span>
+            <span>Spatial installation</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key"><span data-lang="en">Materials</span><span data-lang="de">Materialien</span></span>
+            <span>
+              <span data-lang="en">Fixed binocular viewer with photograph, two life-sized costumed figures in worn business suits</span>
+              <span data-lang="de">Fest montiertes Fernglas mit Fotografie, zwei lebensgroße Figuren in abgetragenen Anzügen</span>
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <nav class="work-pager">
+      <a href="../untitled-fish/index.html">
+        ← <span data-lang="en">Fish in a Cube</span><span data-lang="de">Fische im Kubus</span>
+      </a>
+      <a href="../index.html#around">
+        <span data-lang="en">All works</span><span data-lang="de">Alle Arbeiten</span>
+      </a>
+      <a href="../survival-game/index.html">
+        <span data-lang="en">Survival Game</span><span data-lang="de">Überlebensspiel</span> →
+      </a>
+    </nav>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lb-controls">
+      <button class="lb-btn" id="lbPrev" type="button">←</button>
+      <button class="lb-btn" id="lbNext" type="button">→</button>
+      <button class="lb-btn" id="lbClose" type="button">✕</button>
+    </div>
+    <img id="lbImg" src="" alt="" />
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+
+  <footer>
+    <div>
+      <strong>Daria Kamyshina (Torf)</strong> ·
+      <span data-lang="en">Tbilisi · Stuttgart · San Francisco</span>
+      <span data-lang="de">Tiflis · Stuttgart · San Francisco</span>
+    </div>
+    <div>
+      <a href="mailto:dkamysina@gmail.com">dkamysina@gmail.com</a> ·
+      <a href="https://www.instagram.com/torf_art" target="_blank" rel="noopener">@torf_art</a>
+    </div>
+  </footer>
+  <script src="../src/app.js"></script>
+</body>
+</html>

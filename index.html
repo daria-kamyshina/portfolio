@@ -1,493 +1,404 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <base href="/portfolio/">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Torf | Kamyshina Daria</title>
-
-    <link href="https://api.fontshare.com/v2/css?f[]=switzer@200,300,400,500&display=swap" rel="stylesheet">
-    <link href="https://fonts.cdnfonts.com/css/optima" rel="stylesheet">
-    <link href="https://fonts.cdnfonts.com/css/ballonest" rel="stylesheet">
-
-    <style>
-        :root {
-            --font-main: 'Switzer', sans-serif;
-            --font-title: 'Optima', sans-serif;
-            --font-sign: 'Ballonest', cursive;
-            --color-bg: #0a0a0a; 
-            --color-deep-black: #020102; 
-            --color-text: #e0e0e0;
-            --color-muted: #888;
-            --color-border: rgba(255,255,255,0.1);
-            --padding-left-content: clamp(2rem, 8vw, 15rem); 
-        }
-
-        /* --- LANG SWITCHER --- */
-        .lang-switcher {
-            position: fixed;
-            top: 2rem;
-            right: 2rem;
-            z-index: 100;
-            display: flex;
-            gap: 1rem;
-        }
-
-        .lang-btn {
-            background: none;
-            border: none;
-            color: var(--color-muted);
-            font-family: var(--font-main);
-            font-size: 10px;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            cursor: pointer;
-            transition: color 0.3s;
-            padding-bottom: 2px;
-            border-bottom: 1px solid transparent;
-        }
-
-        .lang-btn.active {
-            color: #fff;
-            border-bottom: 1px solid #fff;
-        }
-
-        .lang-btn:hover { color: #fff; }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            background-color: var(--color-bg);
-            color: var(--color-text);
-            overflow-x: hidden; 
-            width: 100vw;
-            font-family: var(--font-main);
-            font-weight: 300;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .axis-padding { padding-left: var(--padding-left-content); padding-right: 2rem; }
-
-        .section-header-small {
-            font-family: var(--font-main); font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
-            margin-bottom: 2rem; opacity: 0.4; font-weight: 400; border-bottom: 1px solid var(--color-border);
-            padding-bottom: 0.5rem; display: inline-block;
-        }
-
-        .paragraph { font-size: 1.1rem; line-height: 1.6; margin-bottom: 1.5rem; color: #bbb; font-weight: 300; }
-        .paragraph strong { font-weight: 500; color: #f0f0f0; }
-
-        .hero { position: relative; width: 100%; height: 100vh; background-image: url('img/Torf_hero.jpg'); background-size: cover; background-position: center; }
-        .hero::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4) 70%, var(--color-bg) 100%); pointer-events: none; }
-        
-        .brand-signature { position: absolute; top: 62%; left: 28%; transform: translate(-50%, -50%) rotate(-5deg); z-index: 10; font-family: var(--font-sign); font-size: clamp(8rem, 22vw, 18rem); color: #f0f0f0; line-height: 1; text-shadow: 2px 2px 30px rgba(0,0,0,0.6); opacity: 0.95; pointer-events: none; }
-        
-        .hero-content { position: absolute; bottom: 12%; right: 12%; z-index: 10; text-align: left; max-width: 450px; }
-        .artist-name { font-family: var(--font-title); text-transform: uppercase; font-weight: 400; font-size: 1.5rem; letter-spacing: 0.1em; margin-bottom: 0.5rem; color: #fff; }
-        .portfolio-year { font-family: var(--font-main); font-size: 10px; text-transform: uppercase; letter-spacing: 0.4em; color: #666; margin-bottom: 1.5rem; }
-        .tags { font-weight: 300; font-size: 0.85rem; color: #888; text-transform: uppercase; letter-spacing: 0.15em; }
-
-        .container { max-width: 1440px; margin: 0 auto; padding-top: 10rem; padding-left: var(--padding-left-content); padding-right: 2rem; padding-bottom: 6rem; }
-        .cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
-        .cv-item { margin-bottom: 3rem; }
-        .cv-item h3 { font-family: var(--font-title); font-size: 1.1rem; font-weight: 400; color: #fff; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
-        .cv-item p { font-size: 0.9rem; color: var(--color-muted); line-height: 1.6; }
-        .cv-list { list-style: none; margin-top: 1rem; }
-        .cv-list li { position: relative; padding-left: 1rem; margin-bottom: 0.5rem; font-size: 0.85rem; color: var(--color-muted); line-height: 1.4; }
-        .cv-list li::before { content: '—'; position: absolute; left: 0; color: #333; }
-
-        .statement-section-full { position: relative; width: 100%; min-height: 100vh; display: flex; align-items: center; background-color: #000; overflow: hidden; }
-        .statement-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: url('img/Torf_statement.jpg'); background-size: cover; background-position: center; z-index: 0; }
-        .statement-top-fade { position: absolute; top: -1px; left: 0; width: 100%; height: 25vh; background: linear-gradient(to bottom, var(--color-bg) 0%, transparent 100%); z-index: 2; pointer-events: none; }
-        .statement-overlay { position: absolute; top: 0; left: 0; width: 65%; height: 100%; background: linear-gradient(to right, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.8) 40%, transparent 100%); z-index: 1; }
-        .statement-text-wrapper { position: relative; z-index: 5; padding-left: var(--padding-left-content); padding-right: 4rem; max-width: 800px; }
-
-        .narrative-wrapper { position: relative; width: 100%; background-color: var(--color-deep-black); overflow: hidden; }
-        .section-echoes { min-height: 100vh; position: relative; background-image: url('img/Torf_vase.jpg'); background-size: cover; background-position: left center; display: grid; grid-template-columns: 40% 60%; align-items: center; z-index: 1; }
-        .section-echoes::before { content: ''; position: absolute; top: 0; right: 0; width: 70%; height: 100%; background: linear-gradient(to right, transparent 0%, rgba(2,1,2,0.8) 30%, rgba(2,1,2,1) 100%); pointer-events: none; }
-        .echoes-content { position: relative; z-index: 5; padding-right: var(--padding-left-content); padding-left: 4rem; }
-
-        /* --- FISH SECTION --- */
-        .section-boundaries-fish { 
-            position: relative; 
-            width: 100%; 
-            background-color: var(--color-deep-black); 
-            background-image: url('img/Torf_fish.jpg');
-            background-size: 100% auto; 
-            background-position: center bottom; 
-            background-repeat: no-repeat; 
-            mask-image: linear-gradient(to bottom, transparent 0%, black 10%); 
-            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 10%); 
-            padding-bottom: 2rem; 
-        }
-
-        .boundaries-content-wrapper { display: grid; grid-template-columns: 55% 45%; padding-top: 15vh; padding-left: var(--padding-left-content); position: relative; z-index: 15; }
-        .boundaries-text-col { padding-right: 2rem; padding-bottom: 10vh; }
-
-        /* --- LINK STYLES --- */
-        .collection-link { 
-            text-decoration: none; 
-            display: flex; 
-            width: fit-content; 
-            cursor: pointer; 
-            margin-bottom: 2rem; 
-            align-items: center;
-        }
-        
-        .title-main { 
-            font-family: var(--font-title); 
-            font-size: 3.5rem; 
-            color: #fff; 
-            line-height: 0.9; 
-            text-transform: uppercase; 
-            letter-spacing: -0.04em; 
-            transition: color 0.4s ease; 
-        }
-        
-        .title-sub { 
-            font-family: var(--font-sign); 
-            font-size: 2.7rem; 
-            color: #666; 
-            line-height: 1; 
-            margin-left: 1rem; 
-            transition: color 0.4s ease; 
-        }
-
-        .arrow-line { display: inline-block; position: relative; height: 10px; transition: width 0.5s cubic-bezier(0.25, 0.1, 0.25, 1); }
-        .arrow-line::before { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: 1px; background: #444; }
-        .arrow-line::after { content: ''; position: absolute; top: 50%; right: 0; width: 6px; height: 6px; border-top: 1px solid #444; border-right: 1px solid #444; transform: translateY(-50%) rotate(45deg); }
-        
-        .link-echoes .arrow-line { width: 50px; margin-left: 15px; }
-        .link-echoes:hover .arrow-line { width: 90px; }
-        
-        .link-boundaries { flex-direction: column; align-items: flex-start; }
-        .link-boundaries .arrow-line { width: 60px; margin-top: 15px; margin-left: 2px; }
-        .link-boundaries:hover .arrow-line { width: 120px; }
-
-.works-grid { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 3rem; row-gap: 1.5rem; margin-top: 3rem; }
-.work-item {
-    font-family: var(--font-title);
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: #666;
-    cursor: pointer;
-    transition: 0.3s;
-    text-decoration: none; /* Убирает подчеркивание у ссылок */
-    display: block; /* Делает всю область ссылки блочной */
-}
-        .work-item:hover { color: #fff; }
-        .desc-text { font-size: 1.05rem; line-height: 1.6; color: #888; margin-bottom: 1.2rem; font-weight: 300; max-width: 600px; }
-
-        /* --- FOOTER STYLES --- */
-        footer { 
-            background-color: transparent;
-            border-top: none; 
-            padding: 4rem 0 6rem;
-            color: var(--color-text); 
-            position: relative;
-            z-index: 20;
-        }
-        
-        .footer-grid { 
-            max-width: 1440px; 
-            margin: 0 auto; 
-            display: grid; 
-            grid-template-columns: 1.5fr 0.4fr 0.8fr 1.2fr 2.5fr; 
-            gap: 2rem; 
-            font-size: 11px; 
-            text-transform: uppercase; 
-            letter-spacing: 0.2em; 
-        }
-
-        .footer-col span { display: block; margin-bottom: 1rem; font-weight: 600; color: #fff; }
-        
-        .footer-header-link {
-            display: block;
-            margin-bottom: 1rem;
-            font-weight: 600;
-            color: #fff;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-        .footer-header-link:hover {
-            color: var(--color-muted);
-            opacity: 0.8;
-        }
-
-        .footer-col a.contact-link { display: block; text-decoration: none; color: inherit; opacity: 0.5; margin-bottom: 0.5rem; }
-        .footer-col a.contact-link:hover { opacity: 1; }
-        
-        .footer-list { list-style: none; opacity: 0.4; text-transform: lowercase; letter-spacing: 0; font-size: 12px; }
-
-        /* Добавь это, чтобы ссылки в списке наследовали серый цвет и менялись при наведении */
-.footer-list a {
-    text-decoration: none;
-    color: inherit;
-    transition: color 0.3s ease;
-}
-
-.footer-list a:hover {
-    color: #fff;
-}
-
-        @media (max-width: 900px) {
-            :root { --padding-left-content: 2rem; }
-            .cv-grid { grid-template-columns: 1fr; }
-            .section-echoes { grid-template-columns: 1fr; }
-            .footer-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
-        }
-        @media (max-width: 600px) {
-            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Torf | Daria Kamyshina</title>
+  <link rel="stylesheet" href="src/styles.css" />
 </head>
-<body>
-
-<nav class="lang-switcher">
-    <button class="lang-btn active" onclick="setLang('en')">EN</button>
-    <button class="lang-btn" onclick="setLang('de')">DE</button>
-</nav>
-
-<section class="hero">
-    <div class="brand-signature">Torf</div>
-    <div class="hero-content">
-        <div class="artist-name">Kamyshina Daria</div>
-        <div class="portfolio-year" data-key="portfolio_year">Portfolio 2026</div>
-        <div class="tags" data-key="hero_tags">Glass Sculpture / Installation / Textile Art</div>
+<body class="page-home">
+  <header class="topbar">
+    <a href="index.html#top" class="nav-logo">Torf</a>
+    <nav class="nav-links">
+      <a href="index.html#statement">Statement</a>
+      <a href="index.html#shockwave">Shockwave</a>
+      <a href="index.html#around">Around</a>
+      <a href="index.html#inside">Inside</a>
+      <a href="index.html#cv">CV</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn active" data-set-lang="en" type="button">EN</button>
+      <button class="lang-btn" data-set-lang="de" type="button">DE</button>
+      <button class="pdf-btn" onclick="window.print()" type="button">PDF</button>
     </div>
-</section>
+  </header>
 
-<div class="container">
-    <div class="cv-grid">
-        <div class="cv-column">
-            <div class="section-header-small" data-key="cv_header_1">Collections & Commissions</div>
-            <div class="cv-item">
-                <h3 data-key="cv_loc_1">Art Palace Museum, Tbilisi, Georgia</h3>
-                <p data-key="cv_period_1">Permanent Collection (2025–Present)</p>
-                <ul class="cv-list">
-                    <li data-key="cv_work_1">Works: Not Your War; The Boundary of Perception</li>
-                    <li data-key="cv_comm_1">Commission: stained glass work for the museum (ongoing)</li>
-                </ul>
-            </div>
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-sign">Torf</div>
+      <div class="hero-meta">
+        <div class="hero-name">Daria Kamyshina</div>
+        <div class="hero-tags">
+          <span data-lang="en">Installation · Glass · Textile · Painting</span>
+          <span data-lang="de">Installation · Glas · Textil · Malerei</span>
         </div>
-        <div class="cv-column">
-            <div class="section-header-small" data-key="cv_header_2">Exhibitions & Public Presentations</div>
-            <div class="cv-item">
-                <h3 data-key="ex_title_1">Not Your War</h3>
-                <p data-key="ex_desc_1">Durational public intervention (ceramic vessel repeatedly broken and repaired),
-                    2024</p>
-                <ul class="cv-list">
-                    <li>Frame Cultural Space, Tbilisi, Georgia</li>
-                    <li>Kofevar, Tbilisi, Georgia</li>
-                    <li>Kovcheg, Yerevan, Armenia — March 17, 2024</li>
-                    <li data-key="ex_loc_4">Additional independent realizations, Tbilisi, 2024</li>
-                </ul>
-            </div>
+        <div class="hero-loc">
+          <span data-lang="en">Tbilisi · Stuttgart · San Francisco</span>
+          <span data-lang="de">Tiflis · Stuttgart · San Francisco</span>
         </div>
+      </div>
     </div>
-</div>
+  </section>
 
-<div class="statement-section-full">
-    <div class="statement-top-fade"></div>
-    <div class="statement-bg"></div>
-    <div class="statement-overlay"></div>
-    <div class="statement-text-wrapper">
-        <div class="section-header-small" data-key="statement_header">Artist Statement</div>
-        <p class="paragraph" data-key="statement_p1">
-            My artistic practice is an investigation into the fragility of systems, whether they are political regimes,
-            psychological defenses, or ecological balances. I dissect how structure turns into ruin, and how that ruin
-            is ritualized into a new, distorted reality.
-        </p>
-        <p class="paragraph" data-key="statement_p2">
-            As global tragedy dismantled the logic of everyday life, my art ceased to be a private conceptual exercise
-            and became a necessity. Through the ritualistic repair of broken forms or the weaving of synthetic materials
-            associated with death, I explore how individual lives are crushed by the machinery of history.
-        </p>
-        <p class="paragraph" data-key="statement_p3">
-            Ultimately, my work oscillates between the geopolitical and the deeply personal, revealing that the
-            boundaries we accept are <strong>as transparent and fragile as the glass I shape.</strong>
-        </p>
+  <section class="section" id="statement">
+    <div class="eyebrow">Artist Statement</div>
+    <div class="statement-grid">
+      <div class="statement-lead">
+        <span data-lang="en">Settling organic matter layers and compresses into peat.</span>
+        <span data-lang="de">Absinkende Materie schichtet und verdichtet sich zu Torf.</span>
+      </div>
+      <div class="statement-body">
+        <p data-lang="en">In my artistic practice, I explore liminal states that resist being put into words. Much like settling organic matter layers and compresses into peat—capable of becoming fertilizer, bog, fire, or fuel—lived experience transforms into artistic statements.</p>
+        <p data-lang="en">I do not commit to a single medium. For me, material and format are means of approaching the state I am examining as closely as possible and conveying it to the viewer.</p>
+        <p data-lang="de">In meiner künstlerischen Praxis untersuche ich Grenzzustände, die sich kaum in Worte fassen lassen. Ähnlich wie sich absinkende organische Materie schichtet und zu Torf verdichtet — der zu Dünger, Moor, Feuer oder Brennstoff werden kann — verwandelt sich gelebte Erfahrung in künstlerische Aussagen.</p>
+        <p data-lang="de">Ich bin an kein bestimmtes Medium gebunden. Material und Format sind für mich Werkzeuge, um dem Zustand, den ich untersuche, möglichst nahe zu kommen und ihn für die Betrachtenden erfahrbar zu machen.</p>
+      </div>
     </div>
-</div>
+  </section>
 
-<div class="narrative-wrapper">
-    <section class="section-echoes">
-        <div></div>
-        <div class="echoes-content">
-            <a href="echo" class="collection-link link-echoes">
-                <span class="title-main" data-key="echoes_title">Echo</span>
-                <span class="title-sub" data-key="collection_label">collection</span>
-                <span class="arrow-line"></span>
-            </a>
-            <p class="desc-text" data-key="echoes_desc1">This collection marks the moment my art ceased to be a private
-                practice and became a necessity. Before the war, concepts lived in the drawer of my mind. But as reality
-                fractured, the urge to materialize these thoughts became overwhelming.</p>
-            <p class="desc-text" data-key="echoes_desc2">Echoes gathers the works that were forced into existence by
-                global tragedy, acting as a language when words are powerless. These pieces document the external
-                collapse of logic and humanity, serving as tangible evidence of a world that has lost its structure.</p>
-            <div class="works-grid">
-                <a href="war" class="work-item">Not your war</a>
-                <a href="crime" class="work-item">Crime or Punishment</a>
-                <a href="mordor" class="work-item">Mordor</a>
-                <a href="puscha" class="work-item">Puscha</a>
-                <a href="death" class="work-item">It's just death</a>
-                <a href="darling" class="work-item">Darling</a>
-            </div>
+  <section class="cycle-block" id="shockwave">
+    <div class="cycle-head">
+      <h2 class="cycle-title"><span class="cycle-num">I</span>Shockwave</h2>
+      <p class="cycle-desc" data-lang="en">Works about the war that began in 2022 and the attempt to come to terms with it—both internally and within society.</p>
+      <p class="cycle-desc" data-lang="de">Arbeiten über den Krieg seit 2022 und den Versuch, im Inneren wie in der Gesellschaft damit umzugehen.</p>
+    </div>
+      <div class="realized-stack">
+        <a class="work-plate" href="zagranitsa/index.html">
+          <div class="plate-frame ">
+            <img src="media/zagranitsa_full.jpg" alt="Zagranitsa" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Zagranitsa</span>
+              <span data-lang="de">Zagranitsa</span>
+            </h3>
+            <span class="badge realized"><span data-lang="en">Realized · 2026</span><span data-lang="de">Realisiert · 2026</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">In Russian, the word zagranitsa (literally “beyond the border”) historically meant a distant, half-mythical, unattainable land—in emigration, one&#x27;s own country becomes that very zagranitsa.</p>
+          <p class="plate-sub" data-lang="de">Im Russischen bezeichnete das Wort Zagranitsa (wörtlich „jenseits der Grenze“) historisch eine ferne, halbmärchenhafte und unerreichbare Welt — in der Emigration wird das eigene Land genau zu dieser Zagranitsa.</p>
+        </a>
+        <a class="work-plate" href="not-your-war/index.html">
+          <div class="plate-frame ">
+            <img src="media/war.jpg" alt="Not Your War" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Not Your War</span>
+              <span data-lang="de">Nicht dein Krieg</span>
+            </h3>
+            <span class="badge realized"><span data-lang="en">Realized · 2024</span><span data-lang="de">Realisiert · 2024</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">Once a week, together with participants—fellow emigrants like myself—we broke and reassembled the same vase. The starting point was a Gzhel blue-and-white porcelain vase, repaired using the kintsugi method. The action traces the internal transformation undergone by people living through a prolonged, overwhelming shock.</p>
+          <p class="plate-sub" data-lang="de">Einmal pro Woche zerbrachen und klebten wir dieselbe Vase zusammen — gemeinsam mit Teilnehmenden, die wie ich selbst Emigrantinnen und Emigranten sind. Als Ausgangsobjekt diente eine Porzellanvase mit blau-weißer Gschel-Bemalung, repariert in der Kintsugi-Technik. Die Aktion spiegelt den inneren Transformationsprozess von Menschen wider, die eine anhaltende, tiefgreifende Erschütterung durchleben.</p>
+        </a>
+      </div>
+      <div class="concept-grid">
+        <a class="work-plate" href="passport/index.html">
+          <div class="plate-frame concept">
+            <img src="media/passport.jpg" alt="Passport" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Passport</span>
+              <span data-lang="de">Passport</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">I remember how, in the first months of the war, during endless moves in search of a new place to live, it felt shameful to stand in line at passport control holding a Russian passport. This object presents that cover deliberately oversized and head-on, confronting the viewer with that feeling and raising the question of guilt and responsibility for something one never chooses—citizenship by birth.</p>
+          <p class="plate-sub" data-lang="de">Ich erinnere mich daran, wie beschämend es in den ersten Kriegsmonaten war, während endloser Ortswechsel auf der Suche nach einem neuen Zuhause mit einem russischen Reisepass in der Schlange der Passkontrolle zu stehen. Dieses Objekt zeigt diesen Einband bewusst überdimensional und frontal, konfrontiert die Betrachtenden mit diesem Gefühl und stellt die Frage nach Schuld und Verantwortung für etwas, das man sich nicht aussucht — die eigene Staatsbürgerschaft.</p>
+        </a>
+        <a class="work-plate" href="mordor/index.html">
+          <div class="plate-frame concept">
+            <img src="media/mordor.jpg" alt="Mordor" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Mordor</span>
+              <span data-lang="de">Mordor</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A walk-through room covered entirely—from floor to ceiling—in grey sheets of paper concealing documented events from recent Russian history. As visitors pass through the room, their footsteps crumple and wear away the sheets on the floor; on the walls, the paper can be peeled back by hand; the ceiling remains out of reach, leaving part of what is hidden permanently inaccessible.</p>
+          <p class="plate-sub" data-lang="de">Ein begehbarer Raum, der vollständig — vom Boden bis zur Decke — mit grauen Papierblättern beklebt ist, unter denen Ereignisse der jüngsten russischen Geschichte verborgen liegen. Beim Durchqueren des Raumes zerknittert und reibt das Publikum die Blätter auf dem Boden mit den Füßen ab; von den Wänden lassen sie sich von Hand ablösen; die Decke bleibt unerreichbar, sodass ein Teil des Verborgenen dauerhaft unzugänglich bleibt.</p>
+        </a>
+        <a class="work-plate" href="its-just-death/index.html">
+          <div class="plate-frame concept">
+            <img src="media/death.jpg" alt="It&#x27;s Just Death" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">It&#x27;s Just Death</span>
+              <span data-lang="de">Es ist nur der Tod</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">Two opposing walls of the exhibition hall are transformed into full-scale screens: one displays the dead and missing from the Ukrainian side, the other from the Russian side (though you would hardly be able to tell which is which); the viewer stands between them. Each wall carries a dense grid of roughly fifty synthetic portraits generated from real obituaries and archival photographs, subtly animated with breathing and micro-expressions without using images of actual individuals.</p>
+          <p class="plate-sub" data-lang="de">Zwei gegenüberliegende Wände des Ausstellungsraums werden zu vollflächigen Bildschirmen: Auf der einen erscheinen Gefallene und Vermisste der ukrainischen Seite, auf der anderen der russischen Seite (wobei kaum zu unterscheiden ist, wer zu welcher Seite gehört); das Publikum steht dazwischen. Jede Wand zeigt ein dichtes Raster aus rund fünfzig synthetischen Porträts, die auf Grundlage realer Nachrufe und Archivfotos generiert und behutsam mit Atembewegungen und feiner Mimik animiert wurden — ohne Fotografien konkreter Personen zu verwenden.</p>
+        </a>
+        <a class="work-plate" href="mily/index.html">
+          <div class="plate-frame concept">
+            <img src="media/mily.jpg" alt="Mily" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Mily</span>
+              <span data-lang="de">Mily</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">I wanted to make a large woven rug depicting a flattened field of sedge grass and to braid the “grass” into plaits. For a long time, the piece was simply called Mily (“sweet” / “dear”), because I could not yet sense its underlying meaning. Working through the technique, it became clear that yarn would not give the right effect: I needed flat, flexible strips tapering to a fine tip. What actually worked was dark-green plastic bags, cut and torn by hand into narrow ribbons.</p>
+          <p class="plate-sub" data-lang="de">Ich wollte einen großen gewobenen Wand- oder Bodenbehang eines niedergedrückten Riedgrasfeldes herstellen und das „Gras“ zu Zöpfen flechten. Lange hieß die Arbeit einfach Mily („lieb“ / „mein Lieber“), weil ich darin noch keine tiefere Bedeutungsebene spürte. Bei der Ausarbeitung der Technik zeigte sich, dass Garn nicht die richtige Wirkung ergab: Es brauchte flache, biegsame, spitz zulaufende Streifen. Was stattdessen funktionierte, waren dunkelgrüne Plastiktüten, von Hand in schmale Bänder geschnitten und gerissen.</p>
+        </a>
+      </div>
+  </section>
+  <section class="cycle-block" id="around">
+    <div class="cycle-head">
+      <h2 class="cycle-title"><span class="cycle-num">II</span>Around</h2>
+      <p class="cycle-desc" data-lang="en">Works examining the external world, boundaries of perception, cultures, and systems.</p>
+      <p class="cycle-desc" data-lang="de">Arbeiten über die äußere Welt, Grenzen der Wahrnehmung, Kulturen und Systeme.</p>
+    </div>
+
+      <div class="concept-grid">
+        <a class="work-plate" href="look/index.html">
+          <div class="plate-frame concept">
+            <img src="media/look.jpg" alt="Look" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Look</span>
+              <span data-lang="de">Look</span>
+            </h3>
+            <span class="badge"><span data-lang="en">In Rework</span><span data-lang="de">In Überarbeitung</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">The first version (2025, two 200 × 100 cm canvases) did not work: the intended face failed to read beneath the layer of acrylic, and the narrow proportions distorted the scale. The work is being remade from scratch. The proportions will be wider, and the contours of the face will first be built up in texture paste so that they emerge subtly through the monochrome surface, like a figure beneath a veil. Gold replaces beige along the horizontal bands, with the two canvases constructed as inversions of one another.</p>
+          <p class="plate-sub" data-lang="de">Die erste Fassung (2025, zwei Leinwände à 200 × 100 cm) funktionierte nicht: Unter der Acrylschicht blieb das intendierte Gesicht unlesbar, und die schmalen Proportionen brachen den Maßstab. Die Arbeit entsteht nun neu. Die Proportionen werden breiter, und die Gesichtszüge werden zunächst mit Strukturpaste modelliert, sodass sie sich sanft durch die monochrome Oberfläche abzeichnen — wie eine Figur unter einem Schleier. An die Stelle von Beige tritt Gold auf den horizontalen Streifen; die beiden Leinwände sind als Inversionen voneinander aufgebaut.</p>
+        </a>
+        <a class="work-plate" href="yin-yang/index.html">
+          <div class="plate-frame concept">
+            <div class="sketch-placeholder">
+          <div class="sp-title">
+            <span data-lang="en">Yin-Yang</span>
+            <span data-lang="de">Yin-Yang</span>
+          </div>
+          <div class="sp-note">
+            <span data-lang="en">Sketch in progress</span>
+            <span data-lang="de">Skizze in Arbeit</span>
+          </div>
         </div>
-    </section>
-
-    <section class="section-boundaries-fish">
-        <div class="boundaries-content-wrapper">
-            <div class="boundaries-text-col">
-                <a href="boundaries" class="collection-link link-boundaries">
-                    <div>
-                        <span class="title-main" data-key="bp_title">Boundaries of perception</span>
-                        <span class="title-sub" data-key="collection_label">collection</span>
-                    </div>
-                    <span class="arrow-line"></span>
-                </a>
-                <p class="desc-text" data-key="bp_desc1">This collection gathers concepts that span different periods of
-                    my life. Some originated long before the war, while others emerged in its shadow. What unites them
-                    is a shift away from direct documentation toward a more complex, multilayered inquiry.</p>
-                <p class="desc-text" data-key="bp_desc2">In Boundaries of Perception, the narrative evolves from the
-                    immediate to the existential. I move beyond the social surface to explore the deep, invisible
-                    architecture of the human condition. Here, individual trauma intersects with collective blindness
-                    (Survival Game), and personal myths (Pink Elephants) become the only way to navigate a fractured
-                    reality. These works invite the viewer into a space where the boundary between the external world
-                    and the internal self dissolves.</p>
-                <div class="works-grid">
-                    <a href="divide" class="work-item">The Divide</a>
-                    <a href="ceiling" class="work-item">Glass ceiling</a>
-                    <a href="digital" class="work-item">Digitalprint</a>
-                    <a href="game" class="work-item">Survival Game</a>
-                    <a href="heart" class="work-item">Form of existence</a>
-                    <a href="garden" class="work-item">The Garden</a>
-                    <a href="between" class="work-item">Between the end and infinity</a>
-                </div>
-            </div>
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Yin-Yang</span>
+              <span data-lang="de">Yin-Yang</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A mosaic diptych based on classic Chinese Dragon and Tiger ink scrolls, where the silhouettes barely emerge through a pale mist. Instead of stone or smalt, the raw tesserae are matte ceramic tiles onto which documentary photographs have been transferred via ceramic decal and kiln-fired: on one side, proxy wars waged by First World powers in the Global South; on the other, terrorist attacks inside First World countries. When assembling the mosaic, individual photographs are not preserved as legible scenes—the tiles are cut and sorted strictly by tonal value, just like ordinary stone or smalt.</p>
+          <p class="plate-sub" data-lang="de">Ein Mosaik-Diptychon nach dem Vorbild klassischer chinesischer Drache-und-Tiger-Tuscherollen, auf denen sich die Silhouetten kaum aus einem blassen Nebel abzeichnen. Statt Stein oder Smalte dient matte Keramikfliese als Rohmaterial, auf die Dokumentarfotografien mittels keramischem Abziehbild (Dekal) übertragen und eingebrannt werden: auf der einen Seite Stellvertreterkriege von Ländern der „Ersten Welt“ im Globalen Süden, auf der anderen Terroranschläge in Ländern der „Ersten Welt“. Beim Setzen des Mosaiks bleiben die einzelnen Aufnahmen nicht als Motive lesbar — die Fliesen werden gebrochen und streng nach Tonwert sortiert, wie gewöhnliches Gestein oder Smalte.</p>
+        </a>
+        <a class="work-plate" href="glass-ceiling/index.html">
+          <div class="plate-frame concept">
+            <img src="media/ceiling.jpg" alt="Glass Ceiling" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Glass Ceiling</span>
+              <span data-lang="de">Gläserne Decke</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A walk-through room fitted with a transparent glass ceiling suspended at a height of 180–185 cm, punctured in several places. To pass through the space, visitors have to physically duck. The edges of the openings are trimmed with red crystal beads that catch the light while immediately recalling cuts and blood.</p>
+          <p class="plate-sub" data-lang="de">Ein begehbarer Raum, in dem auf einer Höhe von 180 bis 185 cm eine transparente Glasdecke mit mehreren Durchbrüchen eingezogen ist. Um den Raum zu durchqueren, müssen sich die Besucherinnen und Besucher körperlich bücken. Die Ränder der Öffnungen sind mit roten Kristallperlen besetzt, die im Licht funkeln und zugleich unmittelbar an Schnitte und Blut erinnern.</p>
+        </a>
+        <a class="work-plate" href="untitled-fish/index.html">
+          <div class="plate-frame concept">
+            <img src="media/fish.jpg" alt="Fish in a Cube" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Fish in a Cube</span>
+              <span data-lang="de">Fische im Kubus</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A black industrial metal cube (120 × 120 × 120 cm) inside which a shoal of 15–20 transparent lampworked glass fish is suspended in focused light.</p>
+          <p class="plate-sub" data-lang="de">Ein schwarzer industrieller Metallkubus (120 × 120 × 120 cm), in dem ein Schwarm von 15 bis 20 transparenten, in Lampwork-Technik gefertigten Glasfischen im gerichteten Licht schwebt.</p>
+        </a>
+        <a class="work-plate" href="wolf-in-sheeps-clothing/index.html">
+          <div class="plate-frame concept">
+            <div class="sketch-placeholder">
+          <div class="sp-title">
+            <span data-lang="en">Wolf in Sheep&#x27;s Clothing</span>
+            <span data-lang="de">Wolf im Schafspelz</span>
+          </div>
+          <div class="sp-note">
+            <span data-lang="en">Sketch in progress</span>
+            <span data-lang="de">Skizze in Arbeit</span>
+          </div>
         </div>
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Wolf in Sheep&#x27;s Clothing</span>
+              <span data-lang="de">Wolf im Schafspelz</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A spatial installation: in the center of the room stands a fixed binocular viewer, drawing a line of visitors waiting to look inside. Through the lenses (a photograph) appear two strange life-sized costumed figures—slightly resembling Homunculus Loxodontus (Zhdun) in silhouette, dressed in worn business jackets, neither cute nor frightening: a wolf and a sheep. After looking through the viewer, the visitor walks toward the exit—and right before leaving, encounters the exact same two figures standing there in person, departing with a lingering sense of absurd bewilderment.</p>
+          <p class="plate-sub" data-lang="de">Eine Rauminstallation: In der Mitte des Raumes steht ein fest montiertes Fernglas, vor dem sich die Besucherinnen und Besucher anstellen. Durch das Okular ist eine Fotografie zweier seltsamer lebensgroßer Figuren zu sehen — in der Silhouette leicht an Homunculus Loxodontus (Schdun) erinnernd, in abgetragener Geschäftskleidung (Sakkos), weder niedlich noch bedrohlich: ein Wolf und ein Schaf. Nach dem Blick durch das Fernglas geht das Publikum weiter zum Ausgang — und begegnet dort plötzlich genau denselben beiden Figuren leibhaftig. Man verlässt den Raum mit einem Gefühl absurder Ratlosigkeit.</p>
+        </a>
+        <a class="work-plate" href="survival-game/index.html">
+          <div class="plate-frame concept">
+            <img src="media/game.jpg" alt="Survival Game" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Survival Game</span>
+              <span data-lang="de">Überlebensspiel</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A glass chessboard displaying a finished game. Transparent pieces enclosing silhouettes of buildings (civilization) outnumber the others across the board, while frosted pieces shaped with hints of animals (nature) are in the minority. Yet according to the actual chess position, the frosted pieces have won: a viewer who does not play chess sees one picture, while anyone who reads the board sees the exact opposite.</p>
+          <p class="plate-sub" data-lang="de">Ein gläsernes Schachbrett mit einer abgeschlossenen Partie. Transparente Figuren mit Gebäudesilhouetten im Inneren (Zivilisation) dominieren zahlenmäßig das Feld, während mattierte Figuren mit Tierumrissen (Natur) in der Minderheit sind. Nach der tatsächlichen Schachstellung jedoch gewinnen die mattierten Figuren: Wer kein Schach spielt, sieht ein Bild — wer die Stellung liest, genau das Gegenteil.</p>
+        </a>
+      </div>
+  </section>
+  <section class="cycle-block" id="inside">
+    <div class="cycle-head">
+      <h2 class="cycle-title"><span class="cycle-num">III</span>Inside</h2>
+      <p class="cycle-desc" data-lang="en">Works turning inward—toward memory, optics, and personal experience.</p>
+      <p class="cycle-desc" data-lang="de">Arbeiten über die innere Welt, Erinnerung, Optik und persönliche Erfahrung.</p>
+    </div>
 
-        <footer>
-            <div class="footer-grid axis-padding">
-                <div class="footer-col">
-                    <span>Daria Kamyshina</span>
-                    <a href="mailto:dkamysina@gmail.com" class="contact-link">dkamysina@gmail.com</a>
-                    <span style="opacity: 0.5; display: block; margin-bottom: 0.5rem;">+995 598 142 635</span>
-                    <a href="https://www.instagram.com/torf_art" class="contact-link">@torf_art</a>
-                    <div style="opacity: 0.4; margin-top: 1.5rem; text-transform: none; letter-spacing: 0;"
-                         data-key="footer_loc">Tbilisi, Georgia / Planning: Stuttgart, Germany
-                    </div>
-                </div>
+      <div class="concept-grid">
+        <a class="work-plate" href="the-garden/index.html">
+          <div class="plate-frame concept">
+            <img src="media/garden.jpg" alt="The Garden" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">The Garden</span>
+              <span data-lang="de">Der Garten</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A space arranged with large saucers painted in colorful abstract patterns, each holding a glass vase with a mirrored coating. Reflected across the curved mirrored walls, the flat patterns gather into shimmering, three-dimensional flowers.</p>
+          <p class="plate-sub" data-lang="de">Ein Raum, in dem große Untertassen mit farbigen abstrakten Mustern stehen, darauf jeweils Glasvasen mit spiegelnder Beschichtung. In den gekrümmten Spiegelwänden fügen sich die flachen Muster zu dreidimensionalen, schimmernden Blüten zusammen.</p>
+        </a>
+        <a class="work-plate" href="kaleidoscope/index.html">
+          <div class="plate-frame concept">
+            <div class="sketch-placeholder">
+          <div class="sp-title">
+            <span data-lang="en">Kaleidoscope / Stained Glass</span>
+            <span data-lang="de">Kaleidoskop / Glasfenster</span>
+          </div>
+          <div class="sp-note">
+            <span data-lang="en">Sketch in progress</span>
+            <span data-lang="de">Skizze in Arbeit</span>
+          </div>
+        </div>
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Kaleidoscope / Stained Glass</span>
+              <span data-lang="de">Kaleidoskop / Glasfenster</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A suspended spatial installation made of illuminated folded-paper lanterns of varying shapes: entering the room, you see only floating lights; upon leaving and looking back, they align into the silhouette of a rose window from a French cathedral—the sensation of that moment when disconnected episodes of life suddenly fall into a single coherent picture in retrospect.</p>
+          <p class="plate-sub" data-lang="de">Eine hängende Rauminstallation aus leuchtenden, fächerförmigen Papierlaternen unterschiedlicher Formen: Beim Betreten des Raumes sieht man bloß schwebende Lichter; beim Hinausgehen und Zurückblicken fügen sie sich plötzlich zur Silhouette einer Fensterrose einer französischen Kathedrale zusammen — das Gefühl jenes Augenblicks, in dem unzusammenhängende Episoden des Lebens im Rückblick ein Ganzes ergeben.</p>
+        </a>
+        <a class="work-plate" href="form-of-existence/index.html">
+          <div class="plate-frame concept">
+            <img src="media/heart.jpg" alt="Form of Existence" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Form of Existence</span>
+              <span data-lang="de">Existenzformen</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">A sculpture 2–2.5 meters in diameter: an anatomical heart (~30 cm) pierced by removable steel needles up to a meter long, forming an outer heart silhouette. Seven interchangeable outer layers can be fitted onto the tips of the needles: mirror squares (concealing the core and fracturing the viewer&#x27;s reflection), chrome spheres (a festive, impenetrable shell), white Tyvek flowers (sterile, artificial purity), ostrich feathers (a shapeless mass swallowing the form), wool felt balls (a soft buffer shielding others from the sharp needles), down and tulle (a delicate veil through which the steel remains visible), and grey concrete-like cubes (heavy armor).</p>
+          <p class="plate-sub" data-lang="de">Eine Skulptur mit einem Durchmesser von 2 bis 2,5 Metern: ein anatomisches Herz (ca. 30 cm), durchbohrt von abnehmbaren Stahlnadeln bis zu einem Meter Länge, die eine äußere Herzsilhouette bilden. Auf die Spitzen der Nadeln lassen sich sieben austauschbare Hüllen stecken: Spiegelquadrate (verbergen den Kern und zerlegen das Spiegelbild der Betrachtenden), Chromkugeln (eine festliche, undurchdringliche Schale), weiße Tyvek-Blüten (sterile, künstliche Reinheit), Straußenfedern (eine formlose Masse, die den Umriss verschluckt), Wollfilzkugeln (ein weicher Puffer, der andere vor den scharfen Nadeln schützt), Daunen und Tüll (eine zarte Hülle, durch die der Stahl dennoch sichtbar bleibt) sowie graue Betonwürfel (eine schwere Rüstung).</p>
+        </a>
+        <a class="work-plate" href="between-the-end-and-infinity/index.html">
+          <div class="plate-frame concept">
+            <img src="media/between.jpg" alt="Between the End and Infinity" loading="lazy" />
+          </div>
+          <div class="plate-meta">
+            <h3 class="plate-title">
+              <span data-lang="en">Between the End and Infinity</span>
+              <span data-lang="de">Zwischen Ende und Unendlichkeit</span>
+            </h3>
+            <span class="badge"><span data-lang="en">Concept</span><span data-lang="de">Konzept</span></span>
+          </div>
+          <p class="plate-sub" data-lang="en">My brother grew up very smart: from an early age, his favorite books were encyclopedias on dinosaurs, biology, and physics. And I was… well, I was interested in climbing trees and cutting paper into little triangles. One day, my brother shared something he had just learned: the universe is infinite. I tried to picture that and couldn&#x27;t. So I decided to picture the end of the universe instead—and couldn&#x27;t do that either: there must always be something beyond an end, and if the universe is “everything,” then that “something” is still the universe. After agonizing over it all day, five-year-old me decided before falling asleep to place pink elephants between the end and infinity—defying all logic, yet releasing me from an unsolvable contradiction.</p>
+          <p class="plate-sub" data-lang="de">Mein Bruder wuchs als sehr kluges Kind auf: Schon früh waren seine Lieblingsbücher Enzyklopädien über Dinosaurier, Biologie und Physik. Und ich … nun ja, mich interessierte es, auf Bäume zu klettern und Papier in kleine Dreiecke zu schneiden. Eines Tages erzählte mir mein Bruder von dem, was er gerade gelernt hatte: Das Universum ist unendlich. Ich versuchte, mir das vorzustellen — und scheiterte. Also beschloss ich, mir stattdessen das Ende des Universums vorzustellen — und scheiterte wieder: Hinter jedem Ende muss es ja noch etwas geben, und wenn das Universum „alles“ ist, dann gehört dieses „Etwas“ noch immer zum Universum. Nachdem ich mich den ganzen Tag damit gequält hatte, beschloss ich als Fünfjährige vor dem Einschlafen, zwischen dem Ende und der Unendlichkeit rosa Elefanten anzusiedeln — jenseits jeder Logik, aber als Befreiung aus einem unlösbaren Widerspruch.</p>
+        </a>
+      </div>
+  </section>
 
-                <div class="footer-col">
-                    <a href="index.html" class="footer-header-link" data-key="nav_main">Torf</a>
-                </div>
+  <section class="section" id="cv" style="border-top: 1px solid var(--line);">
+    <div class="eyebrow">CV · Biography</div>
+    <div class="cv-grid" data-lang="en">
+      <div class="cv-group">
+        <h3>Collections</h3>
+        <div class="cv-row"><strong>Art Palace Museum, Tbilisi, Georgia</strong><span>Permanent Collection (2025–Present) — Not Your War</span></div>
+      </div>
+      <div class="cv-group">
+        <h3>Exhibitions &amp; Public Presentations</h3>
+        <div class="cv-row"><strong>2026 — Zagranitsa</strong><span>Group residency exhibition, house14, Shindisi / Tbilisi, Georgia (November 2026)</span></div>
+        <div class="cv-row"><strong>2024 — Not Your War</strong><span>Durational participatory action: Frame Cultural Space (Tbilisi), Kofevar (Tbilisi), Kovcheg (Yerevan, March 17, 2024), independent realizations in Tbilisi</span></div>
+      </div>
+      <div class="cv-group">
+        <h3>Memberships &amp; Institutional Support</h3>
+        <div class="cv-row"><strong>Württembergischer Kunstverein Stuttgart (WKV)</strong><span>Member (2026–Present)</span></div>
+        <div class="cv-row"><strong>Künstlerhaus Stuttgart</strong><span>Member (2026–Present)</span></div>
+        <div class="cv-row"><strong>Kunstbüro der Kunststiftung Baden-Württemberg</strong><span>Official Letter of Support (March 2026)</span></div>
+      </div>
+      <div class="cv-group">
+        <h3>Education</h3>
+        <div class="cv-row"><strong>Stroganov Moscow State University of Arts and Industry</strong><span>B.A. in Artistic Glass (2016–2020)</span></div>
+        <div class="cv-row"><strong>Bauman Moscow State Technical University (BMSTU)</strong><span>Fundamental Sciences (2014–2016)</span></div>
+      </div>
+    </div>
+    <div class="cv-grid" data-lang="de">
+      <div class="cv-group">
+        <h3>Sammlungen</h3>
+        <div class="cv-row"><strong>Art Palace Museum, Tiflis, Georgien</strong><span>Ständige Sammlung (2025–heute) — Nicht dein Krieg</span></div>
+      </div>
+      <div class="cv-group">
+        <h3>Ausstellungen &amp; Präsentationen</h3>
+        <div class="cv-row"><strong>2026 — Zagranitsa</strong><span>Gruppenausstellung der Residenz, house14, Schindisi / Tiflis, Georgien (November 2026)</span></div>
+        <div class="cv-row"><strong>2024 — Nicht dein Krieg</strong><span>Partizipative Langzeitaktion: Frame Cultural Space (Tiflis), Kofevar (Tiflis), Kovcheg (Jerewan, 17. März 2024), unabhängige Realisierungen in Tiflis</span></div>
+      </div>
+      <div class="cv-group">
+        <h3>Mitgliedschaften &amp; Förderung</h3>
+        <div class="cv-row"><strong>Württembergischer Kunstverein Stuttgart (WKV)</strong><span>Mitglied (2026–heute)</span></div>
+        <div class="cv-row"><strong>Künstlerhaus Stuttgart</strong><span>Mitglied (2026–heute)</span></div>
+        <div class="cv-row"><strong>Kunstbüro der Kunststiftung Baden-Württemberg</strong><span>Offizielles Empfehlungsschreiben (März 2026)</span></div>
+      </div>
+      <div class="cv-group">
+        <h3>Ausbildung</h3>
+        <div class="cv-row"><strong>Stroganow-Akademie für Kunst und Industrie, Moskau</strong><span>B.A. Künstlerisches Glas (2016–2020)</span></div>
+        <div class="cv-row"><strong>Staatliche Technische Universität Bauman (BMSTU)</strong><span>Grundlagenwissenschaften (2014–2016)</span></div>
+      </div>
+    </div>
+  </section>
 
-                <div class="footer-col">
-                    <a href="echo" class="footer-header-link" data-key="nav_echo">Echo</a>
-                    <ul class="footer-list">
-                        <li><a href="war">Not your war</a></li>
-                        <li><a href="crime">Crime or Punishment</a></li>
-                        <li><a href="mordor">Mordor</a></li>
-                        <li><a href="puscha">Puscha</a></li>
-                        <li><a href="death">It's just death</a></li>
-                        <li><a href="darling">Darling</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <a href="boundaries" class="footer-header-link" data-key="nav_bp">Boundaries of Perception</a>
-                    <ul class="footer-list">
-                        <li><a href="divide">The Divide</a></li>
-                        <li><a href="ceiling">Glass ceiling</a></li>
-                        <li><a href="digital">Digitalprint</a></li>
-                        <li><a href="game">Survival Game</a></li>
-                        <li><a href="heart">Form of existence</a></li>
-                        <li><a href="garden">The Garden</a></li>
-                        <li><a href="between">Between the end and infinity</a></li>
-                    </ul>
-                </div>
-            </div>
-        </footer>
-    </section>
-</div>
-
-<script>
-    const translations = {
-        en: {
-            portfolio_year: "Portfolio 2026",
-            hero_tags: "Glass Sculpture / Installation / Textile Art",
-            cv_header_1: "Collections & Commissions",
-            cv_loc_1: "Art Palace Museum, Tbilisi, Georgia",
-            cv_period_1: "Permanent Collection (2025–Present)",
-            cv_work_1: "Works: Not Your War; The Boundary of Perception",
-            cv_comm_1: "Commission: stained glass work for the museum (ongoing)",
-            cv_header_2: "Exhibitions & Public Presentations",
-            ex_title_1: "Not Your War",
-            ex_desc_1: "Durational public intervention (ceramic vessel repeatedly broken and repaired), 2024",
-            ex_loc_4: "Additional independent realizations, Tbilisi, 2024",
-            statement_header: "Artist Statement",
-            statement_p1: "My artistic practice is an investigation into the fragility of systems, whether they are political regimes, psychological defenses, or ecological balances. I dissect how structure turns into ruin, and how that ruin is ritualized into a new, distorted reality.",
-            statement_p2: "As global tragedy dismantled the logic of everyday life, my art ceased to be a private conceptual exercise and became a necessity. Through the ritualistic repair of broken forms or the weaving of synthetic materials associated with death, I explore how individual lives are crushed by the machinery of history.",
-            statement_p3: "Ultimately, my work oscillates between the geopolitical and the deeply personal, revealing that the boundaries we accept are <strong>as transparent and fragile as the glass I shape.</strong>",
-            echoes_title: "Echo",
-            collection_label: "collection",
-            echoes_desc1: "This collection marks the moment my art ceased to be a private practice and became a necessity. Before the war, concepts lived in the drawer of my mind. But as reality fractured, the urge to materialize these thoughts became overwhelming.",
-            echoes_desc2: "Echoes gathers the works that were forced into existence by global tragedy, acting as a language when words are powerless. These pieces document the external collapse of logic and humanity, serving as tangible evidence of a world that has lost its structure.",
-            bp_title: "Boundaries of perception",
-            bp_desc1: "This collection gathers concepts that span different periods of my life. Some originated long before the war, while others emerged in its shadow. What unites them is a shift away from direct documentation toward a more complex, multilayered inquiry.",
-            bp_desc2: "In Boundaries of Perception, the narrative evolves from the immediate to the existential. I move beyond the social surface to explore the deep, invisible architecture of the human condition. Here, individual trauma intersects with collective blindness (Survival Game), and personal myths (Pink Elephants) become the only way to navigate a fractured reality. These works invite the viewer into a space where the boundary between the external world and the internal self dissolves.",
-            footer_loc: "Tbilisi, Georgia / Planning: Stuttgart, Germany",
-            nav_main: "Main",
-            nav_echo: "Echo",
-            nav_bp: "BOUNDARIES OF PERCEPTION"
-        },
-        de: {
-            portfolio_year: "Portfolio 2026",
-            hero_tags: "Glasmalerei / Installation / Textilkunst",
-            cv_header_1: "Sammlungen & Aufträge",
-            cv_loc_1: "Art Palace Museum, Tiflis, Georgien",
-            cv_period_1: "Ständige Sammlung (2025–heute)",
-            cv_work_1: "Werke: Not Your War; The Boundary of Perception",
-            cv_comm_1: "Auftrag: Glasmalerei für das Museum (laufend)",
-            cv_header_2: "Ausstellungen & Präsentationen",
-            ex_title_1: "Not Your War",
-            ex_desc_1: "Dauerhafte öffentliche Intervention (Keramikgefäß, das wiederholt zerbrochen und repariert wird), 2024",
-            ex_loc_4: "Weitere unabhängige Realisierungen, Tiflis, 2024",
-            statement_header: "Artist Statement",
-            statement_p1: "Meine künstlerische Praxis ist eine Untersuchung der Zerbrechlichkeit von Systemen – seien es politische Regime, psychologische Abwehrmechanismen oder ökologische Gleichgewichte. Ich analysiere, wie Struktur zu Ruine wird und wie diese Ruine zu einer neuen, verzerrten Realität ritualisiert wird.",
-            statement_p2: "Als die globale Tragödie die Logik des Alltags demontierte, hörte meine Kunst auf, eine private konzeptionelle Übung zu sein, und wurde zur Notwendigkeit. Durch die rituelle Reparatur zerbrochener Formen oder das Weben synthetischer Materialien, die mit dem Tod assoziiert werden, untersuche ich, wie individuelle Leben von der Maschinerie der Geschichte zerquetscht werden.",
-            statement_p3: "Letztendlich schwankt meine Arbeit zwischen dem Geopolitischen und dem zutiefst Persönlichen und offenbart, dass die Grenzen, die wir akzeptieren, <strong>so transparent und zerbrechlich sind wie das Glas, das ich forme.</strong>",
-            echoes_title: "Echo",
-            collection_label: "Kollektion",
-            echoes_desc1: "Diese Sammlung markiert den Moment, in dem meine Kunst aufhörte, eine private Praxis zu sein, und zur Notwendigkeit wurde. Vor dem Krieg lebten Konzepte in der Schublade meines Verstandes. Doch als die Realität zerbrach, wurde der Drang, diese Gedanken zu materialisieren, überwältigend.",
-            echoes_desc2: "Echo versammelt Werke, die durch die globale Tragödie ins Dasein gezwungen wurden und als Sprache fungieren, wenn Worte machtlos sind. Diese Arbeiten dokumentieren den äußeren Zusammenbruch von Logik und Menschlichkeit und dienen als greifbarer Beweis einer Welt, die ihre Struktur verloren hat.",
-            bp_title: "Grenzen der Wahrnehmung",
-            bp_desc1: "Diese Sammlung vereint Konzepte, die verschiedene Phasen meines Lebens umspannen. Einige entstanden lange vor dem Krieg, andere traten in seinem Schatten hervor. Was sie verbindet, ist die Abkehr von der direkten Dokumentation hin zu einer komplexeren, vielschichtigen Untersuchung.",
-            bp_desc2: "In 'Boundaries of Perception' entwickelt sich das Narrativ vom Unmittelbaren zum Existentiellen. Ich bewege mich jenseits der sozialen Oberfläche, um die tiefe, unsichtbare Architektur des menschlichen Zustands zu erforschen. Hier überschneidet sich individuelles Trauma mit kollektiver Blindheit (Survival Game), und persönliche Mythen (Pink Elephants) werden zum einzigen Weg, um durch eine zerbrochene Realität zu navigieren. Diese Arbeiten laden den Betrachter in einen Raum ein, in dem sich die Grenze zwischen der äußeren Welt und dem inneren Selbst auflöst.",
-            footer_loc: "Tiflis, Georgien / Planung: Stuttgart, Deutschland",
-            nav_main: "Startseite",
-            nav_echo: "Echo",
-            nav_bp: "GRENZEN DER WAHRNEHMUNG"
-        }
-    };
-
-    function setLang(lang) {
-        document.querySelectorAll('.lang-btn').forEach(btn => {
-            btn.classList.remove('active');
-            if(btn.innerText.toLowerCase() === lang) btn.classList.add('active');
-        });
-
-        document.querySelectorAll('[data-key]').forEach(elem => {
-            const key = elem.getAttribute('data-key');
-            if (translations[lang][key]) {
-                elem.innerHTML = translations[lang][key];
-            }
-        });
-
-        document.documentElement.lang = lang;
-    }
-</script>
+  <footer>
+    <div>
+      <strong>Daria Kamyshina (Torf)</strong> ·
+      <span data-lang="en">Tbilisi · Stuttgart · San Francisco</span>
+      <span data-lang="de">Tiflis · Stuttgart · San Francisco</span>
+    </div>
+    <div>
+      <a href="mailto:dkamysina@gmail.com">dkamysina@gmail.com</a> ·
+      <a href="https://www.instagram.com/torf_art" target="_blank" rel="noopener">@torf_art</a>
+    </div>
+  </footer>
+  <script src="src/app.js"></script>
 </body>
 </html>
