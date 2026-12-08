@@ -177,7 +177,10 @@
       "order": 1,
       "stage": "realized",
       "year": "2026",
-      "title": { "en": "Zagranitsa", "de": "Zagranitsa" },
+      "title": {
+        "en": "Zagranitsa",
+        "de": "Zagranitsa"
+      },
       "dimensions": "~125 × 176 cm (canvas; threads extend below)",
       "materials": {
         "en": "Oil on canvas, medical gauze, hand embroidery (blended threads), glass beads",
@@ -187,13 +190,59 @@
         "en": "Gallery-wrapped canvas with painted edges, displayed unframed and without glass; beaded threads hang freely below the lower edge of the canvas against the wall.",
         "de": "Bemalte Seitenkanten, ungerahmt und ohne Glas präsentiert; die Fäden mit Glasperlen hängen frei unterhalb der unteren Leinwandkante an der Wand."
       },
-      "cover": "media/zagranitsa_full.jpg",
+      "cover": "media/zagranitsa-m01.jpg",
       "gallery": [
-        { "src": "media/zagranitsa_full.jpg", "cap": { "en": "Full view with artist for scale", "de": "Gesamtansicht im Maßstab" } },
-        { "src": "media/zagranitsa_macro1.jpg", "cap": { "en": "Detail: barbed wire embroidery over medical gauze", "de": "Detail: Stacheldraht-Stickerei über medizinischer Gaze" } },
-        { "src": "media/zagranitsa_macro2.jpg", "cap": { "en": "Detail: frayed gauze over distant church domes", "de": "Detail: ausgefranste Gaze über fernen Kuppeln" } },
-        { "src": "media/zagranitsa_beads.jpg", "cap": { "en": "Detail: hanging threads and translucent glass beads below canvas", "de": "Detail: frei hängende Fäden und Glasperlen unter der Leinwand" } },
-        { "src": "media/zagranitsa_back.jpg", "cap": { "en": "Reverse of canvas: stitched-through punctures", "de": "Rückseite der Leinwand: durchstochene Nähte" } }
+        {
+          "src": "media/zagranitsa-m01.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-m02.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-m03.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-m04.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-m05.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-m06.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-m07.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        }
       ],
       "text": {
         "en": [
@@ -204,7 +253,49 @@
           "Im Russischen bezeichnete das Wort Zagranitsa (wörtlich „jenseits der Grenze“) historisch eine ferne, halbmärchenhafte und unerreichbare Welt — in der Emigration wird das eigene Land genau zu dieser Zagranitsa.",
           "Irgendwo in Russland — entweder kurz vor einem Gewitter oder kurz danach, entweder am Morgen oder am Abend. Dieses Irgendwo in Russland wirkt entweder verwundet, im Nebel verborgen oder von Spinnweben überzogen; entweder von Efeu überwuchert oder von Stacheldraht durchschnitten. Weder Fotos noch Videos vermögen das Schimmern der Glasperlen wiederzugeben, das dem gesamten Bild etwas leicht Märchenhaftes verleiht."
         ]
-      }
+      },
+      "process": [
+        {
+          "type": "video",
+          "src": "media/zagranitsa-p01.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-p02.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-p03.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-p04.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-p05.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        }
+      ]
     },
     {
       "slug": "not-your-war",
@@ -212,7 +303,10 @@
       "order": 2,
       "stage": "realized",
       "year": "2024",
-      "title": { "en": "Not Your War", "de": "Nicht dein Krieg" },
+      "title": {
+        "en": "Not Your War",
+        "de": "Nicht dein Krieg"
+      },
       "dimensions": "approx. 40 × 20 cm",
       "materials": {
         "en": "Gzhel blue-and-white porcelain vase, porcelain saucer fragments, two-component epoxy resin, metallic gold pigment",
@@ -222,17 +316,73 @@
         "en": "Permanent Collection, Art Palace Museum, Tbilisi (since 2025). Participatory realizations in Tbilisi and Yerevan, 2024.",
         "de": "Ständige Sammlung, Art Palace Museum, Tiflis (seit 2025). Partizipative Realisierungen in Tiflis und Jerewan, 2024."
       },
-      "cover": "media/war.jpg",
+      "cover": "media/not-your-war-m01.jpg",
       "gallery": [
-        { "src": "media/war.jpg", "cap": { "en": "Resulting object after 20 breaking and repair cycles", "de": "Objekt nach 20 Bruch- und Reparaturzyklen" } },
-        { "src": "media/war-5.jpg", "cap": { "en": "Final assembled form", "de": "Endgültige zusammengesetzte Form" } },
-        { "src": "media/war-4.jpg", "cap": { "en": "Gold pigment and epoxy seams", "de": "Goldpigment und Epoxidnähte" } },
-        { "src": "media/war-2.jpg", "cap": { "en": "Inventory of shards", "de": "Scherben nach dem Bruch" } },
-        { "src": "media/war-6.jpg", "cap": { "en": "Collective repair session", "de": "Gemeinsame Reparatur" } },
-        { "src": "media/war-3.jpg", "cap": { "en": "Holding fragments together", "de": "Zusammenfügen der Fragmente" } },
-        { "src": "media/war-1.jpg", "cap": { "en": "Searching for scattered shards", "de": "Suche nach verstreuten Scherben" } },
-        { "src": "media/war-9.jpg", "cap": { "en": "Breaking point", "de": "Bruchpunkt" } },
-        { "src": "media/war-8.jpg", "cap": { "en": "Shared rhythm of maintenance", "de": "Gemeinsamer Rhythmus" } }
+        {
+          "src": "media/not-your-war-m01.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-m02.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/not-your-war-m03.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/not-your-war-m04.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-m05.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-m06.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-m07.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-m08.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-m09.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        }
       ],
       "text": {
         "en": [
@@ -245,7 +395,58 @@
           "Jedes neue Ereignis zerbricht einen von innen; irgendwie fügt man sich wieder zusammen, um weiterzuleben, bis das nächste Ereignis einen erneut zerbricht. Und doch sammelt man die Scherben wieder auf und setzt sie zu etwas Ganzem zusammen. Was geschieht mit einem Menschen nach vielen solchen Zyklen? Was geschieht mit einer Vase nach vielen solchen Zyklen? Dem bin ich in der Aktion Nicht dein Krieg nachgegangen.",
           "Ich hatte erwartet, dass sich die Vase vor allem durch immer neue Nähte verändern würde, doch die stärksten Veränderungen entstanden durch verlorene Scherben. Beim Zerbrechen flogen sie mit großer Wucht durch den Raum, unter Möbel und in unzugängliche Winkel. Beim zwanzigsten und letzten Mal musste ich zusätzlich eine kleine Untertasse mit blauem Rand zerbrechen, um mit ihren Bruchstücken die fehlenden Stellen zu ergänzen. In der russischen Folklore bringt ein solches „Tellerchen mit blauem Rand“ mühelos Träume und Erfolge."
         ]
-      }
+      },
+      "process": [
+        {
+          "src": "media/not-your-war-p01.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-p02.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-p03.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-p04.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-p05.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-p06.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-p07.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        }
+      ]
     },
     {
       "slug": "passport",
@@ -253,7 +454,10 @@
       "order": 3,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Passport", "de": "Passport" },
+      "title": {
+        "en": "Passport",
+        "de": "Passport"
+      },
       "dimensions": "Variable scale",
       "materials": {
         "en": "Lenticular panel of split prism cubes, archival print, acrylic, adhesive",
@@ -261,8 +465,20 @@
       },
       "cover": "media/passport.jpg",
       "gallery": [
-        { "src": "media/passport.jpg", "cap": { "en": "Concept study", "de": "Konzeptstudie" } },
-        { "src": "media/passport-1.jpg", "cap": { "en": "Optical angle diagram", "de": "Optisches Schema" } }
+        {
+          "src": "media/passport.jpg",
+          "cap": {
+            "en": "Concept study",
+            "de": "Konzeptstudie"
+          }
+        },
+        {
+          "src": "media/passport-1.jpg",
+          "cap": {
+            "en": "Optical angle diagram",
+            "de": "Optisches Schema"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -281,7 +497,10 @@
       "order": 4,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Mordor", "de": "Mordor" },
+      "title": {
+        "en": "Mordor",
+        "de": "Mordor"
+      },
       "dimensions": "Walk-through room",
       "materials": {
         "en": "Two-layer paper archive (printed chronicle beneath grey sheets), adhesive",
@@ -289,8 +508,20 @@
       },
       "cover": "media/mordor.jpg",
       "gallery": [
-        { "src": "media/mordor.jpg", "cap": { "en": "Spatial concept", "de": "Raumkonzept" } },
-        { "src": "media/mordor-1.jpg", "cap": { "en": "Room interaction study", "de": "Studie zur Rauminteraktion" } }
+        {
+          "src": "media/mordor.jpg",
+          "cap": {
+            "en": "Spatial concept",
+            "de": "Raumkonzept"
+          }
+        },
+        {
+          "src": "media/mordor-1.jpg",
+          "cap": {
+            "en": "Room interaction study",
+            "de": "Studie zur Rauminteraktion"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -309,7 +540,10 @@
       "order": 5,
       "stage": "concept",
       "year": "",
-      "title": { "en": "It's Just Death", "de": "Es ist nur der Tod" },
+      "title": {
+        "en": "It's Just Death",
+        "de": "Es ist nur der Tod"
+      },
       "dimensions": "2 opposing walls · 7–10 day continuous cycle",
       "materials": {
         "en": "Full-wall screens/projections, generative video (~50 portraits per wall), multi-channel spatial audio",
@@ -317,7 +551,13 @@
       },
       "cover": "media/death.jpg",
       "gallery": [
-        { "src": "media/death.jpg", "cap": { "en": "Spatial visualization", "de": "Raumvisualisierung" } }
+        {
+          "src": "media/death.jpg",
+          "cap": {
+            "en": "Spatial visualization",
+            "de": "Raumvisualisierung"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -336,7 +576,10 @@
       "order": 6,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Mily", "de": "Mily" },
+      "title": {
+        "en": "Mily",
+        "de": "Mily"
+      },
       "dimensions": "Large-scale woven rug",
       "materials": {
         "en": "Hand-torn dark-green LDPE plastic bags, linen backing, hand weaving and braiding",
@@ -344,7 +587,13 @@
       },
       "cover": "media/mily.jpg",
       "gallery": [
-        { "src": "media/mily.jpg", "cap": { "en": "Material and braiding study", "de": "Material- und Flechtstudie" } }
+        {
+          "src": "media/mily.jpg",
+          "cap": {
+            "en": "Material and braiding study",
+            "de": "Material- und Flechtstudie"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -363,7 +612,10 @@
       "order": 1,
       "stage": "in-progress",
       "year": "",
-      "title": { "en": "Look", "de": "Look" },
+      "title": {
+        "en": "Look",
+        "de": "Look"
+      },
       "dimensions": "Diptych + connecting woven runner",
       "materials": {
         "en": "Canvas, texture paste, acrylic, gold leaf, woven textile / carpet",
@@ -371,7 +623,13 @@
       },
       "cover": "media/look.jpg",
       "gallery": [
-        { "src": "media/look.jpg", "cap": { "en": "Spatial configuration study (currently in rework)", "de": "Raumstudie (derzeit in Überarbeitung)" } }
+        {
+          "src": "media/look.jpg",
+          "cap": {
+            "en": "Spatial configuration study (currently in rework)",
+            "de": "Raumstudie (derzeit in Überarbeitung)"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -390,7 +648,10 @@
       "order": 2,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Yin-Yang", "de": "Yin-Yang" },
+      "title": {
+        "en": "Yin-Yang",
+        "de": "Yin-Yang"
+      },
       "dimensions": "Mosaic diptych",
       "materials": {
         "en": "Matte ceramic tiles, kiln-fired ceramic decal (documentary photography), mosaic assembly",
@@ -413,7 +674,10 @@
       "order": 3,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Glass Ceiling", "de": "Gläserne Decke" },
+      "title": {
+        "en": "Glass Ceiling",
+        "de": "Gläserne Decke"
+      },
       "dimensions": "Walk-through room · suspension height 180–185 cm",
       "materials": {
         "en": "Transparent glass, red crystal beads, thread, adhesive, structural suspension",
@@ -421,7 +685,13 @@
       },
       "cover": "media/ceiling.jpg",
       "gallery": [
-        { "src": "media/ceiling.jpg", "cap": { "en": "Spatial concept study", "de": "Raumkonzept" } }
+        {
+          "src": "media/ceiling.jpg",
+          "cap": {
+            "en": "Spatial concept study",
+            "de": "Raumkonzept"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -440,7 +710,10 @@
       "order": 6,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Survival Game", "de": "Überlebensspiel" },
+      "title": {
+        "en": "Survival Game",
+        "de": "Überlebensspiel"
+      },
       "dimensions": "Glass chess table",
       "materials": {
         "en": "Clear and frosted cast/blown glass",
@@ -448,9 +721,27 @@
       },
       "cover": "media/game.jpg",
       "gallery": [
-        { "src": "media/game.jpg", "cap": { "en": "Concept study", "de": "Konzeptstudie" } },
-        { "src": "media/game-1.jpg", "cap": { "en": "Piece silhouette study", "de": "Studie der Figuren" } },
-        { "src": "media/game-2.jpg", "cap": { "en": "Board position study", "de": "Studie der Spielstellung" } }
+        {
+          "src": "media/game.jpg",
+          "cap": {
+            "en": "Concept study",
+            "de": "Konzeptstudie"
+          }
+        },
+        {
+          "src": "media/game-1.jpg",
+          "cap": {
+            "en": "Piece silhouette study",
+            "de": "Studie der Figuren"
+          }
+        },
+        {
+          "src": "media/game-2.jpg",
+          "cap": {
+            "en": "Board position study",
+            "de": "Studie der Spielstellung"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -467,7 +758,10 @@
       "order": 5,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Wolf in Sheep's Clothing", "de": "Wolf im Schafspelz" },
+      "title": {
+        "en": "Wolf in Sheep's Clothing",
+        "de": "Wolf im Schafspelz"
+      },
       "dimensions": "Spatial installation",
       "materials": {
         "en": "Fixed binocular viewer with photograph, two life-sized costumed figures in worn business suits",
@@ -490,7 +784,10 @@
       "order": 4,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Fish in a Cube", "de": "Fische im Kubus" },
+      "title": {
+        "en": "Fish in a Cube",
+        "de": "Fische im Kubus"
+      },
       "dimensions": "120 × 120 × 120 cm",
       "materials": {
         "en": "Black industrial metal cube, 15–20 transparent lampworked borosilicate glass fish, focused overhead light",
@@ -498,10 +795,34 @@
       },
       "cover": "media/fish.jpg",
       "gallery": [
-        { "src": "media/fish.jpg", "cap": { "en": "Cube & suspended glass fish study", "de": "Studie Kubus und schwebende Glasfische" } },
-        { "src": "media/fish-1.jpg", "cap": { "en": "Glass form study I", "de": "Glasstudie I" } },
-        { "src": "media/fish-2.jpg", "cap": { "en": "Glass form study II", "de": "Glasstudie II" } },
-        { "src": "media/fish-3.jpg", "cap": { "en": "Glass form study III", "de": "Glasstudie III" } }
+        {
+          "src": "media/fish.jpg",
+          "cap": {
+            "en": "Cube & suspended glass fish study",
+            "de": "Studie Kubus und schwebende Glasfische"
+          }
+        },
+        {
+          "src": "media/fish-1.jpg",
+          "cap": {
+            "en": "Glass form study I",
+            "de": "Glasstudie I"
+          }
+        },
+        {
+          "src": "media/fish-2.jpg",
+          "cap": {
+            "en": "Glass form study II",
+            "de": "Glasstudie II"
+          }
+        },
+        {
+          "src": "media/fish-3.jpg",
+          "cap": {
+            "en": "Glass form study III",
+            "de": "Glasstudie III"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -520,7 +841,10 @@
       "order": 3,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Form of Existence", "de": "Existenzformen" },
+      "title": {
+        "en": "Form of Existence",
+        "de": "Existenzformen"
+      },
       "dimensions": "Core ~30 cm · overall Ø 200–250 cm",
       "materials": {
         "en": "Epoxy clay, steel stand & removable needles, 7 interchangeable shells (mirror, chrome, Tyvek, feathers, wool felt, tulle, concrete-like cubes)",
@@ -532,8 +856,20 @@
       },
       "cover": "media/heart.jpg",
       "gallery": [
-        { "src": "media/heart.jpg", "cap": { "en": "Sculpture concept", "de": "Skulpturenkonzept" } },
-        { "src": "media/heart-1.jpg", "cap": { "en": "Interchangeable shells study", "de": "Studie der austauschbaren Hüllen" } }
+        {
+          "src": "media/heart.jpg",
+          "cap": {
+            "en": "Sculpture concept",
+            "de": "Skulpturenkonzept"
+          }
+        },
+        {
+          "src": "media/heart-1.jpg",
+          "cap": {
+            "en": "Interchangeable shells study",
+            "de": "Studie der austauschbaren Hüllen"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -552,7 +888,10 @@
       "order": 1,
       "stage": "concept",
       "year": "",
-      "title": { "en": "The Garden", "de": "Der Garten" },
+      "title": {
+        "en": "The Garden",
+        "de": "Der Garten"
+      },
       "dimensions": "Spatial installation",
       "materials": {
         "en": "Glass vases with mirrored galvanic coating, painted ceramic saucers",
@@ -560,8 +899,20 @@
       },
       "cover": "media/garden.jpg",
       "gallery": [
-        { "src": "media/garden.jpg", "cap": { "en": "Optical reflection study", "de": "Optische Reflexionsstudie" } },
-        { "src": "media/garden-1.jpg", "cap": { "en": "Saucer pattern & vase reflection", "de": "Muster und Vasenreflexion" } }
+        {
+          "src": "media/garden.jpg",
+          "cap": {
+            "en": "Optical reflection study",
+            "de": "Optische Reflexionsstudie"
+          }
+        },
+        {
+          "src": "media/garden-1.jpg",
+          "cap": {
+            "en": "Saucer pattern & vase reflection",
+            "de": "Muster und Vasenreflexion"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -580,7 +931,10 @@
       "order": 4,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Between the End and Infinity", "de": "Zwischen Ende und Unendlichkeit" },
+      "title": {
+        "en": "Between the End and Infinity",
+        "de": "Zwischen Ende und Unendlichkeit"
+      },
       "dimensions": "100 × 100 cm lightboxes",
       "materials": {
         "en": "Triplex mirror glass, wood, acrylic, LED lighting",
@@ -588,8 +942,20 @@
       },
       "cover": "media/between.jpg",
       "gallery": [
-        { "src": "media/between.jpg", "cap": { "en": "Infinity mirror lightbox study", "de": "Studie Spiegeltunnel-Leuchtkasten" } },
-        { "src": "media/between-1.jpg", "cap": { "en": "Detail study", "de": "Detailstudie" } }
+        {
+          "src": "media/between.jpg",
+          "cap": {
+            "en": "Infinity mirror lightbox study",
+            "de": "Studie Spiegeltunnel-Leuchtkasten"
+          }
+        },
+        {
+          "src": "media/between-1.jpg",
+          "cap": {
+            "en": "Detail study",
+            "de": "Detailstudie"
+          }
+        }
       ],
       "text": {
         "en": [
@@ -608,7 +974,10 @@
       "order": 2,
       "stage": "concept",
       "year": "",
-      "title": { "en": "Kaleidoscope / Stained Glass", "de": "Kaleidoskop / Glasfenster" },
+      "title": {
+        "en": "Kaleidoscope / Stained Glass",
+        "de": "Kaleidoskop / Glasfenster"
+      },
       "dimensions": "Suspended room installation",
       "materials": {
         "en": "Folded-paper lanterns, miniature bulbs, 3D optical alignment",

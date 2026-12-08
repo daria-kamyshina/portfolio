@@ -239,6 +239,21 @@ def to_embed_url(url: str) -> str:
     return url
 
 
+def render_video_element(v: dict) -> str:
+    if v.get("src"):
+        vsrc = "../" + v["src"]
+        return (
+            f'<video class="video-player" controls playsinline preload="metadata" src="{esc(vsrc)}"></video>'
+        )
+    embed = to_embed_url(v.get("url", ""))
+    return (
+        '<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#111;">'
+        f'<iframe src="{esc(embed)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" '
+        'allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>'
+        "</div>"
+    )
+
+
 def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
     artist = data["artist"]
     cycles = [c for c in data["cycles"] if c.get("published", True)]
@@ -255,7 +270,6 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
     if videos:
         vblocks = []
         for v in videos:
-            embed = to_embed_url(v["url"])
             cap_en = v.get("cap", {}).get("en", "")
             cap_de = v.get("cap", {}).get("de", "")
             cap_html = (
@@ -265,14 +279,12 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
                 else ""
             )
             vblocks.append(
-                f"""        <div class="video-wrap" style="margin-top:1.8rem;">
-          <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#111;">
-            <iframe src="{esc(embed)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-          </div>
+                f"""        <div class="video-wrap">
+          {render_video_element(v)}
           {cap_html}
         </div>"""
             )
-        videos_html = "\n".join(vblocks)
+        videos_html = '<div class="main-videos">\n' + "\n".join(vblocks) + "\n        </div>"
     if gallery:
         first = gallery[0]
         first_src = "../" + first["src"]
@@ -363,7 +375,6 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
             )
         p_vids = []
         for v in proc_videos:
-            embed = to_embed_url(v["url"])
             pcap_en = v.get("cap", {}).get("en", "")
             pcap_de = v.get("cap", {}).get("de", "")
             cap_block = (
@@ -374,9 +385,7 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
             )
             p_vids.append(
                 f"""        <div class="process-video">
-          <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#111;">
-            <iframe src="{esc(embed)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-          </div>
+          {render_video_element(v)}
           {cap_block}
         </div>"""
             )
