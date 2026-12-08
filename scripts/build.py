@@ -243,7 +243,7 @@ def render_video_element(v: dict) -> str:
     if v.get("src"):
         vsrc = "../" + v["src"]
         return (
-            f'<video class="video-player" controls playsinline preload="metadata" src="{esc(vsrc)}"></video>'
+            f'<video class="video-player" controls muted playsinline preload="metadata" src="{esc(vsrc)}"></video>'
         )
     embed = to_embed_url(v.get("url", ""))
     return (
