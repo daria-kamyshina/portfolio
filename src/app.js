@@ -92,65 +92,76 @@
     updateStrata();
   }
 
-  // 3. Main Photo + Thumbnail Strip + Calm Museum Lightbox (Work pages)
+  // 3. Main Photo + Thumbnail Strip + Process Strip + Calm Museum Lightbox (Work pages)
   const stage = document.getElementById('galleryStage');
   const mainImg = document.getElementById('galleryMain');
   const capWrap = document.getElementById('galleryCap');
   const thumbs = Array.from(document.querySelectorAll('.gallery-thumb'));
+  const processItems = Array.from(document.querySelectorAll('.process-item'));
   const lb = document.getElementById('lightbox');
 
-  if (stage && mainImg) {
-    const items = thumbs.length ? thumbs : [stage];
-    let idx = 0;
+  const mainItems = stage && mainImg ? (thumbs.length ? thumbs : [stage]) : [];
+  let mainIdx = 0;
 
-    function selectThumb(i) {
-      idx = (i + items.length) % items.length;
-      const el = items[idx];
-      mainImg.src = el.dataset.src;
-      stage.dataset.src = el.dataset.src;
-      stage.dataset.capEn = el.dataset.capEn || '';
-      stage.dataset.capDe = el.dataset.capDe || '';
-      if (capWrap) {
-        const enSpan = capWrap.querySelector('[data-lang="en"]');
-        const deSpan = capWrap.querySelector('[data-lang="de"]');
-        if (enSpan) enSpan.textContent = el.dataset.capEn || '';
-        if (deSpan) deSpan.textContent = el.dataset.capDe || '';
-      }
-      thumbs.forEach((t, ti) => t.classList.toggle('active', ti === idx));
+  function selectThumb(i) {
+    if (!mainItems.length || !stage || !mainImg) return;
+    mainIdx = (i + mainItems.length) % mainItems.length;
+    const el = mainItems[mainIdx];
+    mainImg.src = el.dataset.src;
+    stage.dataset.src = el.dataset.src;
+    stage.dataset.capEn = el.dataset.capEn || '';
+    stage.dataset.capDe = el.dataset.capDe || '';
+    if (capWrap) {
+      const enSpan = capWrap.querySelector('[data-lang="en"]');
+      const deSpan = capWrap.querySelector('[data-lang="de"]');
+      if (enSpan) enSpan.textContent = el.dataset.capEn || '';
+      if (deSpan) deSpan.textContent = el.dataset.capDe || '';
+    }
+    thumbs.forEach((t, ti) => t.classList.toggle('active', ti === mainIdx));
+  }
+
+  thumbs.forEach((t, i) => t.addEventListener('click', () => selectThumb(i)));
+
+  if (lb && (mainItems.length || processItems.length)) {
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    let activeList = mainItems;
+    let activeIdx = 0;
+
+    function showLb(list, i, syncMain) {
+      if (!list.length) return;
+      activeList = list;
+      activeIdx = (i + list.length) % list.length;
+      if (syncMain) selectThumb(activeIdx);
+      const el = activeList[activeIdx];
+      lbImg.src = el.dataset.src;
+      const lang = document.documentElement.lang === 'de' ? 'de' : 'en';
+      lbCap.textContent = lang === 'de' ? (el.dataset.capDe || '') : (el.dataset.capEn || '');
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
     }
 
-    thumbs.forEach((t, i) => t.addEventListener('click', () => selectThumb(i)));
-
-    if (lb) {
-      const lbImg = document.getElementById('lbImg');
-      const lbCap = document.getElementById('lbCap');
-
-      function showLb(i) {
-        selectThumb(i);
-        const el = items[idx];
-        lbImg.src = el.dataset.src;
-        const lang = document.documentElement.lang === 'de' ? 'de' : 'en';
-        lbCap.textContent = lang === 'de' ? (el.dataset.capDe || '') : (el.dataset.capEn || '');
-        lb.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeLb() {
-        lb.classList.remove('open');
-        document.body.style.overflow = '';
-      }
-
-      stage.addEventListener('click', () => showLb(idx));
-      document.getElementById('lbClose').addEventListener('click', closeLb);
-      document.getElementById('lbPrev').addEventListener('click', () => showLb(idx - 1));
-      document.getElementById('lbNext').addEventListener('click', () => showLb(idx + 1));
-      lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-      window.addEventListener('keydown', e => {
-        if (!lb.classList.contains('open')) return;
-        if (e.key === 'Escape') closeLb();
-        if (e.key === 'ArrowRight') showLb(idx + 1);
-        if (e.key === 'ArrowLeft') showLb(idx - 1);
-      });
+    function closeLb() {
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
     }
+
+    if (stage) {
+      stage.addEventListener('click', () => showLb(mainItems, mainIdx, true));
+    }
+    processItems.forEach((item, i) => {
+      item.addEventListener('click', () => showLb(processItems, i, false));
+    });
+
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', () => showLb(activeList, activeIdx - 1, activeList === mainItems));
+    document.getElementById('lbNext').addEventListener('click', () => showLb(activeList, activeIdx + 1, activeList === mainItems));
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    window.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowRight') showLb(activeList, activeIdx + 1, activeList === mainItems);
+      if (e.key === 'ArrowLeft') showLb(activeList, activeIdx - 1, activeList === mainItems);
+    });
   }
 })();

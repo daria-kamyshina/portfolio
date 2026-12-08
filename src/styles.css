@@ -546,6 +546,53 @@ html[lang="de"] [data-lang="en"] {
   display: block;
 }
 
+/* Process & Documentation Row (Realized Works) */
+.process-section {
+  margin-top: 5rem;
+  padding-top: 3.2rem;
+  border-top: 1px solid var(--line);
+}
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.process-card {
+  margin: 0;
+}
+.process-item {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--line);
+  background: #ece9e1;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.process-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(.22,1,.36,1);
+}
+.process-item:hover img {
+  transform: scale(1.035);
+}
+.process-cap {
+  margin-top: 0.55rem;
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.process-videos {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.8rem;
+}
+
 .work-pager {
   margin-top: 5.5rem;
   padding-top: 2.2rem;

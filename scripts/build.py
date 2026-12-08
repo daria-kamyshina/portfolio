@@ -337,6 +337,60 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
     year_en = w.get("year") or ("In Rework" if w.get("stage") == "in-progress" else "Concept / Proposal")
     year_de = w.get("year") or ("In Überarbeitung" if w.get("stage") == "in-progress" else "Konzept / Entwurf")
 
+    raw_process = w.get("process") or []
+    proc_videos = [p for p in raw_process if p.get("type") == "video"]
+    proc_imgs = [p for p in raw_process if p.get("type") != "video"]
+    process_html = ""
+    if proc_imgs or proc_videos:
+        p_cards = []
+        for i, p in enumerate(proc_imgs):
+            psrc = "../" + p["src"]
+            pcap_en = p.get("cap", {}).get("en", "")
+            pcap_de = p.get("cap", {}).get("de", "")
+            cap_block = (
+                f'<div class="process-cap"><span data-lang="en">{esc(pcap_en)}</span>'
+                f'<span data-lang="de">{esc(pcap_de)}</span></div>'
+                if (pcap_en or pcap_de)
+                else ""
+            )
+            p_cards.append(
+                f"""        <figure class="process-card">
+          <button class="process-item" type="button" data-src="{esc(psrc)}" data-cap-en="{esc(pcap_en)}" data-cap-de="{esc(pcap_de)}" aria-label="Process image {i + 1}">
+            <img src="{esc(psrc)}" alt="{esc(w["title"]["en"])} — process {i + 1}" loading="lazy" />
+          </button>
+          {cap_block}
+        </figure>"""
+            )
+        p_vids = []
+        for v in proc_videos:
+            embed = to_embed_url(v["url"])
+            pcap_en = v.get("cap", {}).get("en", "")
+            pcap_de = v.get("cap", {}).get("de", "")
+            cap_block = (
+                f'<div class="process-cap"><span data-lang="en">{esc(pcap_en)}</span>'
+                f'<span data-lang="de">{esc(pcap_de)}</span></div>'
+                if (pcap_en or pcap_de)
+                else ""
+            )
+            p_vids.append(
+                f"""        <div class="process-video">
+          <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#111;">
+            <iframe src="{esc(embed)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          {cap_block}
+        </div>"""
+            )
+        grid_html = f'<div class="process-grid">\n' + "\n".join(p_cards) + "\n      </div>" if p_cards else ""
+        vids_html = f'<div class="process-videos">\n' + "\n".join(p_vids) + "\n      </div>" if p_vids else ""
+        process_html = f"""    <section class="process-section" id="process">
+      <div class="eyebrow">
+        <span data-lang="en">Process &amp; Documentation</span>
+        <span data-lang="de">Prozess &amp; Dokumentation</span>
+      </div>
+      {grid_html}
+      {vids_html}
+    </section>"""
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -393,6 +447,8 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
         </div>
       </div>
     </div>
+
+{process_html}
 
     <nav class="work-pager">
       <a href="../{esc(prev_w["slug"])}/index.html">

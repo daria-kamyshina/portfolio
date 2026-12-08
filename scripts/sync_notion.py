@@ -81,10 +81,11 @@ def get_blocks(block_id: str, token: str) -> list[dict]:
     return blocks
 
 
-def download_and_optimize(url: str, slug: str, idx: int) -> str:
+def download_and_optimize(url: str, slug: str, idx: int, prefix: str = "") -> str:
     NOTION_MEDIA.mkdir(parents=True, exist_ok=True)
-    raw_path = NOTION_MEDIA / f"{slug}-{idx}.raw"
-    out_path = NOTION_MEDIA / f"{slug}-{idx}.jpg"
+    stem = f"{slug}-{prefix}{idx}"
+    raw_path = NOTION_MEDIA / f"{stem}.raw"
+    out_path = NOTION_MEDIA / f"{stem}.jpg"
     urllib.request.urlretrieve(url, raw_path)
     # Try Pillow first (Linux/GitHub Actions), fallback to macOS sips
     try:
@@ -111,9 +112,10 @@ def download_and_optimize(url: str, slug: str, idx: int) -> str:
 def parse_work_content(page_id: str, slug: str, token: str) -> dict:
     blocks = get_blocks(page_id, token)
     photos: list[dict] = []
+    process_photos: list[dict] = []
     en_paras: list[str] = []
     de_paras: list[str] = []
-    in_photo_zone = False
+    photo_zone: str | None = None
 
     for b in blocks:
         btype = b.get("type")
@@ -125,9 +127,11 @@ def parse_work_content(page_id: str, slug: str, token: str) -> dict:
             if "🔒" in heading_txt or "Студия" in heading_txt:
                 break
             if "Фото для сайта" in heading_txt:
-                in_photo_zone = True
+                photo_zone = "gallery"
+            elif "Процесс" in heading_txt:
+                photo_zone = "process"
             elif "Текст" in heading_txt:
-                in_photo_zone = False
+                photo_zone = None
 
             # Toggle headings containing EN / DE translations
             if b[btype].get("is_toggleable") and b.get("has_children"):
@@ -157,21 +161,24 @@ def parse_work_content(page_id: str, slug: str, token: str) -> dict:
                         txt = rich_text_plain(ch["paragraph"].get("rich_text", []))
                         if txt and not txt.startswith("(пока пусто"):
                             target.append(txt)
-        elif btype == "image" and in_photo_zone:
+        elif btype == "image" and photo_zone in ("gallery", "process"):
             img = b["image"]
             url = img.get("file", {}).get("url") or img.get("external", {}).get("url")
             cap = rich_text_plain(img.get("caption", []))
             if url:
-                local_src = download_and_optimize(url, slug, len(photos) + 1)
-                photos.append({"src": local_src, "cap": {"en": cap, "de": cap}})
-        elif btype in ("video", "embed") and in_photo_zone:
+                target_list = photos if photo_zone == "gallery" else process_photos
+                pfx = "" if photo_zone == "gallery" else "p"
+                local_src = download_and_optimize(url, slug, len(target_list) + 1, prefix=pfx)
+                target_list.append({"src": local_src, "cap": {"en": cap, "de": cap}})
+        elif btype in ("video", "embed") and photo_zone in ("gallery", "process"):
             vid = b[btype]
             vurl = vid.get("external", {}).get("url") or vid.get("url") or ""
             cap = rich_text_plain(vid.get("caption", []))
             if vurl:
-                photos.append({"type": "video", "url": vurl, "cap": {"en": cap, "de": cap}})
+                target_list = photos if photo_zone == "gallery" else process_photos
+                target_list.append({"type": "video", "url": vurl, "cap": {"en": cap, "de": cap}})
 
-    return {"gallery": photos, "en": en_paras, "de": de_paras}
+    return {"gallery": photos, "process": process_photos, "en": en_paras, "de": de_paras}
 
 
 def map_stage(notion_status: str) -> str:
@@ -246,6 +253,7 @@ def main() -> None:
         parsed = parse_work_content(row["id"], slug, token)
 
         gallery = parsed["gallery"] if parsed["gallery"] else prev.get("gallery", [])
+        process = parsed["process"] if parsed["process"] else prev.get("process", [])
         first_img = next((g["src"] for g in gallery if g.get("src")), "")
         cover = first_img or prev.get("cover", "")
         text_en = parsed["en"] if parsed["en"] else prev.get("text", {}).get("en", [])
@@ -262,6 +270,7 @@ def main() -> None:
             "materials": prev.get("materials", {"en": mats_ru, "de": mats_ru}),
             "cover": cover,
             "gallery": gallery,
+            "process": process,
             "text": {"en": text_en, "de": text_de},
         }
         if prev.get("displayNote"):
