@@ -39,8 +39,9 @@
 
     <div class="work-layout">
             <div class="gallery-viewer" id="galleryViewer">
-        <div class="gallery-stage" id="galleryStage" data-src="../media/not-your-war-c16b50ec.jpg" data-cap-en="" data-cap-de="">
+        <div class="gallery-stage" id="galleryStage" data-type="image" data-src="../media/not-your-war-c16b50ec.jpg" data-cap-en="" data-cap-de="">
           <img id="galleryMain" src="../media/not-your-war-c16b50ec.jpg" alt="Not Your War" />
+          <video id="galleryVideo" class="stage-video" controls muted playsinline loop preload="metadata" src="" style="display:none;"></video>
         </div>
         <div class="gallery-cap">
           <span id="galleryCap">
@@ -53,38 +54,35 @@
           </span>
         </div>
         <div class="gallery-thumbs" id="galleryThumbs">
-          <button class="gallery-thumb active" type="button" data-idx="0" data-src="../media/not-your-war-c16b50ec.jpg" data-cap-en="" data-cap-de="" aria-label="Image 1">
+          <button class="gallery-thumb active" type="button" data-idx="0" data-type="image" data-src="../media/not-your-war-c16b50ec.jpg" data-cap-en="" data-cap-de="" aria-label="Media 1">
             <img src="../media/not-your-war-c16b50ec.jpg" alt="Not Your War — 1" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="1" data-src="../media/not-your-war-d5a625e1.jpg" data-cap-en="" data-cap-de="" aria-label="Image 2">
+          <button class="gallery-thumb" type="button" data-idx="1" data-type="image" data-src="../media/not-your-war-d5a625e1.jpg" data-cap-en="" data-cap-de="" aria-label="Media 2">
             <img src="../media/not-your-war-d5a625e1.jpg" alt="Not Your War — 2" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="2" data-src="../media/not-your-war-d669ed23.jpg" data-cap-en="" data-cap-de="" aria-label="Image 3">
-            <img src="../media/not-your-war-d669ed23.jpg" alt="Not Your War — 3" loading="lazy" />
+          <button class="gallery-thumb is-video" type="button" data-idx="2" data-type="video" data-src="../media/not-your-war-562a7959.mp4" data-cap-en="" data-cap-de="" aria-label="Media 3">
+            <video muted playsinline preload="metadata" src="../media/not-your-war-562a7959.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
           </button>
-          <button class="gallery-thumb" type="button" data-idx="3" data-src="../media/not-your-war-2bd050fc.jpg" data-cap-en="" data-cap-de="" aria-label="Image 4">
-            <img src="../media/not-your-war-2bd050fc.jpg" alt="Not Your War — 4" loading="lazy" />
+          <button class="gallery-thumb is-video" type="button" data-idx="3" data-type="video" data-src="../media/not-your-war-fc3f4ada.mp4" data-cap-en="" data-cap-de="" aria-label="Media 4">
+            <video muted playsinline preload="metadata" src="../media/not-your-war-fc3f4ada.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
           </button>
-          <button class="gallery-thumb" type="button" data-idx="4" data-src="../media/not-your-war-e71da081.jpg" data-cap-en="" data-cap-de="" aria-label="Image 5">
-            <img src="../media/not-your-war-e71da081.jpg" alt="Not Your War — 5" loading="lazy" />
+          <button class="gallery-thumb" type="button" data-idx="4" data-type="image" data-src="../media/not-your-war-d669ed23.jpg" data-cap-en="" data-cap-de="" aria-label="Media 5">
+            <img src="../media/not-your-war-d669ed23.jpg" alt="Not Your War — 5" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="5" data-src="../media/not-your-war-faaf2e3a.jpg" data-cap-en="" data-cap-de="" aria-label="Image 6">
-            <img src="../media/not-your-war-faaf2e3a.jpg" alt="Not Your War — 6" loading="lazy" />
+          <button class="gallery-thumb" type="button" data-idx="5" data-type="image" data-src="../media/not-your-war-2bd050fc.jpg" data-cap-en="" data-cap-de="" aria-label="Media 6">
+            <img src="../media/not-your-war-2bd050fc.jpg" alt="Not Your War — 6" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="6" data-src="../media/not-your-war-76967d36.jpg" data-cap-en="" data-cap-de="" aria-label="Image 7">
-            <img src="../media/not-your-war-76967d36.jpg" alt="Not Your War — 7" loading="lazy" />
+          <button class="gallery-thumb" type="button" data-idx="6" data-type="image" data-src="../media/not-your-war-e71da081.jpg" data-cap-en="" data-cap-de="" aria-label="Media 7">
+            <img src="../media/not-your-war-e71da081.jpg" alt="Not Your War — 7" loading="lazy" />
+          </button>
+          <button class="gallery-thumb" type="button" data-idx="7" data-type="image" data-src="../media/not-your-war-faaf2e3a.jpg" data-cap-en="" data-cap-de="" aria-label="Media 8">
+            <img src="../media/not-your-war-faaf2e3a.jpg" alt="Not Your War — 8" loading="lazy" />
+          </button>
+          <button class="gallery-thumb" type="button" data-idx="8" data-type="image" data-src="../media/not-your-war-76967d36.jpg" data-cap-en="" data-cap-de="" aria-label="Media 9">
+            <img src="../media/not-your-war-76967d36.jpg" alt="Not Your War — 9" loading="lazy" />
           </button>
         </div>
-        <div class="main-videos">
-        <div class="video-wrap">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/not-your-war-562a7959.mp4"></video>
-          
-        </div>
-        <div class="video-wrap">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/not-your-war-fc3f4ada.mp4"></video>
-          
-        </div>
-        </div>
+        
       </div>
 
       <div class="work-sticky">
@@ -133,43 +131,43 @@
       </div>
       <div class="process-grid">
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-10210ace.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 1">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-10210ace.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 1">
             <img src="../media/not-your-war-10210ace.jpg" alt="Not Your War — process 1" loading="lazy" />
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-42de74fe.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 2">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-42de74fe.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 2">
             <img src="../media/not-your-war-42de74fe.jpg" alt="Not Your War — process 2" loading="lazy" />
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-a39ce2bf.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 3">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-a39ce2bf.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 3">
             <img src="../media/not-your-war-a39ce2bf.jpg" alt="Not Your War — process 3" loading="lazy" />
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-bdb4fa34.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 4">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-bdb4fa34.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 4">
             <img src="../media/not-your-war-bdb4fa34.jpg" alt="Not Your War — process 4" loading="lazy" />
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-70586050.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 5">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-70586050.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 5">
             <img src="../media/not-your-war-70586050.jpg" alt="Not Your War — process 5" loading="lazy" />
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-5871fd28.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 6">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-5871fd28.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 6">
             <img src="../media/not-your-war-5871fd28.jpg" alt="Not Your War — process 6" loading="lazy" />
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/not-your-war-924104a5.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 7">
+          <button class="process-item" type="button" data-type="image" data-src="../media/not-your-war-924104a5.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 7">
             <img src="../media/not-your-war-924104a5.jpg" alt="Not Your War — process 7" loading="lazy" />
           </button>
           
@@ -198,6 +196,7 @@
       <button class="lb-btn" id="lbClose" type="button">✕</button>
     </div>
     <img id="lbImg" src="" alt="" />
+    <video id="lbVideo" controls muted playsinline loop style="display:none;"></video>
     <div class="lb-cap" id="lbCap"></div>
   </div>
 

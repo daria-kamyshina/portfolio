@@ -39,8 +39,9 @@
 
     <div class="work-layout">
             <div class="gallery-viewer" id="galleryViewer">
-        <div class="gallery-stage" id="galleryStage" data-src="../media/zagranitsa-4df7a014.jpg" data-cap-en="" data-cap-de="">
+        <div class="gallery-stage" id="galleryStage" data-type="image" data-src="../media/zagranitsa-4df7a014.jpg" data-cap-en="" data-cap-de="">
           <img id="galleryMain" src="../media/zagranitsa-4df7a014.jpg" alt="Zagranitsa" />
+          <video id="galleryVideo" class="stage-video" controls muted playsinline loop preload="metadata" src="" style="display:none;"></video>
         </div>
         <div class="gallery-cap">
           <span id="galleryCap">
@@ -53,36 +54,32 @@
           </span>
         </div>
         <div class="gallery-thumbs" id="galleryThumbs">
-          <button class="gallery-thumb active" type="button" data-idx="0" data-src="../media/zagranitsa-4df7a014.jpg" data-cap-en="" data-cap-de="" aria-label="Image 1">
+          <button class="gallery-thumb active" type="button" data-idx="0" data-type="image" data-src="../media/zagranitsa-4df7a014.jpg" data-cap-en="" data-cap-de="" aria-label="Media 1">
             <img src="../media/zagranitsa-4df7a014.jpg" alt="Zagranitsa — 1" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="1" data-src="../media/zagranitsa-735d448c.jpg" data-cap-en="" data-cap-de="" aria-label="Image 2">
+          <button class="gallery-thumb" type="button" data-idx="1" data-type="image" data-src="../media/zagranitsa-735d448c.jpg" data-cap-en="" data-cap-de="" aria-label="Media 2">
             <img src="../media/zagranitsa-735d448c.jpg" alt="Zagranitsa — 2" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="2" data-src="../media/zagranitsa-a58abefe.jpg" data-cap-en="" data-cap-de="" aria-label="Image 3">
+          <button class="gallery-thumb" type="button" data-idx="2" data-type="image" data-src="../media/zagranitsa-a58abefe.jpg" data-cap-en="" data-cap-de="" aria-label="Media 3">
             <img src="../media/zagranitsa-a58abefe.jpg" alt="Zagranitsa — 3" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="3" data-src="../media/zagranitsa-5c9faee4.jpg" data-cap-en="" data-cap-de="" aria-label="Image 4">
+          <button class="gallery-thumb" type="button" data-idx="3" data-type="image" data-src="../media/zagranitsa-5c9faee4.jpg" data-cap-en="" data-cap-de="" aria-label="Media 4">
             <img src="../media/zagranitsa-5c9faee4.jpg" alt="Zagranitsa — 4" loading="lazy" />
           </button>
-          <button class="gallery-thumb" type="button" data-idx="4" data-src="../media/zagranitsa-7cba03d3.jpg" data-cap-en="" data-cap-de="" aria-label="Image 5">
+          <button class="gallery-thumb" type="button" data-idx="4" data-type="image" data-src="../media/zagranitsa-7cba03d3.jpg" data-cap-en="" data-cap-de="" aria-label="Media 5">
             <img src="../media/zagranitsa-7cba03d3.jpg" alt="Zagranitsa — 5" loading="lazy" />
           </button>
+          <button class="gallery-thumb is-video" type="button" data-idx="5" data-type="video" data-src="../media/zagranitsa-aa1ee505.mp4" data-cap-en="" data-cap-de="" aria-label="Media 6">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-aa1ee505.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
+          </button>
+          <button class="gallery-thumb is-video" type="button" data-idx="6" data-type="video" data-src="../media/zagranitsa-88e9f519.mp4" data-cap-en="" data-cap-de="" aria-label="Media 7">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-88e9f519.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
+          </button>
+          <button class="gallery-thumb is-video" type="button" data-idx="7" data-type="video" data-src="../media/zagranitsa-43a58e15.mp4" data-cap-en="" data-cap-de="" aria-label="Media 8">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-43a58e15.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
+          </button>
         </div>
-        <div class="main-videos">
-        <div class="video-wrap">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-aa1ee505.mp4"></video>
-          
-        </div>
-        <div class="video-wrap">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-88e9f519.mp4"></video>
-          
-        </div>
-        <div class="video-wrap">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-43a58e15.mp4"></video>
-          
-        </div>
-        </div>
+        
       </div>
 
       <div class="work-sticky">
@@ -129,48 +126,55 @@
       </div>
       <div class="process-grid">
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/zagranitsa-93c730da.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 1">
-            <img src="../media/zagranitsa-93c730da.jpg" alt="Zagranitsa — process 1" loading="lazy" />
+          <button class="process-item is-video" type="button" data-type="video" data-src="../media/zagranitsa-1a7ea285.mp4" data-cap-en="" data-cap-de="" aria-label="Process media 1">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-1a7ea285.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/zagranitsa-36da3a19.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 2">
-            <img src="../media/zagranitsa-36da3a19.jpg" alt="Zagranitsa — process 2" loading="lazy" />
+          <button class="process-item is-video" type="button" data-type="video" data-src="../media/zagranitsa-da972a77.mp4" data-cap-en="" data-cap-de="" aria-label="Process media 2">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-da972a77.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/zagranitsa-b0626016.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 3">
-            <img src="../media/zagranitsa-b0626016.jpg" alt="Zagranitsa — process 3" loading="lazy" />
+          <button class="process-item is-video" type="button" data-type="video" data-src="../media/zagranitsa-b8921455.mp4" data-cap-en="" data-cap-de="" aria-label="Process media 3">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-b8921455.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
           </button>
           
         </figure>
         <figure class="process-card">
-          <button class="process-item" type="button" data-src="../media/zagranitsa-8fc5c4bb.jpg" data-cap-en="" data-cap-de="" aria-label="Process image 4">
-            <img src="../media/zagranitsa-8fc5c4bb.jpg" alt="Zagranitsa — process 4" loading="lazy" />
+          <button class="process-item is-video" type="button" data-type="video" data-src="../media/zagranitsa-27234134.mp4" data-cap-en="" data-cap-de="" aria-label="Process media 4">
+            <video muted playsinline preload="metadata" src="../media/zagranitsa-27234134.mp4#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>
+          </button>
+          
+        </figure>
+        <figure class="process-card">
+          <button class="process-item" type="button" data-type="image" data-src="../media/zagranitsa-93c730da.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 5">
+            <img src="../media/zagranitsa-93c730da.jpg" alt="Zagranitsa — process 5" loading="lazy" />
+          </button>
+          
+        </figure>
+        <figure class="process-card">
+          <button class="process-item" type="button" data-type="image" data-src="../media/zagranitsa-36da3a19.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 6">
+            <img src="../media/zagranitsa-36da3a19.jpg" alt="Zagranitsa — process 6" loading="lazy" />
+          </button>
+          
+        </figure>
+        <figure class="process-card">
+          <button class="process-item" type="button" data-type="image" data-src="../media/zagranitsa-b0626016.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 7">
+            <img src="../media/zagranitsa-b0626016.jpg" alt="Zagranitsa — process 7" loading="lazy" />
+          </button>
+          
+        </figure>
+        <figure class="process-card">
+          <button class="process-item" type="button" data-type="image" data-src="../media/zagranitsa-8fc5c4bb.jpg" data-cap-en="" data-cap-de="" aria-label="Process media 8">
+            <img src="../media/zagranitsa-8fc5c4bb.jpg" alt="Zagranitsa — process 8" loading="lazy" />
           </button>
           
         </figure>
       </div>
-      <div class="process-videos">
-        <div class="process-video">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-1a7ea285.mp4"></video>
-          
-        </div>
-        <div class="process-video">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-da972a77.mp4"></video>
-          
-        </div>
-        <div class="process-video">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-b8921455.mp4"></video>
-          
-        </div>
-        <div class="process-video">
-          <video class="video-player" controls muted playsinline preload="metadata" src="../media/zagranitsa-27234134.mp4"></video>
-          
-        </div>
-      </div>
+      
     </section>
 
     <nav class="work-pager">
@@ -193,6 +197,7 @@
       <button class="lb-btn" id="lbClose" type="button">✕</button>
     </div>
     <img id="lbImg" src="" alt="" />
+    <video id="lbVideo" controls muted playsinline loop style="display:none;"></video>
     <div class="lb-cap" id="lbCap"></div>
   </div>
 

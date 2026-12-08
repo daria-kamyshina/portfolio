@@ -263,13 +263,13 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
     prose_de = "\n".join(f'          <p data-lang="de">{esc(p)}</p>' for p in w["text"]["de"])
 
     raw_gallery = w.get("gallery") or []
-    videos = [g for g in raw_gallery if g.get("type") == "video"]
-    gallery = [g for g in raw_gallery if g.get("type") != "video"]
+    ext_videos = [g for g in raw_gallery if g.get("type") == "video" and not g.get("src")]
+    gallery = [g for g in raw_gallery if g.get("src")]
 
     videos_html = ""
-    if videos:
+    if ext_videos:
         vblocks = []
-        for v in videos:
+        for v in ext_videos:
             cap_en = v.get("cap", {}).get("en", "")
             cap_de = v.get("cap", {}).get("de", "")
             cap_html = (
@@ -289,6 +289,7 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
     concept_cls = " concept" if is_concept else ""
     if gallery:
         first = gallery[0]
+        first_is_vid = first.get("type") == "video"
         first_src = "../" + first["src"]
         first_cap_en = first.get("cap", {}).get("en", "")
         first_cap_de = first.get("cap", {}).get("de", "")
@@ -296,20 +297,34 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
         if len(gallery) > 1:
             thumb_btns = []
             for i, g in enumerate(gallery):
+                is_vid = g.get("type") == "video"
                 src = "../" + g["src"]
                 cap_en = g.get("cap", {}).get("en", "")
                 cap_de = g.get("cap", {}).get("de", "")
                 active_cls = " active" if i == 0 else ""
+                vid_cls = " is-video" if is_vid else ""
+                dtype = "video" if is_vid else "image"
+                if is_vid:
+                    inner = f'<video muted playsinline preload="metadata" src="{esc(src)}#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>'
+                else:
+                    inner = f'<img src="{esc(src)}" alt="{esc(w["title"]["en"])} — {i + 1}" loading="lazy" />'
                 thumb_btns.append(
-                    f"""          <button class="gallery-thumb{concept_cls}{active_cls}" type="button" data-idx="{i}" data-src="{esc(src)}" data-cap-en="{esc(cap_en)}" data-cap-de="{esc(cap_de)}" aria-label="Image {i + 1}">
-            <img src="{esc(src)}" alt="{esc(w["title"]["en"])} — {i + 1}" loading="lazy" />
+                    f"""          <button class="gallery-thumb{concept_cls}{vid_cls}{active_cls}" type="button" data-idx="{i}" data-type="{dtype}" data-src="{esc(src)}" data-cap-en="{esc(cap_en)}" data-cap-de="{esc(cap_de)}" aria-label="Media {i + 1}">
+            {inner}
           </button>"""
                 )
             thumbs_html = '<div class="gallery-thumbs" id="galleryThumbs">\n' + "\n".join(thumb_btns) + "\n        </div>"
 
+        img_style = ' style="display:none;"' if first_is_vid else ""
+        vid_style = "" if first_is_vid else ' style="display:none;"'
+        img_src_attr = "" if first_is_vid else first_src
+        vid_src_attr = first_src if first_is_vid else ""
+        first_dtype = "video" if first_is_vid else "image"
+
         gallery_html = f"""      <div class="gallery-viewer" id="galleryViewer">
-        <div class="gallery-stage{concept_cls}" id="galleryStage" data-src="{esc(first_src)}" data-cap-en="{esc(first_cap_en)}" data-cap-de="{esc(first_cap_de)}">
-          <img id="galleryMain" src="{esc(first_src)}" alt="{esc(w["title"]["en"])}" />
+        <div class="gallery-stage{concept_cls}" id="galleryStage" data-type="{first_dtype}" data-src="{esc(first_src)}" data-cap-en="{esc(first_cap_en)}" data-cap-de="{esc(first_cap_de)}">
+          <img id="galleryMain" src="{esc(img_src_attr)}" alt="{esc(w["title"]["en"])}"{img_style} />
+          <video id="galleryVideo" class="stage-video" controls muted playsinline loop preload="metadata" src="{esc(vid_src_attr)}"{vid_style}></video>
         </div>
         <div class="gallery-cap">
           <span id="galleryCap">
@@ -352,12 +367,13 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
     year_de = w.get("year") or ("In Überarbeitung" if w.get("stage") == "in-progress" else "Konzept / Entwurf")
 
     raw_process = w.get("process") or []
-    proc_videos = [p for p in raw_process if p.get("type") == "video"]
-    proc_imgs = [p for p in raw_process if p.get("type") != "video"]
+    proc_ext_videos = [p for p in raw_process if p.get("type") == "video" and not p.get("src")]
+    proc_items = [p for p in raw_process if p.get("src")]
     process_html = ""
-    if proc_imgs or proc_videos:
+    if proc_items or proc_ext_videos:
         p_cards = []
-        for i, p in enumerate(proc_imgs):
+        for i, p in enumerate(proc_items):
+            is_vid = p.get("type") == "video"
             psrc = "../" + p["src"]
             pcap_en = p.get("cap", {}).get("en", "")
             pcap_de = p.get("cap", {}).get("de", "")
@@ -367,16 +383,22 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
                 if (pcap_en or pcap_de)
                 else ""
             )
+            vid_cls = " is-video" if is_vid else ""
+            dtype = "video" if is_vid else "image"
+            if is_vid:
+                inner = f'<video muted playsinline preload="metadata" src="{esc(psrc)}#t=0.2"></video><span class="play-dot" aria-hidden="true">▶</span>'
+            else:
+                inner = f'<img src="{esc(psrc)}" alt="{esc(w["title"]["en"])} — process {i + 1}" loading="lazy" />'
             p_cards.append(
                 f"""        <figure class="process-card">
-          <button class="process-item" type="button" data-src="{esc(psrc)}" data-cap-en="{esc(pcap_en)}" data-cap-de="{esc(pcap_de)}" aria-label="Process image {i + 1}">
-            <img src="{esc(psrc)}" alt="{esc(w["title"]["en"])} — process {i + 1}" loading="lazy" />
+          <button class="process-item{vid_cls}" type="button" data-type="{dtype}" data-src="{esc(psrc)}" data-cap-en="{esc(pcap_en)}" data-cap-de="{esc(pcap_de)}" aria-label="Process media {i + 1}">
+            {inner}
           </button>
           {cap_block}
         </figure>"""
             )
         p_vids = []
-        for v in proc_videos:
+        for v in proc_ext_videos:
             pcap_en = v.get("cap", {}).get("en", "")
             pcap_de = v.get("cap", {}).get("de", "")
             cap_block = (
@@ -481,6 +503,7 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
       <button class="lb-btn" id="lbClose" type="button">✕</button>
     </div>
     <img id="lbImg" src="" alt="" />
+    <video id="lbVideo" controls muted playsinline loop style="display:none;"></video>
     <div class="lb-cap" id="lbCap"></div>
   </div>
 

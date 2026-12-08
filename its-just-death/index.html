@@ -39,8 +39,9 @@
 
     <div class="work-layout">
             <div class="gallery-viewer" id="galleryViewer">
-        <div class="gallery-stage concept" id="galleryStage" data-src="../media/its-just-death-02643554.jpg" data-cap-en="" data-cap-de="">
+        <div class="gallery-stage concept" id="galleryStage" data-type="image" data-src="../media/its-just-death-02643554.jpg" data-cap-en="" data-cap-de="">
           <img id="galleryMain" src="../media/its-just-death-02643554.jpg" alt="It&#x27;s Just Death" />
+          <video id="galleryVideo" class="stage-video" controls muted playsinline loop preload="metadata" src="" style="display:none;"></video>
         </div>
         <div class="gallery-cap">
           <span id="galleryCap">
@@ -53,10 +54,10 @@
           </span>
         </div>
         <div class="gallery-thumbs" id="galleryThumbs">
-          <button class="gallery-thumb concept active" type="button" data-idx="0" data-src="../media/its-just-death-02643554.jpg" data-cap-en="" data-cap-de="" aria-label="Image 1">
+          <button class="gallery-thumb concept active" type="button" data-idx="0" data-type="image" data-src="../media/its-just-death-02643554.jpg" data-cap-en="" data-cap-de="" aria-label="Media 1">
             <img src="../media/its-just-death-02643554.jpg" alt="It&#x27;s Just Death — 1" loading="lazy" />
           </button>
-          <button class="gallery-thumb concept" type="button" data-idx="1" data-src="../media/its-just-death-224eebaf.jpg" data-cap-en="" data-cap-de="" aria-label="Image 2">
+          <button class="gallery-thumb concept" type="button" data-idx="1" data-type="image" data-src="../media/its-just-death-224eebaf.jpg" data-cap-en="" data-cap-de="" aria-label="Media 2">
             <img src="../media/its-just-death-224eebaf.jpg" alt="It&#x27;s Just Death — 2" loading="lazy" />
           </button>
         </div>
@@ -116,6 +117,7 @@
       <button class="lb-btn" id="lbClose" type="button">✕</button>
     </div>
     <img id="lbImg" src="" alt="" />
+    <video id="lbVideo" controls muted playsinline loop style="display:none;"></video>
     <div class="lb-cap" id="lbCap"></div>
   </div>
 

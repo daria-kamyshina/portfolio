@@ -505,13 +505,18 @@ html[lang="de"] [data-lang="en"] {
   border: 1px solid var(--line);
   padding: 1.6rem;
 }
-.gallery-stage img {
+.gallery-stage img,
+.gallery-stage .stage-video {
   width: 100%;
   height: auto;
   max-height: 76vh;
   object-fit: contain;
   display: block;
   transition: opacity 0.22s ease;
+}
+.gallery-stage .stage-video {
+  background: #141311;
+  cursor: default;
 }
 .gallery-stage.concept img,
 .gallery-thumb.concept img {
@@ -542,13 +547,14 @@ html[lang="de"] [data-lang="en"] {
   margin-top: 1.15rem;
 }
 .gallery-thumb {
+  position: relative;
   border: 1px solid transparent;
   padding: 0;
   background: #ece9e1;
   cursor: pointer;
   overflow: hidden;
   aspect-ratio: 1 / 1;
-  opacity: 0.52;
+  opacity: 0.56;
   transition: opacity 0.2s ease, border-color 0.2s ease;
 }
 .gallery-thumb:hover,
@@ -556,11 +562,29 @@ html[lang="de"] [data-lang="en"] {
   opacity: 1;
   border-color: var(--fg);
 }
-.gallery-thumb img {
+.gallery-thumb img,
+.gallery-thumb video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  pointer-events: none;
+}
+.play-dot {
+  position: absolute;
+  inset: auto 6px 6px auto;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(15, 14, 13, 0.68);
+  color: #f3f0e9;
+  font-size: 9px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 2px;
+  pointer-events: none;
 }
 
 /* Process & Documentation Row (Realized Works) */
@@ -578,6 +602,7 @@ html[lang="de"] [data-lang="en"] {
   margin: 0;
 }
 .process-item {
+  position: relative;
   display: block;
   width: 100%;
   padding: 0;
@@ -587,15 +612,27 @@ html[lang="de"] [data-lang="en"] {
   overflow: hidden;
   cursor: zoom-in;
 }
-.process-item img {
+.process-item.is-video {
+  cursor: pointer;
+}
+.process-item img,
+.process-item video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  pointer-events: none;
   transition: transform 0.6s cubic-bezier(.22,1,.36,1);
 }
-.process-item:hover img {
+.process-item:hover img,
+.process-item:hover video {
   transform: scale(1.035);
+}
+.process-item .play-dot {
+  inset: auto 10px 10px auto;
+  width: 30px;
+  height: 30px;
+  font-size: 11px;
 }
 .process-cap {
   margin-top: 0.55rem;
@@ -661,7 +698,8 @@ html[lang="de"] [data-lang="en"] {
   transition: opacity 0.25s ease;
 }
 .lightbox.open { opacity: 1; pointer-events: auto; }
-.lightbox img {
+.lightbox img,
+.lightbox video {
   max-width: min(92vw, 1400px);
   max-height: 82vh;
   object-fit: contain;
