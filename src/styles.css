@@ -500,6 +500,11 @@ html[lang="de"] [data-lang="en"] {
   overflow: hidden;
   cursor: zoom-in;
 }
+.gallery-stage.concept {
+  background: var(--paper-card);
+  border: 1px solid var(--line);
+  padding: 1.6rem;
+}
 .gallery-stage img {
   width: 100%;
   height: auto;
@@ -507,6 +512,18 @@ html[lang="de"] [data-lang="en"] {
   object-fit: contain;
   display: block;
   transition: opacity 0.22s ease;
+}
+.gallery-stage.concept img,
+.gallery-thumb.concept img {
+  mix-blend-mode: multiply;
+}
+.gallery-thumb.concept {
+  background: var(--paper-card);
+  border-color: var(--line);
+  padding: 0.3rem;
+}
+.gallery-thumb.concept img {
+  object-fit: contain;
 }
 .gallery-cap {
   margin-top: 0.7rem;

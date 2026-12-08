@@ -285,6 +285,8 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
         </div>"""
             )
         videos_html = '<div class="main-videos">\n' + "\n".join(vblocks) + "\n        </div>"
+    is_concept = w.get("stage") != "realized"
+    concept_cls = " concept" if is_concept else ""
     if gallery:
         first = gallery[0]
         first_src = "../" + first["src"]
@@ -299,14 +301,14 @@ def render_work_page(data: dict, w: dict, prev_w: dict, next_w: dict) -> str:
                 cap_de = g.get("cap", {}).get("de", "")
                 active_cls = " active" if i == 0 else ""
                 thumb_btns.append(
-                    f"""          <button class="gallery-thumb{active_cls}" type="button" data-idx="{i}" data-src="{esc(src)}" data-cap-en="{esc(cap_en)}" data-cap-de="{esc(cap_de)}" aria-label="Image {i + 1}">
+                    f"""          <button class="gallery-thumb{concept_cls}{active_cls}" type="button" data-idx="{i}" data-src="{esc(src)}" data-cap-en="{esc(cap_en)}" data-cap-de="{esc(cap_de)}" aria-label="Image {i + 1}">
             <img src="{esc(src)}" alt="{esc(w["title"]["en"])} — {i + 1}" loading="lazy" />
           </button>"""
                 )
             thumbs_html = '<div class="gallery-thumbs" id="galleryThumbs">\n' + "\n".join(thumb_btns) + "\n        </div>"
 
         gallery_html = f"""      <div class="gallery-viewer" id="galleryViewer">
-        <div class="gallery-stage" id="galleryStage" data-src="{esc(first_src)}" data-cap-en="{esc(first_cap_en)}" data-cap-de="{esc(first_cap_de)}">
+        <div class="gallery-stage{concept_cls}" id="galleryStage" data-src="{esc(first_src)}" data-cap-en="{esc(first_cap_en)}" data-cap-de="{esc(first_cap_de)}">
           <img id="galleryMain" src="{esc(first_src)}" alt="{esc(w["title"]["en"])}" />
         </div>
         <div class="gallery-cap">
