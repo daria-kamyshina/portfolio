@@ -242,6 +242,14 @@
             "en": "",
             "de": ""
           }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-m08.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
         }
       ],
       "text": {
@@ -288,8 +296,28 @@
           }
         },
         {
-          "type": "video",
-          "src": "media/zagranitsa-p05.mp4",
+          "src": "media/zagranitsa-p05.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-p06.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-p07.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/zagranitsa-p08.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -463,20 +491,13 @@
         "en": "Lenticular panel of split prism cubes, archival print, acrylic, adhesive",
         "de": "Lentikularbild aus halbierten Prismenwürfeln, Archivdruck, Acryl, Klebstoff"
       },
-      "cover": "media/passport.jpg",
+      "cover": "media/passport-m01.jpg",
       "gallery": [
         {
-          "src": "media/passport.jpg",
+          "src": "media/passport-m01.jpg",
           "cap": {
-            "en": "Concept study",
-            "de": "Konzeptstudie"
-          }
-        },
-        {
-          "src": "media/passport-1.jpg",
-          "cap": {
-            "en": "Optical angle diagram",
-            "de": "Optisches Schema"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -506,20 +527,27 @@
         "en": "Two-layer paper archive (printed chronicle beneath grey sheets), adhesive",
         "de": "Zweischichtiges Papierarchiv (gedruckte Chronik unter grauen Blättern), Klebstoff"
       },
-      "cover": "media/mordor.jpg",
+      "cover": "media/mordor-m01.jpg",
       "gallery": [
         {
-          "src": "media/mordor.jpg",
+          "src": "media/mordor-m01.jpg",
           "cap": {
-            "en": "Spatial concept",
-            "de": "Raumkonzept"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/mordor-1.jpg",
+          "src": "media/mordor-m02.jpg",
           "cap": {
-            "en": "Room interaction study",
-            "de": "Studie zur Rauminteraktion"
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/mordor-m03.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -549,13 +577,20 @@
         "en": "Full-wall screens/projections, generative video (~50 portraits per wall), multi-channel spatial audio",
         "de": "Zwei gegenüberliegende Bildschirmwände, generatives Video (ca. 50 Porträts pro Wand), Mehrkanal-Raumklang"
       },
-      "cover": "media/death.jpg",
+      "cover": "media/its-just-death-m01.jpg",
       "gallery": [
         {
-          "src": "media/death.jpg",
+          "src": "media/its-just-death-m01.jpg",
           "cap": {
-            "en": "Spatial visualization",
-            "de": "Raumvisualisierung"
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/its-just-death-m02.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -585,13 +620,13 @@
         "en": "Hand-torn dark-green LDPE plastic bags, linen backing, hand weaving and braiding",
         "de": "Handgerissene dunkelgrüne LDPE-Plastiktüten, Leinengrund, Handweberei und Flechttechnik"
       },
-      "cover": "media/mily.jpg",
+      "cover": "media/mily-m01.jpg",
       "gallery": [
         {
-          "src": "media/mily.jpg",
+          "src": "media/mily-m01.jpg",
           "cap": {
-            "en": "Material and braiding study",
-            "de": "Material- und Flechtstudie"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -621,13 +656,13 @@
         "en": "Canvas, texture paste, acrylic, gold leaf, woven textile / carpet",
         "de": "Leinwand, Strukturpaste, Acryl, Blattgold, gewebtes Textil / Teppich"
       },
-      "cover": "media/look.jpg",
+      "cover": "media/look-m01.jpg",
       "gallery": [
         {
-          "src": "media/look.jpg",
+          "src": "media/look-m01.jpg",
           "cap": {
-            "en": "Spatial configuration study (currently in rework)",
-            "de": "Raumstudie (derzeit in Überarbeitung)"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -683,13 +718,20 @@
         "en": "Transparent glass, red crystal beads, thread, adhesive, structural suspension",
         "de": "Transparentes Glas, rote Kristallperlen, Fäden, Klebstoff, Hängekonstruktion"
       },
-      "cover": "media/ceiling.jpg",
+      "cover": "media/glass-ceiling-m01.jpg",
       "gallery": [
         {
-          "src": "media/ceiling.jpg",
+          "src": "media/glass-ceiling-m01.jpg",
           "cap": {
-            "en": "Spatial concept study",
-            "de": "Raumkonzept"
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/glass-ceiling-m02.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -719,27 +761,27 @@
         "en": "Clear and frosted cast/blown glass",
         "de": "Klares und mattiertes Glas"
       },
-      "cover": "media/game.jpg",
+      "cover": "media/survival-game-m01.jpg",
       "gallery": [
         {
-          "src": "media/game.jpg",
+          "src": "media/survival-game-m01.jpg",
           "cap": {
-            "en": "Concept study",
-            "de": "Konzeptstudie"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/game-1.jpg",
+          "src": "media/survival-game-m02.jpg",
           "cap": {
-            "en": "Piece silhouette study",
-            "de": "Studie der Figuren"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/game-2.jpg",
+          "src": "media/survival-game-m03.jpg",
           "cap": {
-            "en": "Board position study",
-            "de": "Studie der Spielstellung"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -793,34 +835,34 @@
         "en": "Black industrial metal cube, 15–20 transparent lampworked borosilicate glass fish, focused overhead light",
         "de": "Schwarzer industrieller Metallkubus, 15–20 transparente Glasfische (Lampwork, Borosilikatglas), gerichtetes Licht"
       },
-      "cover": "media/fish.jpg",
+      "cover": "media/untitled-fish-m01.jpg",
       "gallery": [
         {
-          "src": "media/fish.jpg",
+          "src": "media/untitled-fish-m01.jpg",
           "cap": {
-            "en": "Cube & suspended glass fish study",
-            "de": "Studie Kubus und schwebende Glasfische"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/fish-1.jpg",
+          "src": "media/untitled-fish-m02.jpg",
           "cap": {
-            "en": "Glass form study I",
-            "de": "Glasstudie I"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/fish-2.jpg",
+          "src": "media/untitled-fish-m03.jpg",
           "cap": {
-            "en": "Glass form study II",
-            "de": "Glasstudie II"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/fish-3.jpg",
+          "src": "media/untitled-fish-m04.jpg",
           "cap": {
-            "en": "Glass form study III",
-            "de": "Glasstudie III"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -854,20 +896,20 @@
         "en": "Focused spotlighting in a darkened room; shadows cast by the needles and tips extend the sculpture into space.",
         "de": "Akzentlicht in einem abgedunkelten Raum; die Schatten der Nadeln und Aufsätze erweitern die Skulptur in den Raum hinein."
       },
-      "cover": "media/heart.jpg",
+      "cover": "media/form-of-existence-m01.jpg",
       "gallery": [
         {
-          "src": "media/heart.jpg",
+          "src": "media/form-of-existence-m01.jpg",
           "cap": {
-            "en": "Sculpture concept",
-            "de": "Skulpturenkonzept"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/heart-1.jpg",
+          "src": "media/form-of-existence-m02.jpg",
           "cap": {
-            "en": "Interchangeable shells study",
-            "de": "Studie der austauschbaren Hüllen"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -897,20 +939,20 @@
         "en": "Glass vases with mirrored galvanic coating, painted ceramic saucers",
         "de": "Glasvasen mit galvanischer Spiegelbeschichtung, bemalte Untertassen"
       },
-      "cover": "media/garden.jpg",
+      "cover": "media/the-garden-m01.jpg",
       "gallery": [
         {
-          "src": "media/garden.jpg",
+          "src": "media/the-garden-m01.jpg",
           "cap": {
-            "en": "Optical reflection study",
-            "de": "Optische Reflexionsstudie"
+            "en": "",
+            "de": ""
           }
         },
         {
-          "src": "media/garden-1.jpg",
+          "src": "media/the-garden-m02.jpg",
           "cap": {
-            "en": "Saucer pattern & vase reflection",
-            "de": "Muster und Vasenreflexion"
+            "en": "",
+            "de": ""
           }
         }
       ],
@@ -940,20 +982,13 @@
         "en": "Triplex mirror glass, wood, acrylic, LED lighting",
         "de": "Verbund-Spiegelglas, Holz, Acryl, LED-Beleuchtung"
       },
-      "cover": "media/between.jpg",
+      "cover": "media/between-the-end-and-infinity-m01.jpg",
       "gallery": [
         {
-          "src": "media/between.jpg",
+          "src": "media/between-the-end-and-infinity-m01.jpg",
           "cap": {
-            "en": "Infinity mirror lightbox study",
-            "de": "Studie Spiegeltunnel-Leuchtkasten"
-          }
-        },
-        {
-          "src": "media/between-1.jpg",
-          "cap": {
-            "en": "Detail study",
-            "de": "Detailstudie"
+            "en": "",
+            "de": ""
           }
         }
       ],
