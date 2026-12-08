@@ -190,46 +190,38 @@
         "en": "Gallery-wrapped canvas with painted edges, displayed unframed and without glass; beaded threads hang freely below the lower edge of the canvas against the wall.",
         "de": "Bemalte Seitenkanten, ungerahmt und ohne Glas präsentiert; die Fäden mit Glasperlen hängen frei unterhalb der unteren Leinwandkante an der Wand."
       },
-      "cover": "media/zagranitsa-m01.jpg",
+      "cover": "media/zagranitsa-4df7a014.jpg",
       "gallery": [
         {
-          "src": "media/zagranitsa-m01.jpg",
+          "src": "media/zagranitsa-4df7a014.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-m02.jpg",
+          "src": "media/zagranitsa-735d448c.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-m03.jpg",
+          "src": "media/zagranitsa-a58abefe.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-m04.jpg",
+          "src": "media/zagranitsa-5c9faee4.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-m05.jpg",
-          "cap": {
-            "en": "",
-            "de": ""
-          }
-        },
-        {
-          "type": "video",
-          "src": "media/zagranitsa-m06.mp4",
+          "src": "media/zagranitsa-7cba03d3.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -237,7 +229,7 @@
         },
         {
           "type": "video",
-          "src": "media/zagranitsa-m07.mp4",
+          "src": "media/zagranitsa-aa1ee505.mp4",
           "cap": {
             "en": "",
             "de": ""
@@ -245,7 +237,15 @@
         },
         {
           "type": "video",
-          "src": "media/zagranitsa-m08.mp4",
+          "src": "media/zagranitsa-88e9f519.mp4",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "media/zagranitsa-43a58e15.mp4",
           "cap": {
             "en": "",
             "de": ""
@@ -265,7 +265,7 @@
       "process": [
         {
           "type": "video",
-          "src": "media/zagranitsa-p01.mp4",
+          "src": "media/zagranitsa-1a7ea285.mp4",
           "cap": {
             "en": "",
             "de": ""
@@ -273,7 +273,7 @@
         },
         {
           "type": "video",
-          "src": "media/zagranitsa-p02.mp4",
+          "src": "media/zagranitsa-da972a77.mp4",
           "cap": {
             "en": "",
             "de": ""
@@ -281,7 +281,7 @@
         },
         {
           "type": "video",
-          "src": "media/zagranitsa-p03.mp4",
+          "src": "media/zagranitsa-b8921455.mp4",
           "cap": {
             "en": "",
             "de": ""
@@ -289,35 +289,35 @@
         },
         {
           "type": "video",
-          "src": "media/zagranitsa-p04.mp4",
+          "src": "media/zagranitsa-27234134.mp4",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-p05.jpg",
+          "src": "media/zagranitsa-93c730da.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-p06.jpg",
+          "src": "media/zagranitsa-36da3a19.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-p07.jpg",
+          "src": "media/zagranitsa-b0626016.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/zagranitsa-p08.jpg",
+          "src": "media/zagranitsa-8fc5c4bb.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -344,25 +344,17 @@
         "en": "Permanent Collection, Art Palace Museum, Tbilisi (since 2025). Participatory realizations in Tbilisi and Yerevan, 2024.",
         "de": "Ständige Sammlung, Art Palace Museum, Tiflis (seit 2025). Partizipative Realisierungen in Tiflis und Jerewan, 2024."
       },
-      "cover": "media/not-your-war-m01.jpg",
+      "cover": "media/not-your-war-c16b50ec.jpg",
       "gallery": [
         {
-          "src": "media/not-your-war-m01.jpg",
+          "src": "media/not-your-war-c16b50ec.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-m02.jpg",
-          "cap": {
-            "en": "",
-            "de": ""
-          }
-        },
-        {
-          "type": "video",
-          "src": "media/not-your-war-m03.mp4",
+          "src": "media/not-your-war-d5a625e1.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -370,42 +362,50 @@
         },
         {
           "type": "video",
-          "src": "media/not-your-war-m04.mp4",
+          "src": "media/not-your-war-562a7959.mp4",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-m05.jpg",
+          "type": "video",
+          "src": "media/not-your-war-fc3f4ada.mp4",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-m06.jpg",
+          "src": "media/not-your-war-d669ed23.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-m07.jpg",
+          "src": "media/not-your-war-2bd050fc.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-m08.jpg",
+          "src": "media/not-your-war-e71da081.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-m09.jpg",
+          "src": "media/not-your-war-faaf2e3a.jpg",
+          "cap": {
+            "en": "",
+            "de": ""
+          }
+        },
+        {
+          "src": "media/not-your-war-76967d36.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -426,49 +426,49 @@
       },
       "process": [
         {
-          "src": "media/not-your-war-p01.jpg",
+          "src": "media/not-your-war-10210ace.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-p02.jpg",
+          "src": "media/not-your-war-42de74fe.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-p03.jpg",
+          "src": "media/not-your-war-a39ce2bf.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-p04.jpg",
+          "src": "media/not-your-war-bdb4fa34.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-p05.jpg",
+          "src": "media/not-your-war-70586050.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-p06.jpg",
+          "src": "media/not-your-war-5871fd28.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/not-your-war-p07.jpg",
+          "src": "media/not-your-war-924104a5.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -491,10 +491,10 @@
         "en": "Lenticular panel of split prism cubes, archival print, acrylic, adhesive",
         "de": "Lentikularbild aus halbierten Prismenwürfeln, Archivdruck, Acryl, Klebstoff"
       },
-      "cover": "media/passport-m01.jpg",
+      "cover": "media/passport-5ed49278.jpg",
       "gallery": [
         {
-          "src": "media/passport-m01.jpg",
+          "src": "media/passport-5ed49278.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -527,24 +527,24 @@
         "en": "Two-layer paper archive (printed chronicle beneath grey sheets), adhesive",
         "de": "Zweischichtiges Papierarchiv (gedruckte Chronik unter grauen Blättern), Klebstoff"
       },
-      "cover": "media/mordor-m01.jpg",
+      "cover": "media/mordor-114639b7.jpg",
       "gallery": [
         {
-          "src": "media/mordor-m01.jpg",
+          "src": "media/mordor-114639b7.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/mordor-m02.jpg",
+          "src": "media/mordor-f350ac37.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/mordor-m03.jpg",
+          "src": "media/mordor-0947a3f1.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -577,17 +577,17 @@
         "en": "Full-wall screens/projections, generative video (~50 portraits per wall), multi-channel spatial audio",
         "de": "Zwei gegenüberliegende Bildschirmwände, generatives Video (ca. 50 Porträts pro Wand), Mehrkanal-Raumklang"
       },
-      "cover": "media/its-just-death-m01.jpg",
+      "cover": "media/its-just-death-02643554.jpg",
       "gallery": [
         {
-          "src": "media/its-just-death-m01.jpg",
+          "src": "media/its-just-death-02643554.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/its-just-death-m02.jpg",
+          "src": "media/its-just-death-224eebaf.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -620,10 +620,10 @@
         "en": "Hand-torn dark-green LDPE plastic bags, linen backing, hand weaving and braiding",
         "de": "Handgerissene dunkelgrüne LDPE-Plastiktüten, Leinengrund, Handweberei und Flechttechnik"
       },
-      "cover": "media/mily-m01.jpg",
+      "cover": "media/mily-86da227a.jpg",
       "gallery": [
         {
-          "src": "media/mily-m01.jpg",
+          "src": "media/mily-86da227a.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -656,10 +656,10 @@
         "en": "Canvas, texture paste, acrylic, gold leaf, woven textile / carpet",
         "de": "Leinwand, Strukturpaste, Acryl, Blattgold, gewebtes Textil / Teppich"
       },
-      "cover": "media/look-m01.jpg",
+      "cover": "media/look-6a20977d.jpg",
       "gallery": [
         {
-          "src": "media/look-m01.jpg",
+          "src": "media/look-6a20977d.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -718,17 +718,17 @@
         "en": "Transparent glass, red crystal beads, thread, adhesive, structural suspension",
         "de": "Transparentes Glas, rote Kristallperlen, Fäden, Klebstoff, Hängekonstruktion"
       },
-      "cover": "media/glass-ceiling-m01.jpg",
+      "cover": "media/glass-ceiling-2ffdf2da.jpg",
       "gallery": [
         {
-          "src": "media/glass-ceiling-m01.jpg",
+          "src": "media/glass-ceiling-2ffdf2da.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/glass-ceiling-m02.jpg",
+          "src": "media/glass-ceiling-82711f71.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -761,24 +761,24 @@
         "en": "Clear and frosted cast/blown glass",
         "de": "Klares und mattiertes Glas"
       },
-      "cover": "media/survival-game-m01.jpg",
+      "cover": "media/survival-game-57b34f75.jpg",
       "gallery": [
         {
-          "src": "media/survival-game-m01.jpg",
+          "src": "media/survival-game-57b34f75.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/survival-game-m02.jpg",
+          "src": "media/survival-game-dd8fa6ae.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/survival-game-m03.jpg",
+          "src": "media/survival-game-945ff2a8.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -835,31 +835,31 @@
         "en": "Black industrial metal cube, 15–20 transparent lampworked borosilicate glass fish, focused overhead light",
         "de": "Schwarzer industrieller Metallkubus, 15–20 transparente Glasfische (Lampwork, Borosilikatglas), gerichtetes Licht"
       },
-      "cover": "media/untitled-fish-m01.jpg",
+      "cover": "media/untitled-fish-937c503a.jpg",
       "gallery": [
         {
-          "src": "media/untitled-fish-m01.jpg",
+          "src": "media/untitled-fish-937c503a.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/untitled-fish-m02.jpg",
+          "src": "media/untitled-fish-8a657a10.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/untitled-fish-m03.jpg",
+          "src": "media/untitled-fish-b0067c0b.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/untitled-fish-m04.jpg",
+          "src": "media/untitled-fish-cbd5729b.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -896,17 +896,17 @@
         "en": "Focused spotlighting in a darkened room; shadows cast by the needles and tips extend the sculpture into space.",
         "de": "Akzentlicht in einem abgedunkelten Raum; die Schatten der Nadeln und Aufsätze erweitern die Skulptur in den Raum hinein."
       },
-      "cover": "media/form-of-existence-m01.jpg",
+      "cover": "media/form-of-existence-98182f9b.jpg",
       "gallery": [
         {
-          "src": "media/form-of-existence-m01.jpg",
+          "src": "media/form-of-existence-98182f9b.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/form-of-existence-m02.jpg",
+          "src": "media/form-of-existence-afd27303.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -939,17 +939,17 @@
         "en": "Glass vases with mirrored galvanic coating, painted ceramic saucers",
         "de": "Glasvasen mit galvanischer Spiegelbeschichtung, bemalte Untertassen"
       },
-      "cover": "media/the-garden-m01.jpg",
+      "cover": "media/the-garden-d05fca41.jpg",
       "gallery": [
         {
-          "src": "media/the-garden-m01.jpg",
+          "src": "media/the-garden-d05fca41.jpg",
           "cap": {
             "en": "",
             "de": ""
           }
         },
         {
-          "src": "media/the-garden-m02.jpg",
+          "src": "media/the-garden-b4a2ea12.jpg",
           "cap": {
             "en": "",
             "de": ""
@@ -982,10 +982,10 @@
         "en": "Triplex mirror glass, wood, acrylic, LED lighting",
         "de": "Verbund-Spiegelglas, Holz, Acryl, LED-Beleuchtung"
       },
-      "cover": "media/between-the-end-and-infinity-m01.jpg",
+      "cover": "media/between-the-end-and-infinity-b27e5306.jpg",
       "gallery": [
         {
-          "src": "media/between-the-end-and-infinity-m01.jpg",
+          "src": "media/between-the-end-and-infinity-b27e5306.jpg",
           "cap": {
             "en": "",
             "de": ""

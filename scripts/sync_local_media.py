@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Syncs photos & videos from Desktop/Искусство/Портфолио — медиа для сайта into the portfolio repo,
-optimizes new/changed files (with caching), rebuilds HTML, and pushes to GitHub.
+optimizes new/changed files using content-hashed filenames (immune to reordering & browser cache),
+rebuilds HTML, and pushes to GitHub.
 
 Safety rules:
 - If a work folder has 01_main / 02_process subfolders, ONLY files inside those subfolders are synced.
@@ -10,6 +11,7 @@ Safety rules:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import subprocess
@@ -20,30 +22,28 @@ SRC_ROOT = Path("/Users/dariakamyshina/Desktop/Искусство/Портфол
 REPO = Path(__file__).resolve().parent.parent
 MEDIA_DIR = REPO / "media"
 DATA_PATH = REPO / "data" / "portfolio.json"
-CACHE_PATH = REPO / ".media_cache.json"
 
 IMG_EXTS = {".jpg", ".jpeg", ".png", ".heic", ".webp"}
 VID_EXTS = {".mov", ".mp4", ".m4v"}
 
 
-def load_cache() -> dict:
-    if CACHE_PATH.exists():
-        try:
-            return json.loads(CACHE_PATH.read_text(encoding="utf-8"))
-        except Exception:
-            return {}
-    return {}
-
-
-def save_cache(cache: dict) -> None:
-    CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
 def extract_slug(folder_name: str) -> str:
-    # e.g. "01_zagranitsa (Zagranitsa)" -> "zagranitsa"
     name = folder_name.split("(")[0].strip()
     name = re.sub(r"^\d+[_.\-\s]+", "", name).strip()
     return name.lower()
+
+
+def file_hash8(path: Path) -> str:
+    """Fast content fingerprint (first 256KB + last 256KB + size) so renames/moves keep the same hash."""
+    h = hashlib.sha1()
+    sz = path.stat().st_size
+    h.update(str(sz).encode("ascii"))
+    with path.open("rb") as fh:
+        h.update(fh.read(262144))
+        if sz > 262144:
+            fh.seek(max(0, sz - 262144))
+            h.update(fh.read(262144))
+    return h.hexdigest()[:8]
 
 
 def convert_image(src: Path, dst: Path) -> None:
@@ -101,31 +101,27 @@ def list_media_files(folder: Path) -> list[Path]:
     )
 
 
-def process_files(files: list[Path], slug: str, prefix: str, cache: dict) -> list[dict]:
+def process_files(files: list[Path], slug: str) -> list[dict]:
     items: list[dict] = []
-    for idx, f in enumerate(files, start=1):
+    for f in files:
         ext = f.suffix.lower()
-        tag = f"{slug}-{prefix}{idx:02d}"
-        st = f.stat()
-        sig = f"{f.resolve()}|{st.st_size}|{int(st.st_mtime)}"
+        fh = file_hash8(f)
 
         if ext in IMG_EXTS:
-            dst = MEDIA_DIR / f"{tag}.jpg"
-            if cache.get(dst.name) == sig and dst.exists():
-                print(f"  [без изменений] {dst.name}")
+            dst = MEDIA_DIR / f"{slug}-{fh}.jpg"
+            if dst.exists():
+                print(f"  [готово] {f.name} -> {dst.name}")
             else:
                 print(f"  [фото] {f.name} -> {dst.name} ...")
                 convert_image(f, dst)
-                cache[dst.name] = sig
             items.append({"src": f"media/{dst.name}", "cap": {"en": "", "de": ""}})
         elif ext in VID_EXTS:
-            dst = MEDIA_DIR / f"{tag}.mp4"
-            if cache.get(dst.name) == sig and dst.exists():
-                print(f"  [без изменений] {dst.name}")
+            dst = MEDIA_DIR / f"{slug}-{fh}.mp4"
+            if dst.exists():
+                print(f"  [готово] {f.name} -> {dst.name}")
             else:
                 print(f"  [видео] {f.name} -> {dst.name} (сжимаю, подожди пару секунд)...")
                 convert_video(f, dst)
-                cache[dst.name] = sig
             items.append({"type": "video", "src": f"media/{dst.name}", "cap": {"en": "", "de": ""}})
     return items
 
@@ -138,7 +134,6 @@ def main() -> None:
     print("1. Проверяю папки с медиа на рабочем столе...")
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     works_by_slug = {w["slug"]: w for w in data["works"]}
-    cache = load_cache()
 
     for cycle_dir in sorted(SRC_ROOT.iterdir()):
         if not cycle_dir.is_dir() or cycle_dir.name.startswith("."):
@@ -167,15 +162,16 @@ def main() -> None:
             print(f"\nРабота: {slug}")
             w = works_by_slug[slug]
             if main_files:
-                gallery = process_files(main_files, slug, "m", cache)
+                gallery = process_files(main_files, slug)
                 first_img = next((g["src"] for g in gallery if g.get("type") != "video" and g.get("src")), "")
                 if first_img:
                     w["cover"] = first_img
                 w["gallery"] = gallery
             if proc_files:
-                w["process"] = process_files(proc_files, slug, "p", cache)
+                w["process"] = process_files(proc_files, slug)
+            elif has_subfolders:
+                w["process"] = []
 
-    save_cache(cache)
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Clean unused media files
